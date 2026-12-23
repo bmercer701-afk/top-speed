@@ -1,7 +1,7 @@
 {
-  "version_code": 86,
-  "version_name": "2.51.0-mic-fix",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v86/bryans-ai-embedded.apk",
-  "sha256": "24f8b65a957527836992aa8d6d61d2fff662723946d88936d974f4fc97fc5d82",
-  "notes": "Mic fix, Bryan \ud83c\udf99\ufe0f The recorder + Whisper backup now shows a live level so you can see it hearing you, waits for the mic to be ready before asking you to speak, boosts a quiet voice, and retries other mic sources if one gives silence. Tap Settings \u2192 Voice \u2192 Test mic recorder, wait for 'say something now', speak, then tap Stop & transcribe. Wake word is still OFF by default \u2014 the chat screen now says so plainly; turn it on in Settings \u2192 Voice for Hey Top Speed, then wait for 'Yes?' before your command."
+  "version_code": 87,
+  "version_name": "2.52.0-app-builder",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v87/bryans-ai-embedded.apk",
+  "sha256": "173924ecc8efe98f6d0797dd10525c1c0409fa65eb11a12823d6beb0fac078ac",
+  "notes": "Big batch, Bryan 🎩 Mic recorder + Whisper backup fixed with a live hearing level (Settings → Voice → Test, wait for 'say something now', speak, Stop & transcribe). Wake word is still OFF by default and the chat screen now says so; turn it on in Settings → Voice for Hey Top Speed. NEW 📱 App Builder right under AI Builder everywhere (Tools chips, quick settings, drawer) — guest, account, and owner, with to-do/fuel/expense/weather/notes/calculator templates plus Android Studio Kotlin/Compose and Flutter Play-ready templates, zip download and improve-in-place. Browser now auto-loads Google results as you type (DuckDuckGo fallback if Google blocks). 💡 Light Refractor (owner only): flashing sequence, each individual light with own color/on-off/beats/order, tempo, patterns, brightness, and steady light on/off. 🔀 Endian converter in Code toolbox with Big Indian Navajo, Little Indian Baby Navajo, and God Indian switches, Copy/Share/API buttons. 🪶 Navajo (Diné Bizaad) phrasebook, ⚛️ quantum simulator with Qiskit/Cirq/Q# templates, ✍️ TS Script own-language designer, and 🔤 ABC language under Sync with A-Z letter switches, letter+language pairings for all 20 languages, combine 2-4+, and owner-only Tie/Ties/Tion/Ain't Tie On Two switches."
 }
