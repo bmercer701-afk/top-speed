@@ -1,7 +1,7 @@
 {
-  "version_code": 88,
-  "version_name": "2.53.0-pc-keyboard",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v88/bryans-ai-embedded.apk",
-  "sha256": "4d9a25a883969a9f1874b063aabc1577f1c5f7383b89ab8bd40138c0abd335df",
-  "notes": "PC coding keyboard, Bryan \ud83c\udfa9 Full Son-of-Hacker's-style layout inside Top Speed: Esc + F1-F12, number row, QWERTY rows, Caps/Shift, sticky Ctrl/Alt, Tab, Enter, Backspace/Delete, Home/End/PgUp/PgDn and arrows. It's in Code toolbox, AI Builder, App Builder, ABC language, TS Script, Linux, and chat Code keys. Tap Hide to collapse it and save room; no separate keyboard app and hardly any extra size."
+  "version_code": 89,
+  "version_name": "2.53.1-shortcut-fix",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v89/bryans-ai-embedded.apk",
+  "sha256": "fc516c48697f8afa4737257f7d7597e26c37b797d96cb4c329912be22566d565",
+  "notes": "Shortcut + keyboard fix, Bryan \ud83c\udfa9 Tool chips (AI Builder, App Builder and every other shortcut, guest and owner) now land on the right card and flash it. PC keyboard fits the screen with every key visible, message box on top, keyboard under it, and typing no longer jumps the page."
 }
