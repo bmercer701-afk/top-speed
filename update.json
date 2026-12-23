@@ -1,7 +1,7 @@
 {
-  "version_code": 80,
-  "version_name": "2.48.0-install-update",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v80/bryans-ai-embedded.apk",
-  "sha256": "119d42dfe7d090161814882a93bd494e72a006cf17b9cd4529abc3c404c9863b",
-  "notes": "New \u2b07 Install new update button, Bryan \u2014 right underneath Check for updates in Settings \u2192 App updates. One tap checks GitHub, and if a newer version is out it downloads it, checksum-verifies it, and Android asks you to tap Install. If you're already on the newest version it just says so. No more hunting for the download."
+  "version_code": 84,
+  "version_name": "2.49.0-play-billing",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v84/bryans-ai-embedded.apk",
+  "sha256": "0beff932ae7da4f88e7716c8cfc026e1d9b0d80afeea0625af0232ad9c40d599",
+  "notes": "Real Google Play Billing is in, Bryan \ud83c\udfa9 Top Speed Monthly (3-day free trial, then $9.99/month) now opens Google Play's real purchase sheet, with Restore purchase in Settings \u2192 Legal & privacy and on the paywall. It starts charging only once the subscription is created in Play Console and Top Speed is installed from Google Play \u2014 your owner account stays free either way."
 }
