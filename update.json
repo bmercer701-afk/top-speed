@@ -1,7 +1,8 @@
 {
-  "version_code": 89,
-  "version_name": "2.53.1-shortcut-fix",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v89/bryans-ai-embedded.apk",
-  "sha256": "fc516c48697f8afa4737257f7d7597e26c37b797d96cb4c329912be22566d565",
-  "notes": "Shortcut + keyboard fix, Bryan \ud83c\udfa9 Tool chips (AI Builder, App Builder and every other shortcut, guest and owner) now land on the right card and flash it. PC keyboard fits the screen with every key visible, message box on top, keyboard under it, and typing no longer jumps the page."
+  "version_code": 90,
+  "version_name": "2.53.2-audit-fix",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v90/bryans-ai-embedded.apk",
+  "sha256": "ac2e5a78c93555185d8e7cf3f91aa5838268d733584dd651375aca42c61822fe",
+  "notes": "Shortcut + keyboard fix, Bryan \ud83c\udfa9 Tool chips (AI Builder, App Builder and every other shortcut, guest and owner) now land on the right card and flash it. PC keyboard fits the screen with every key visible, message box on top, keyboard under it, and typing no longer jumps the page.",
+  "size": 8671091
 }
