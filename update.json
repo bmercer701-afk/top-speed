@@ -1,7 +1,7 @@
 {
-  "version_code": 87,
-  "version_name": "2.52.0-app-builder",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v87/bryans-ai-embedded.apk",
-  "sha256": "173924ecc8efe98f6d0797dd10525c1c0409fa65eb11a12823d6beb0fac078ac",
-  "notes": "Big batch, Bryan 🎩 Mic recorder + Whisper backup fixed with a live hearing level (Settings → Voice → Test, wait for 'say something now', speak, Stop & transcribe). Wake word is still OFF by default and the chat screen now says so; turn it on in Settings → Voice for Hey Top Speed. NEW 📱 App Builder right under AI Builder everywhere (Tools chips, quick settings, drawer) — guest, account, and owner, with to-do/fuel/expense/weather/notes/calculator templates plus Android Studio Kotlin/Compose and Flutter Play-ready templates, zip download and improve-in-place. Browser now auto-loads Google results as you type (DuckDuckGo fallback if Google blocks). 💡 Light Refractor (owner only): flashing sequence, each individual light with own color/on-off/beats/order, tempo, patterns, brightness, and steady light on/off. 🔀 Endian converter in Code toolbox with Big Indian Navajo, Little Indian Baby Navajo, and God Indian switches, Copy/Share/API buttons. 🪶 Navajo (Diné Bizaad) phrasebook, ⚛️ quantum simulator with Qiskit/Cirq/Q# templates, ✍️ TS Script own-language designer, and 🔤 ABC language under Sync with A-Z letter switches, letter+language pairings for all 20 languages, combine 2-4+, and owner-only Tie/Ties/Tion/Ain't Tie On Two switches."
+  "version_code": 88,
+  "version_name": "2.53.0-pc-keyboard",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v88/bryans-ai-embedded.apk",
+  "sha256": "4d9a25a883969a9f1874b063aabc1577f1c5f7383b89ab8bd40138c0abd335df",
+  "notes": "PC coding keyboard, Bryan \ud83c\udfa9 Full Son-of-Hacker's-style layout inside Top Speed: Esc + F1-F12, number row, QWERTY rows, Caps/Shift, sticky Ctrl/Alt, Tab, Enter, Backspace/Delete, Home/End/PgUp/PgDn and arrows. It's in Code toolbox, AI Builder, App Builder, ABC language, TS Script, Linux, and chat Code keys. Tap Hide to collapse it and save room; no separate keyboard app and hardly any extra size."
 }
