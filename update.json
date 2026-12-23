@@ -1,7 +1,7 @@
 {
-  "version_code": 78,
-  "version_name": "2.46.0-builder-fix",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v78/bryans-ai-embedded.apk",
-  "sha256": "f69bcd643618c52212e8f1e51ba82fac20d3cc8f90ba68211056965f0df7c658",
-  "notes": "Builder fix: the AI Builder was cutting big projects off mid-reply, so Rust/Python builds failed with \"the brain's project wasn't readable\" no matter how many times you tapped Build. Now the Builder gets much more room, asks the brain for clean JSON, repairs small mistakes itself, and retries automatically with a smaller complete project if a reply still comes back broken \u2014 you should not see that error again. Also fixed the AI layout preview: the send button was pushed off the edge and the preview frame blocked sending, so now you can type in the preview and tap send (or Enter) and it answers."
+  "version_code": 79,
+  "version_name": "2.47.0-easy-tools",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v79/bryans-ai-embedded.apk",
+  "sha256": "b793412e06397193afc0fd2ada5ff26c3db7a1740eac753545ac2c7826957f6c",
+  "notes": "Big easy-to-use update, Bryan. 1) Builder fixed: big projects were cut off mid-reply (\"the brain's project wasn't readable\") \u2014 now it gets much more room, repairs small mistakes, and retries by itself. 2) Download zip fixed: it now saves straight into your Downloads folder (layout/Bootstrap downloads too), ready for the one-paste Termux commands. 3) Shortcuts for ALL tools: AI Builder is first in the Tools menu, every tool has a big button there, a shortcut bar sits at the top of Tools, and in chat you can just say \"open builder\" or \"open games\". 4) Scrolling freeze fixed: the mini-games snake board was grabbing your finger and stopping the page, and the long Tools page now skips off-screen cards so it scrolls smooth. 5) AI layout preview: send button is visible and sending works in the preview."
 }
