@@ -1,7 +1,7 @@
 {
-  "version_code": 85,
-  "version_name": "2.50.0-hud",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v85/bryans-ai-embedded.apk",
-  "sha256": "3a939476e5fb718e1020201cd4300469a88bf5c0ca4a4dccb07f8afce5a4b797",
-  "notes": "New HUD windshield mode, Bryan 🪟 Tools → Speedometer → HUD windshield mode (or say 'hud'): giant mirrored speed that reflects off your windshield at night — lay the phone flat on the dash, screen up. Shows MPH, heading, clock, trip miles and max speed, with an optional destination distance + direction arrow and a speed alert that turns red and buzzes. It can't mirror Google Maps itself, so run Maps voice directions alongside if you want turn-by-turn."
+  "version_code": 86,
+  "version_name": "2.51.0-mic-fix",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v86/bryans-ai-embedded.apk",
+  "sha256": "24f8b65a957527836992aa8d6d61d2fff662723946d88936d974f4fc97fc5d82",
+  "notes": "Mic fix, Bryan \ud83c\udf99\ufe0f The recorder + Whisper backup now shows a live level so you can see it hearing you, waits for the mic to be ready before asking you to speak, boosts a quiet voice, and retries other mic sources if one gives silence. Tap Settings \u2192 Voice \u2192 Test mic recorder, wait for 'say something now', speak, then tap Stop & transcribe. Wake word is still OFF by default \u2014 the chat screen now says so plainly; turn it on in Settings \u2192 Voice for Hey Top Speed, then wait for 'Yes?' before your command."
 }
