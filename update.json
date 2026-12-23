@@ -1,7 +1,7 @@
 {
-  "version_code": 79,
-  "version_name": "2.47.0-easy-tools",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v79/bryans-ai-embedded.apk",
-  "sha256": "b793412e06397193afc0fd2ada5ff26c3db7a1740eac753545ac2c7826957f6c",
-  "notes": "Big easy-to-use update, Bryan. 1) Builder fixed: big projects were cut off mid-reply (\"the brain's project wasn't readable\") \u2014 now it gets much more room, repairs small mistakes, and retries by itself. 2) Download zip fixed: it now saves straight into your Downloads folder (layout/Bootstrap downloads too), ready for the one-paste Termux commands. 3) Shortcuts for ALL tools: AI Builder is first in the Tools menu, every tool has a big button there, a shortcut bar sits at the top of Tools, and in chat you can just say \"open builder\" or \"open games\". 4) Scrolling freeze fixed: the mini-games snake board was grabbing your finger and stopping the page, and the long Tools page now skips off-screen cards so it scrolls smooth. 5) AI layout preview: send button is visible and sending works in the preview."
+  "version_code": 80,
+  "version_name": "2.48.0-install-update",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v80/bryans-ai-embedded.apk",
+  "sha256": "119d42dfe7d090161814882a93bd494e72a006cf17b9cd4529abc3c404c9863b",
+  "notes": "New \u2b07 Install new update button, Bryan \u2014 right underneath Check for updates in Settings \u2192 App updates. One tap checks GitHub, and if a newer version is out it downloads it, checksum-verifies it, and Android asks you to tap Install. If you're already on the newest version it just says so. No more hunting for the download."
 }
