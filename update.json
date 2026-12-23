@@ -1,7 +1,7 @@
 {
-  "version_code": 74,
-  "version_name": "2.42.0-auto-update-scanner",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v74/bryans-ai-embedded.apk",
-  "sha256": "53556cd6a445bcb443f4e77bf0741fa18c689ed70629cc8111665668b6889dd2",
-  "notes": "GitHub auto-update wired in (checks daily, no setup), privacy/deletion links now on GitHub Pages, anti-spyware + malware scanner with auto-updating signatures, firewall guard, security hardening (defensive headers, body limits), and speed optimizations (signature cache, ETag page revalidation, faster app inventory)."
+  "version_code": 75,
+  "version_name": "2.43.0-native-browser",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v75/bryans-ai-embedded.apk",
+  "sha256": "feb76a8c2e7d23f20313a478850d8a8385a5b73df6040e096de23b65f4f96468",
+  "notes": "In-app browser fixed: it now opens in a real native browser window inside Top Speed instead of a framed view, so search (DuckDuckGo) and sites that blocked framing load right inside the app. Big Back/Forward/Reload buttons, address/search bar, star to bookmark, and X or Back returns to Top Speed."
 }
