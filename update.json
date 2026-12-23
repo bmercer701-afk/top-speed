@@ -1,7 +1,7 @@
 {
-  "version_code": 77,
-  "version_name": "2.45.0-tap-for-me",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v77/bryans-ai-embedded.apk",
-  "sha256": "07b32f5632ed93b2da2d9c5f9305cc4ab766f4802f6d5053d1b3b7c05e0e5627",
-  "notes": "Tap-for-me is here: Top Speed can now tap buttons for you in other apps. Say \"turn on tap for me\" once and flip the one switch Android makes you flip yourself (Settings -> Accessibility -> Installed apps -> Top Speed Tap-for-me -> On). After that just ask: \"tap Send\", \"press the Allow button\", \"scroll down\", \"go back\", \"type hello\", or \"what buttons can you tap\". If the button isn't on screen yet, I watch for 30 seconds — say it, switch to that app, and I tap it when it shows up. Risky buttons like Install, Pay, or Delete always ask you first, I never read password boxes, and it's off until you turn it on."
+  "version_code": 78,
+  "version_name": "2.46.0-builder-fix",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v78/bryans-ai-embedded.apk",
+  "sha256": "f69bcd643618c52212e8f1e51ba82fac20d3cc8f90ba68211056965f0df7c658",
+  "notes": "Builder fix: the AI Builder was cutting big projects off mid-reply, so Rust/Python builds failed with \"the brain's project wasn't readable\" no matter how many times you tapped Build. Now the Builder gets much more room, asks the brain for clean JSON, repairs small mistakes itself, and retries automatically with a smaller complete project if a reply still comes back broken \u2014 you should not see that error again. Also fixed the AI layout preview: the send button was pushed off the edge and the preview frame blocked sending, so now you can type in the preview and tap send (or Enter) and it answers."
 }
