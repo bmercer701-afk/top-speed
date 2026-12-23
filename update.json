@@ -1,7 +1,7 @@
 {
-  "version_code": 75,
-  "version_name": "2.43.0-native-browser",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v75/bryans-ai-embedded.apk",
-  "sha256": "feb76a8c2e7d23f20313a478850d8a8385a5b73df6040e096de23b65f4f96468",
-  "notes": "In-app browser fixed: it now opens in a real native browser window inside Top Speed instead of a framed view, so search (DuckDuckGo) and sites that blocked framing load right inside the app. Big Back/Forward/Reload buttons, address/search bar, star to bookmark, and X or Back returns to Top Speed."
+  "version_code": 76,
+  "version_name": "2.44.0-auto-commands",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v76/bryans-ai-embedded.apk",
+  "sha256": "28aa04c53063ddfaf8ff68fa56d784c3b3f69bd1b807519329abb4c44164c41c",
+  "notes": "Auto commands are here: write commands once and Top Speed runs the steps automatically after \u2014 say \"create routine morning launch: weather then morning recap\", tap a ready-made template, or schedule it daily. Plus the AI layout template (preview/copy/download), a much more advanced AI Builder (template chips incl. advanced Python and Rust, improve-in-place with what-changed summary), smarter chat understanding (typos, two commands in one breath, \"do that again\"), and Wikipedia knowledge lookup saved offline for dead zones."
 }
