@@ -1,7 +1,7 @@
 {
-  "version_code": 84,
-  "version_name": "2.49.0-play-billing",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v84/bryans-ai-embedded.apk",
-  "sha256": "0beff932ae7da4f88e7716c8cfc026e1d9b0d80afeea0625af0232ad9c40d599",
-  "notes": "Real Google Play Billing is in, Bryan \ud83c\udfa9 Top Speed Monthly (3-day free trial, then $9.99/month) now opens Google Play's real purchase sheet, with Restore purchase in Settings \u2192 Legal & privacy and on the paywall. It starts charging only once the subscription is created in Play Console and Top Speed is installed from Google Play \u2014 your owner account stays free either way."
+  "version_code": 85,
+  "version_name": "2.50.0-hud",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v85/bryans-ai-embedded.apk",
+  "sha256": "3a939476e5fb718e1020201cd4300469a88bf5c0ca4a4dccb07f8afce5a4b797",
+  "notes": "New HUD windshield mode, Bryan 🪟 Tools → Speedometer → HUD windshield mode (or say 'hud'): giant mirrored speed that reflects off your windshield at night — lay the phone flat on the dash, screen up. Shows MPH, heading, clock, trip miles and max speed, with an optional destination distance + direction arrow and a speed alert that turns red and buzzes. It can't mirror Google Maps itself, so run Maps voice directions alongside if you want turn-by-turn."
 }
