@@ -1,8 +1,8 @@
 {
-  "version_code": 105,
-  "version_name": "2.54.12-guest-brain",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v105/bryans-ai-embedded.apk",
-  "sha256": "a9ac1c8eb6ef30703ba2f6a0fae54a82590631900851735fb7bb0a1cb56333c4",
-  "notes": "Guest brain: guest mode now chats on the same smart brain as owner mode (same Auto routing) when the owner has connected one on this device; guests can't view or change the API key or brain settings (locked card, server-enforced), and no owner memory/accounts ride into guest chat. Fresh devices with no owner brain still use built-in basics.",
-  "size": 8707955
+  "version_code": 106,
+  "version_name": "2.55.0-hosted-brain",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v106/bryans-ai-embedded.apk",
+  "sha256": "1daec3d11c9f95cb0f2a56f3d8590d84d4bd2f17607c5355eed815493a7a818f",
+  "notes": "Hosted brain: fresh guest/account phones now get smart chat included, no key to add, with a daily guest amount and full Top Speed for more. If the owner connected a brain on this device, guest chat still uses that same device brain and guests still can't control it. Owner mode is unchanged and never uses the hosted brain. Commands still run locally first and keep working offline.",
+  "size": 8720243
 }
