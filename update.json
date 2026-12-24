@@ -1,8 +1,8 @@
 {
-  "version_code": 104,
-  "version_name": "2.54.11-highlighter-fix",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v104/bryans-ai-embedded.apk",
-  "sha256": "368e3c0500f1da4834638998583c79b81a5cfdc612a99bd321cde03142f5a402",
-  "notes": "Highlighter fix: selected text and applied highlight now match the exact chosen color (yellow/green/pink/blue/orange); compact two-row highlighter panel with round color circles, Remove and close; copy-first long-press kept.",
-  "size": 8703859
+  "version_code": 105,
+  "version_name": "2.54.12-guest-brain",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v105/bryans-ai-embedded.apk",
+  "sha256": "a9ac1c8eb6ef30703ba2f6a0fae54a82590631900851735fb7bb0a1cb56333c4",
+  "notes": "Guest brain: guest mode now chats on the same smart brain as owner mode (same Auto routing) when the owner has connected one on this device; guests can't view or change the API key or brain settings (locked card, server-enforced), and no owner memory/accounts ride into guest chat. Fresh devices with no owner brain still use built-in basics.",
+  "size": 8707955
 }
