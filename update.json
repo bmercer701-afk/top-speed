@@ -1,8 +1,8 @@
 {
-  "version_code": 108,
-  "version_name": "2.55.2-mic-fix",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v108/bryans-ai-embedded.apk",
-  "sha256": "0c6ee6a97f708d378bf52f003aa03cd292442fc7dd13c2b7a0d83c16c03c8f65",
-  "notes": "Mic first-words fix: tap the mic, wait for the beep and 'Listening now', then talk — capture starts immediately, Google/Samsung speech goes first (on-device is the offline fallback), and early words are never dropped from the transcript. Date/time, battery, storage, version, and guest messages left are answered from the device, never guessed. Motive logbook link added (menu, Tools, trucker card, 'open my logbook'). Hosted guest replies now stream with a non-streaming fallback.",
-  "size": 8744819
+  "version_code": 109,
+  "version_name": "2.55.3-mic-tail",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v109/bryans-ai-embedded.apk",
+  "sha256": "6b7ef3a4cf60b0ed1400b458174b61a90047c95c195bbf95c8fa7ced306ada65",
+  "notes": "Mic tail fix: the end of your sentence is no longer cut off \u2014 after a final result Top Speed keeps listening a couple of seconds and merges late words before sending (tap stop to send instantly). Now-playing awareness: ask what's playing, is Spotify connected, or say it's connected right now can't you see it, and it answers with the real track. Self-knowledge: ask its name, what app this is, version, guest or owner, what brain it's using, who made it \u2014 honest answers, no secrets to guests.",
+  "size": 8753011
 }
