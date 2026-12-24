@@ -1,8 +1,8 @@
 {
-  "version_code": 103,
-  "version_name": "2.54.10-menu-clean",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v103/bryans-ai-embedded.apk",
-  "sha256": "18f1745e33ccc946708c453712fb3bfb81335a85954d469904812cb57bc50577",
-  "notes": "Recent chats removed from menu; only the selected tool is green (none if none selected); Bootstrap preview cards tappable to edit title/text (saved on device, Copy/Download use edits).",
-  "size": 8716147
+  "version_code": 104,
+  "version_name": "2.54.11-highlighter-fix",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v104/bryans-ai-embedded.apk",
+  "sha256": "368e3c0500f1da4834638998583c79b81a5cfdc612a99bd321cde03142f5a402",
+  "notes": "Highlighter fix: selected text and applied highlight now match the exact chosen color (yellow/green/pink/blue/orange); compact two-row highlighter panel with round color circles, Remove and close; copy-first long-press kept.",
+  "size": 8703859
 }
