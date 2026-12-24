@@ -1,8 +1,8 @@
 {
-  "version_code": 92,
-  "version_name": "2.53.4-tap-links",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v92/bryans-ai-embedded.apk",
-  "sha256": "c59a75e03a365726c073b39b23a584d9a8e7e2f50ada000a3c227e0b6d78620b",
-  "notes": "Single-tap links, Wikipedia answer stays in app, browser search fix (no example.com), focus routing, App Builder result stays, Phone call dialer + TextNow + Wi-Fi calling settings.",
-  "size": 8679283
+  "version_code": 93,
+  "version_name": "2.54.0-place-lookup",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v93/bryans-ai-embedded.apk",
+  "sha256": "2e3e15205cd6c5a576b9eb8e4950a32fbf80b431792c029e122763247a80dc46",
+  "notes": "Chat place lookup: ask for a business phone number/address/hours and Top Speed finds it (OpenStreetMap + web) with tap-to-call. Find anything on the web with sources.",
+  "size": 8691571
 }
