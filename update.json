@@ -1,8 +1,8 @@
 {
-  "version_code": 95,
-  "version_name": "2.54.2-kb-hud",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v95/bryans-ai-embedded.apk",
-  "sha256": "348266f3ede45a20a997d021dd083d0eae9d0bacf6e81261e4cce452ba09b16e",
-  "notes": "Message box on top with PC keyboard below full width (label tappable, smaller/right); HUD flashlight boost + Google Maps destination + how-to; black-screen fixes after HUD/Spotify tap; Spotify shuffle/repeat/volume/seek controls; TextNow opens TextNow (Play install if missing), never X.",
+  "version_code": 96,
+  "version_name": "2.54.3-top-hat",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v96/bryans-ai-embedded.apk",
+  "sha256": "e276173e26f22639fdefc9d6d10eaa177b0a97ac50f48fc1e37bd5839ca565eb",
+  "notes": "One-tap \ud83c\udfa9 top hat button right in the message composer, next to emoji/mic; top hat also first in the emoji picker and PC keyboard emoji row.",
   "size": 8695667
 }
