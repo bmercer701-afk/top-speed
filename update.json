@@ -1,8 +1,8 @@
 {
-  "version_code": 94,
-  "version_name": "2.54.1-iheart",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v94/bryans-ai-embedded.apk",
-  "sha256": "25adddffe3b0a9f5a19dcd00693e4f6ec5f1b8b61109992bf97b50adee853b0e",
-  "notes": "iHeartRadio: menu + Tools button and chat command open the iHeart app, with iheart.com web fallback.",
-  "size": 8691571
+  "version_code": 95,
+  "version_name": "2.54.2-kb-hud",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v95/bryans-ai-embedded.apk",
+  "sha256": "348266f3ede45a20a997d021dd083d0eae9d0bacf6e81261e4cce452ba09b16e",
+  "notes": "Message box on top with PC keyboard below full width (label tappable, smaller/right); HUD flashlight boost + Google Maps destination + how-to; black-screen fixes after HUD/Spotify tap; Spotify shuffle/repeat/volume/seek controls; TextNow opens TextNow (Play install if missing), never X.",
+  "size": 8695667
 }
