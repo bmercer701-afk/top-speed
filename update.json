@@ -1,8 +1,8 @@
 {
-  "version_code": 100,
-  "version_name": "2.54.7-copy-first",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v100/bryans-ai-embedded.apk",
-  "sha256": "9b0425c97d492005ce4bc1c6e933212b972cb157655d44d0ac480e1acaf88a41",
-  "notes": "Long-press chat copy fixed: Copy text is first and big on top of the menu (Copy selected text when text is selected, with Copied confirmation and clipboard fallback), Share/Snippet/Close next, reactions and highlighter compact below so they no longer cover the message; an armed highlighter color no longer hijacks long-press. Includes v99 Wi-Fi calling, v98 Bootstrap connect/private Tor route, DuckDuckGo, truck parking/fuel hunter/Truck GPS.",
-  "size": 8699763
+  "version_code": 101,
+  "version_name": "2.54.8-alpha-tools",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v101/bryans-ai-embedded.apk",
+  "sha256": "c39303958d6385e24ed6b0f9c512b7d3d86f6173f77082c6ea0c5b6c45c80a65",
+  "notes": "Tools A-Z everywhere: Tools chips/cards, drawer menu, native Tools list alphabetical for guest/user/owner (hidden role items stay hidden). iHeart playlist/station link import in radio card (saved on device; no public iHeart playlist API). Includes v100 copy-first.",
+  "size": 8712051
 }
