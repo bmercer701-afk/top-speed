@@ -1,8 +1,8 @@
 {
-  "version_code": 98,
-  "version_name": "2.54.5-bootstrap-connect",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v98/bryans-ai-embedded.apk",
-  "sha256": "08b8fa25a52ff5b6739913a318d9a535d561696e5be8588e9ac0c3b814733e8e",
-  "notes": "Bootstrap preview fixed (same-origin framing + blob preview, no ERR_BLOCKED_BY_RESPONSE); one-tap Connect Bootstrap automatically, no fields, Direct or Private route Tor via Orbot (honest: no built-in Tor); DuckDuckGo search option in browser + quick settings; buried features surfaced in Tools/drawer/search; truck parking finder + fuel price hunter + Truck GPS height/weight/length restriction warnings (honest data limits); chips no longer overlap.",
+  "version_code": 99,
+  "version_name": "2.54.6-wifi-calling",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v99/bryans-ai-embedded.apk",
+  "sha256": "63a26709f681cb1217e4a6dbf5d24164c472929a89b92009e52eb919432f6ee2",
+  "notes": "Wi-Fi calling option up front in the Phone caller: Turn on Wi-Fi calling opens Wi-Fi calling settings, Wi-Fi settings button, drawer/Tools Wi-Fi calling entry. Includes v98 Bootstrap connect/private Tor route, DuckDuckGo option, surfaced features, truck parking/fuel hunter/Truck GPS warnings, chips fix.",
   "size": 8695667
 }
