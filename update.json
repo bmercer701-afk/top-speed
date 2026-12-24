@@ -1,8 +1,8 @@
 {
-  "version_code": 101,
-  "version_name": "2.54.8-alpha-tools",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v101/bryans-ai-embedded.apk",
-  "sha256": "c39303958d6385e24ed6b0f9c512b7d3d86f6173f77082c6ea0c5b6c45c80a65",
-  "notes": "Tools A-Z everywhere: Tools chips/cards, drawer menu, native Tools list alphabetical for guest/user/owner (hidden role items stay hidden). iHeart playlist/station link import in radio card (saved on device; no public iHeart playlist API). Includes v100 copy-first.",
+  "version_code": 102,
+  "version_name": "2.54.9-wifi-call",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v102/bryans-ai-embedded.apk",
+  "sha256": "9d39be7bbfe121da3009ae0c57cc250597fa054ae161f22316575abb01da5716",
+  "notes": "Call via Wi-Fi calling button: checks Wi-Fi + Wi-Fi calling on, hands number to Phone where call routes over Wi-Fi (carrier IMS, carrier must support it); opens Wi-Fi calling settings if not ready. Includes v101 Tools A-Z + iHeart playlist link import.",
   "size": 8712051
 }
