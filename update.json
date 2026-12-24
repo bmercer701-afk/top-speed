@@ -1,8 +1,8 @@
 {
-  "version_code": 99,
-  "version_name": "2.54.6-wifi-calling",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v99/bryans-ai-embedded.apk",
-  "sha256": "63a26709f681cb1217e4a6dbf5d24164c472929a89b92009e52eb919432f6ee2",
-  "notes": "Wi-Fi calling option up front in the Phone caller: Turn on Wi-Fi calling opens Wi-Fi calling settings, Wi-Fi settings button, drawer/Tools Wi-Fi calling entry. Includes v98 Bootstrap connect/private Tor route, DuckDuckGo option, surfaced features, truck parking/fuel hunter/Truck GPS warnings, chips fix.",
-  "size": 8695667
+  "version_code": 100,
+  "version_name": "2.54.7-copy-first",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v100/bryans-ai-embedded.apk",
+  "sha256": "9b0425c97d492005ce4bc1c6e933212b972cb157655d44d0ac480e1acaf88a41",
+  "notes": "Long-press chat copy fixed: Copy text is first and big on top of the menu (Copy selected text when text is selected, with Copied confirmation and clipboard fallback), Share/Snippet/Close next, reactions and highlighter compact below so they no longer cover the message; an armed highlighter color no longer hijacks long-press. Includes v99 Wi-Fi calling, v98 Bootstrap connect/private Tor route, DuckDuckGo, truck parking/fuel hunter/Truck GPS.",
+  "size": 8699763
 }
