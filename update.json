@@ -1,8 +1,8 @@
 {
-  "version_code": 107,
-  "version_name": "2.55.1-settings-order",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v107/bryans-ai-embedded.apk",
-  "sha256": "1da8d9a0b4e64d6604957a951a87ec9a638e65f48efc2b1a928ac0af34410043",
-  "notes": "Account sign-in first: the first page and the top of Settings now put account sign-in (and owner sign-in on the owner's device) right up front, with Continue as guest kept. Settings order fixed: account, brain, app updates, voice, security, backup, legal, then tools like ABC language. Native Settings gets account + brain cards on top and voice diagnostics collapsed behind a tap. Guest brain stays locked; owner rules unchanged.",
-  "size": 8712051
+  "version_code": 108,
+  "version_name": "2.55.2-mic-fix",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v108/bryans-ai-embedded.apk",
+  "sha256": "0c6ee6a97f708d378bf52f003aa03cd292442fc7dd13c2b7a0d83c16c03c8f65",
+  "notes": "Mic first-words fix: tap the mic, wait for the beep and 'Listening now', then talk — capture starts immediately, Google/Samsung speech goes first (on-device is the offline fallback), and early words are never dropped from the transcript. Date/time, battery, storage, version, and guest messages left are answered from the device, never guessed. Motive logbook link added (menu, Tools, trucker card, 'open my logbook'). Hosted guest replies now stream with a non-streaming fallback.",
+  "size": 8744819
 }
