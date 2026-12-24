@@ -1,8 +1,8 @@
 {
-  "version_code": 93,
-  "version_name": "2.54.0-place-lookup",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v93/bryans-ai-embedded.apk",
-  "sha256": "2e3e15205cd6c5a576b9eb8e4950a32fbf80b431792c029e122763247a80dc46",
-  "notes": "Chat place lookup: ask for a business phone number/address/hours and Top Speed finds it (OpenStreetMap + web) with tap-to-call. Find anything on the web with sources.",
+  "version_code": 94,
+  "version_name": "2.54.1-iheart",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v94/bryans-ai-embedded.apk",
+  "sha256": "25adddffe3b0a9f5a19dcd00693e4f6ec5f1b8b61109992bf97b50adee853b0e",
+  "notes": "iHeartRadio: menu + Tools button and chat command open the iHeart app, with iheart.com web fallback.",
   "size": 8691571
 }
