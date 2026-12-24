@@ -1,8 +1,8 @@
 {
-  "version_code": 102,
-  "version_name": "2.54.9-wifi-call",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v102/bryans-ai-embedded.apk",
-  "sha256": "9d39be7bbfe121da3009ae0c57cc250597fa054ae161f22316575abb01da5716",
-  "notes": "Call via Wi-Fi calling button: checks Wi-Fi + Wi-Fi calling on, hands number to Phone where call routes over Wi-Fi (carrier IMS, carrier must support it); opens Wi-Fi calling settings if not ready. Includes v101 Tools A-Z + iHeart playlist link import.",
-  "size": 8712051
+  "version_code": 103,
+  "version_name": "2.54.10-menu-clean",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v103/bryans-ai-embedded.apk",
+  "sha256": "18f1745e33ccc946708c453712fb3bfb81335a85954d469904812cb57bc50577",
+  "notes": "Recent chats removed from menu; only the selected tool is green (none if none selected); Bootstrap preview cards tappable to edit title/text (saved on device, Copy/Download use edits).",
+  "size": 8716147
 }
