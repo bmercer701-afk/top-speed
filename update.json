@@ -1,8 +1,8 @@
 {
-  "version_code": 91,
-  "version_name": "2.53.3-wiki-fix",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v91/bryans-ai-embedded.apk",
-  "sha256": "b46fb9e2d047d3d2a6d1a0d53b04abfd9f31558b1498f365d1f99567f68919bf",
-  "notes": "Audit fix Bryan: HUD in toolbox, wake sensitivity up, Wikipedia guest fix + keyboard, Google/Facebook/Play links, emoji keyboard row.",
-  "size": 8675187
+  "version_code": 92,
+  "version_name": "2.53.4-tap-links",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v92/bryans-ai-embedded.apk",
+  "sha256": "c59a75e03a365726c073b39b23a584d9a8e7e2f50ada000a3c227e0b6d78620b",
+  "notes": "Single-tap links, Wikipedia answer stays in app, browser search fix (no example.com), focus routing, App Builder result stays, Phone call dialer + TextNow + Wi-Fi calling settings.",
+  "size": 8679283
 }
