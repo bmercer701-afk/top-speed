@@ -1,8 +1,8 @@
 {
-  "version_code": 109,
-  "version_name": "2.55.3-mic-tail",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v109/bryans-ai-embedded.apk",
-  "sha256": "6b7ef3a4cf60b0ed1400b458174b61a90047c95c195bbf95c8fa7ced306ada65",
-  "notes": "Mic tail fix: the end of your sentence is no longer cut off \u2014 after a final result Top Speed keeps listening a couple of seconds and merges late words before sending (tap stop to send instantly). Now-playing awareness: ask what's playing, is Spotify connected, or say it's connected right now can't you see it, and it answers with the real track. Self-knowledge: ask its name, what app this is, version, guest or owner, what brain it's using, who made it \u2014 honest answers, no secrets to guests.",
-  "size": 8753011
+  "version_code": 110,
+  "version_name": "2.55.4-concise",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v110/bryans-ai-embedded.apk",
+  "sha256": "551eadf85ac6c970b6bf12b8d87704f9620f2c59eee8d179af70ba098d15d908",
+  "notes": "Concise answers: simple questions (like cats) get a short 2-4 sentence answer first, no encyclopedia dump; ask 'tell me more in detail' for the long version. Wikipedia chat summaries trimmed to two sentences with the full article one tap away. App Builder no-account fix: the No-account version button now builds immediately instead of re-asking, and guest App Builder with no brain connected builds an honest built-in starter project so template, generate, and zip download work end to end.",
+  "size": 8761203
 }
