@@ -1,8 +1,8 @@
 {
-  "version_code": 96,
-  "version_name": "2.54.3-top-hat",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v96/bryans-ai-embedded.apk",
-  "sha256": "e276173e26f22639fdefc9d6d10eaa177b0a97ac50f48fc1e37bd5839ca565eb",
-  "notes": "One-tap \ud83c\udfa9 top hat button right in the message composer, next to emoji/mic; top hat also first in the emoji picker and PC keyboard emoji row.",
-  "size": 8695667
+  "version_code": 97,
+  "version_name": "2.54.4-update-route",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v97/bryans-ai-embedded.apk",
+  "sha256": "071ebe36bce3502a55b3d7485bca901eea8a430ef037c21916c5bda99ea4c901",
+  "notes": "Check for updates stays on App updates for every role (no guest/account landing, no logout); iHeartRadio in Tools/drawer/quick settings; Spotify Connect device picker (phone/TV) with in-app Play; iHeart open/cast guidance.",
+  "size": 8703859
 }
