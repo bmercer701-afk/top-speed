@@ -1,8 +1,8 @@
 {
-  "version_code": 106,
-  "version_name": "2.55.0-hosted-brain",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v106/bryans-ai-embedded.apk",
-  "sha256": "1daec3d11c9f95cb0f2a56f3d8590d84d4bd2f17607c5355eed815493a7a818f",
-  "notes": "Hosted brain: fresh guest/account phones now get smart chat included, no key to add, with a daily guest amount and full Top Speed for more. If the owner connected a brain on this device, guest chat still uses that same device brain and guests still can't control it. Owner mode is unchanged and never uses the hosted brain. Commands still run locally first and keep working offline.",
-  "size": 8720243
+  "version_code": 107,
+  "version_name": "2.55.1-settings-order",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v107/bryans-ai-embedded.apk",
+  "sha256": "1da8d9a0b4e64d6604957a951a87ec9a638e65f48efc2b1a928ac0af34410043",
+  "notes": "Account sign-in first: the first page and the top of Settings now put account sign-in (and owner sign-in on the owner's device) right up front, with Continue as guest kept. Settings order fixed: account, brain, app updates, voice, security, backup, legal, then tools like ABC language. Native Settings gets account + brain cards on top and voice diagnostics collapsed behind a tap. Guest brain stays locked; owner rules unchanged.",
+  "size": 8712051
 }
