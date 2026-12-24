@@ -1,8 +1,8 @@
 {
-  "version_code": 110,
-  "version_name": "2.55.4-concise",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v110/bryans-ai-embedded.apk",
-  "sha256": "551eadf85ac6c970b6bf12b8d87704f9620f2c59eee8d179af70ba098d15d908",
-  "notes": "Concise answers: simple questions (like cats) get a short 2-4 sentence answer first, no encyclopedia dump; ask 'tell me more in detail' for the long version. Wikipedia chat summaries trimmed to two sentences with the full article one tap away. App Builder no-account fix: the No-account version button now builds immediately instead of re-asking, and guest App Builder with no brain connected builds an honest built-in starter project so template, generate, and zip download work end to end.",
+  "version_code": 111,
+  "version_name": "2.55.5-stop",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v111/bryans-ai-embedded.apk",
+  "sha256": "024e572c26af3ca927bb3b36adf84f3fb80b91d790d933f69fc82ece49a8538d",
+  "notes": "Stop-talking barge-in: while Top Speed is speaking, say stop, stop talking, be quiet, or Hey Top Speed and it silences immediately, cancels queued speech, and listens for your next command. Tapping the mic or Stop button also cuts it off mid-sentence, and a stopped reply never restarts itself. Voice pass: wake reliability, conversation follow-up after stop, mic ready cue and tail capture kept, music ducking restored after interruption, honest voice diagnostics. Wake stays off by default; tap-to-talk is primary.",
   "size": 8761203
 }
