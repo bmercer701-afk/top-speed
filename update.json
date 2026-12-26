@@ -1,8 +1,8 @@
 {
-  "version_code": 120,
-  "version_name": "2.57.7-screenshot-paste",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v120/bryans-ai-embedded.apk",
-  "sha256": "c16e3e8e95b6e993dbbc3d6f315bcf50487f7914ca52c3db616415b6b7ec4dec",
-  "notes": "Screenshot attach fixed: tapping the screenshot-ready thumbnail or dashed box attaches it and shows it above the message bar \u2014 never zoom. Clipboard pictures work: Samsung keyboard Clipboard, select one or several screenshots, insert \u2014 they attach above the message bar (up to 4, each removable), then Send to have them read. Reaction badge sits on the bubble corner like Muse, not underneath. Long-press menu compact: reactions row + Copy/Share/Close, highlight/snippet secondary, no selection blobs covering buttons, message stays visible. Text selection: Copy full never selects/highlights; selected text shows Copy/Share/Highlight actions; user-sent bubbles and composer text selectable. Layout cleaned: slim header/hero, screenshot/attach bars as cards, room for messages and keyboard, no overlap. File access routing: ask for a file/Drive/Downloads and the picker opens automatically with why explained, tap-box fallbacks, returned file evaluated in chat \u2014 no dead end. Self-test 58 checks.",
-  "size": 8920947
+  "version_code": 121,
+  "version_name": "2.57.8-downloads-direct",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v121/bryans-ai-embedded.apk",
+  "sha256": "d7ecd01e71b2c9bdca796cd5360b4f74825371506c56e9348eaa539b2e18ec55",
+  "notes": "Downloads direct: 'Route me to my downloads on my phone', 'Open downloads', and the follow-up 'I can't I need you to do it' now open Downloads/My Files directly on the first ask \u2014 short 'Opening Downloads now' message with tap boxes, never a can't-launch/tap-the-icon lecture. Same direct routing for Drive and My Files; attach/evaluate a file opens the picker directly. Everything from v120 preserved (screenshot attach, clipboard pictures, reaction corner, clean long-press/layout). Self-test 60 checks.",
+  "size": 8929139
 }
