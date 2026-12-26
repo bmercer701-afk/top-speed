@@ -1,8 +1,8 @@
 {
-  "version_code": 116,
-  "version_name": "2.57.3-clean-chat",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v116/bryans-ai-embedded.apk",
-  "sha256": "3b6f863452c70d968ea99b14ef1925f10f1bdcaaea169d15832ae12b4861f240",
-  "notes": "Clean chat: weather/morning recap/I'm hungry chips removed \u2014 just ask in chat. Every Tools item by plain name, just-ask routing, App Builder explain-first with option buttons and guided GitHub/Cloudflare/Play next steps, knowledge related topics, helpful next-step buttons, automated self-test (run tests), ER garble fix with closest ER options within 100 miles opening Maps directly, near-me radius at least 100 miles, composer autocorrect off.",
-  "size": 8830835
+  "version_code": 117,
+  "version_name": "2.57.4-login-align",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v117/bryans-ai-embedded.apk",
+  "sha256": "705eff16ab907d6fcea0c72f7482992e56fe6f79b7479049926b55cff555c825",
+  "notes": "Clean Muse-like chat: slim header, hamburger menu top-right guest/account, no duplicate bottom nav, composer above keyboard, owner login aligned then back to chat. ER closest first with city tap options (Rolla before Salem). Tina idle/working with live activity. App Builder AI full starter, Termux loop, no trucking examples unless asked, Rust Cargo one-paste. Copy full message/code, share-return restore, language-aware Run, relevant next steps only, explain before taking you to an app, error-paste auto-fix, Ctrl-C/~$ guidance, voice garble (turn mugs=Termux), emotion-aware tone, numbers as digits, picture tap zoom, softer green professional look, self-test 31 checks.",
+  "size": 8855411
 }
