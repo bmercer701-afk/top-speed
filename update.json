@@ -1,8 +1,8 @@
 {
-  "version_code": 122,
-  "version_name": "2.57.9-vision-context",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v122/bryans-ai-embedded.apk",
-  "sha256": "32e4065f904f020558ce909bc8dd36f78caacf0ffaf6f8efe17085cb1b06f315",
-  "notes": "Vision context (recognizes another AI chat screenshot, relates it to the conversation/test, \ud83c\udfa9 top hat), clipboard multiple screenshots first try (batch attach, serialized native), smaller attach card, screenshot-ready clears after attach, remaining options reappear under newest message, Continue tap box, each code block labeled with small no-wrap Copy/Share pills, no truncated code (complete files or Continue, higher token budget), App Builder full starter. Self-test 68 checks.",
-  "size": 8920947
+  "version_code": 123,
+  "version_name": "2.57.10-signin",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v123/bryans-ai-embedded.apk",
+  "sha256": "86bdf4696f8811b7fa3ec78f1c2bca2d489bc735ee34861e240567f33b56b5be",
+  "notes": "Owner/account sign-in chat routing opens sign-in in-app, never Maps; Back from chat reaches home/sign-in first (no Leave trap, no closing app); password eye show/hide on account + owner sign-in; passwords savable (autofill hints + credential manager offer); Tina: ask me something about someone or something. Self-test 73 checks.",
+  "size": 8937331
 }
