@@ -1,8 +1,8 @@
 {
-  "version_code": 111,
-  "version_name": "2.55.5-stop",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v111/bryans-ai-embedded.apk",
-  "sha256": "024e572c26af3ca927bb3b36adf84f3fb80b91d790d933f69fc82ece49a8538d",
-  "notes": "Stop-talking barge-in: while Top Speed is speaking, say stop, stop talking, be quiet, or Hey Top Speed and it silences immediately, cancels queued speech, and listens for your next command. Tapping the mic or Stop button also cuts it off mid-sentence, and a stopped reply never restarts itself. Voice pass: wake reliability, conversation follow-up after stop, mic ready cue and tail capture kept, music ducking restored after interruption, honest voice diagnostics. Wake stays off by default; tap-to-talk is primary.",
-  "size": 8761203
+  "version_code": 112,
+  "version_name": "2.56.0-chat-layout",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v112/bryans-ai-embedded.apk",
+  "sha256": "75b1bdfc48521dfc0fff5d514b5836f61018f581a2f39ec664dff92b91585e10",
+  "notes": "Chat-first layout for guest and account users, like Muse: a clean chat screen with a three-tab dropdown menu (Chat, Tools, Settings) up top instead of the app-style layout. Everything happens in the chat text — weather, near me, reminders, recap, memory and more run as chat commands with results in chat; interactive tools open one focused card with a Back to chat button. Tools menu is A-Z and only shows tools your mode can use. Account sign-in stays at the top of the first page, guests still cannot control the brain, and owner mode is unchanged.",
+  "size": 8753011
 }
