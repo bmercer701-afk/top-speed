@@ -1,8 +1,8 @@
 {
-  "version_code": 112,
-  "version_name": "2.56.0-chat-layout",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v112/bryans-ai-embedded.apk",
-  "sha256": "75b1bdfc48521dfc0fff5d514b5836f61018f581a2f39ec664dff92b91585e10",
-  "notes": "Chat-first layout for guest and account users, like Muse: a clean chat screen with a three-tab dropdown menu (Chat, Tools, Settings) up top instead of the app-style layout. Everything happens in the chat text — weather, near me, reminders, recap, memory and more run as chat commands with results in chat; interactive tools open one focused card with a Back to chat button. Tools menu is A-Z and only shows tools your mode can use. Account sign-in stays at the top of the first page, guests still cannot control the brain, and owner mode is unchanged.",
-  "size": 8753011
+  "version_code": 113,
+  "version_name": "2.57.0-knowledge-spotify",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v113/bryans-ai-embedded.apk",
+  "sha256": "04c6abbdcc6537c36550bd6413d0163f77cda89d9da06d5c56855ec509e31c6b",
+  "notes": "Guest/account Spotify is now your own: Tools > Spotify (your own) opens/connects YOUR Spotify (Bryan's stays locked), with search, your playlists, disconnect, and free radio. Knowledge library answers general questions right in chat, offline facts first, short answer then detail on request, Wikipedia/search with sources for the rest. Tina animated working indicator while Top Speed thinks. Follow-ups/loose ends, photo/screenshot recognition for guest/account own pictures, truth-first personality with a little dry humor, all-in-one AI branding. Owner layout unchanged.",
+  "size": 8802163
 }
