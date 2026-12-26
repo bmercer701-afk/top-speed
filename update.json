@@ -1,8 +1,8 @@
 {
-  "version_code": 121,
-  "version_name": "2.57.8-downloads-direct",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v121/bryans-ai-embedded.apk",
-  "sha256": "d7ecd01e71b2c9bdca796cd5360b4f74825371506c56e9348eaa539b2e18ec55",
-  "notes": "Downloads direct: 'Route me to my downloads on my phone', 'Open downloads', and the follow-up 'I can't I need you to do it' now open Downloads/My Files directly on the first ask \u2014 short 'Opening Downloads now' message with tap boxes, never a can't-launch/tap-the-icon lecture. Same direct routing for Drive and My Files; attach/evaluate a file opens the picker directly. Everything from v120 preserved (screenshot attach, clipboard pictures, reaction corner, clean long-press/layout). Self-test 60 checks.",
-  "size": 8929139
+  "version_code": 122,
+  "version_name": "2.57.9-vision-context",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v122/bryans-ai-embedded.apk",
+  "sha256": "32e4065f904f020558ce909bc8dd36f78caacf0ffaf6f8efe17085cb1b06f315",
+  "notes": "Vision context (recognizes another AI chat screenshot, relates it to the conversation/test, \ud83c\udfa9 top hat), clipboard multiple screenshots first try (batch attach, serialized native), smaller attach card, screenshot-ready clears after attach, remaining options reappear under newest message, Continue tap box, each code block labeled with small no-wrap Copy/Share pills, no truncated code (complete files or Continue, higher token budget), App Builder full starter. Self-test 68 checks.",
+  "size": 8920947
 }
