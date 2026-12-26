@@ -1,8 +1,8 @@
 {
-  "version_code": 118,
-  "version_name": "2.57.5-option-boxes",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v118/bryans-ai-embedded.apk",
-  "sha256": "1b789347f357017895b632d860032f8256d4008960f0b5756bf8946b9f7b9214",
-  "notes": "Muse-style larger tappable next-step boxes: full-width stacked dashed-outline boxes with a clear 'What would you like to do next?' question, context-aware from what Top Speed just did (ER directions/call/another, App Builder ran/error/add feature/publish, picture zoom/explain, named-app Play Store download ask-first, no irrelevant Play Store). Vision describes only what is visible \u2014 no invented names, apps, or system messages, uncertain says so, concise. Stay on the ask: no unsolicited software-refresh plans, no trucker framing unless asked, no long code unless requested. Deep comprehension: intent over keywords, context/history, garbled voice charitable, statement vs request (telling it Muse helps polish = acknowledge, not plan/code), follow-up pronouns, emotion, numbers as digits, clarify only when truly ambiguous. Voice repeated phrases deduped. Softer professional user bubble. Screenshot ready-to-paste: tap composer after a screenshot, thumbnail shows above composer, one tap attaches, dismissible, no auto-send. Self-test 39 checks.",
-  "size": 8875891
+  "version_code": 119,
+  "version_name": "2.57.6-global",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v119/bryans-ai-embedded.apk",
+  "sha256": "37882009dfa4118ebd9535b5cbeb63ddac6ee5a2e332a6adae88ab31da58eed1",
+  "notes": "Global knowledge in chat, all modes, no brain needed: timezone answered as timezone (device America/Chicago = Central CST/CDT, not clock time), date/time/day, where am I city/state/country from GPS, unit conversions (mi/km, F/C, lb/kg, gal/L and more), currency basics, US state + country capitals, time zone offsets/differences, common constants. No duplicate numbered answers. ER place name shown once. Situational + self awareness: knows itself/version/mode, what you just asked/said, screenshot/app context, guides next tap, never invents. Self-improvement: tell it what to fix about itself \u2014 saved to memory/behavior immediately + polish list with next-step boxes, honest it cannot rebuild its own APK. Self-fix patch: writes its own patch file, downloadable/shareable, share back for next build; behavior now, code queued, you tap Install. Share file/APK to Top Speed or attach File/APK in chat: evaluates version/hash/permissions/what changed, no silent install; shared code runs safely (JS in-app, Python/Rust via Termux) with output explained. Drive/Downloads: honest no direct access, tap routes to attach/open/share. Self-test 50 checks.",
+  "size": 8912755
 }
