@@ -1,8 +1,8 @@
 {
-  "version_code": 115,
-  "version_name": "2.57.2-vision-reply",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v115/bryans-ai-embedded.apk",
-  "sha256": "a32b89401776afeccc4f928005d9ca11783241ce85c3f9b4bf0539a2d28c6832",
-  "notes": "Picture fix: sending a photo now actually reaches the vision brain and gets a reply saying what Top Speed thinks it is \u2014 every send, owner/guest/account. Attach up to 4 pictures and they are read together, numbered. Big photos shrink before sending, 45-second timeout with an honest message instead of silence, and Tina's working indicator always clears.",
-  "size": 8806259
+  "version_code": 116,
+  "version_name": "2.57.3-clean-chat",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v116/bryans-ai-embedded.apk",
+  "sha256": "3b6f863452c70d968ea99b14ef1925f10f1bdcaaea169d15832ae12b4861f240",
+  "notes": "Clean chat: weather/morning recap/I'm hungry chips removed \u2014 just ask in chat. Every Tools item by plain name, just-ask routing, App Builder explain-first with option buttons and guided GitHub/Cloudflare/Play next steps, knowledge related topics, helpful next-step buttons, automated self-test (run tests), ER garble fix with closest ER options within 100 miles opening Maps directly, near-me radius at least 100 miles, composer autocorrect off.",
+  "size": 8830835
 }
