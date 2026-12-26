@@ -1,8 +1,8 @@
 {
-  "version_code": 113,
-  "version_name": "2.57.0-knowledge-spotify",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v113/bryans-ai-embedded.apk",
-  "sha256": "04c6abbdcc6537c36550bd6413d0163f77cda89d9da06d5c56855ec509e31c6b",
-  "notes": "Guest/account Spotify is now your own: Tools > Spotify (your own) opens/connects YOUR Spotify (Bryan's stays locked), with search, your playlists, disconnect, and free radio. Knowledge library answers general questions right in chat, offline facts first, short answer then detail on request, Wikipedia/search with sources for the rest. Tina animated working indicator while Top Speed thinks. Follow-ups/loose ends, photo/screenshot recognition for guest/account own pictures, truth-first personality with a little dry humor, all-in-one AI branding. Owner layout unchanged.",
-  "size": 8802163
+  "version_code": 114,
+  "version_name": "2.57.1-photo-camera",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v114/bryans-ai-embedded.apk",
+  "sha256": "d8dae953180b638c05b83ca140ccad698f0aca7251d95811764ffa5268decf0d",
+  "notes": "Photos now opens your saved photos/Google Photos first (Files/Downloads is its own option). Camera fixed: permission asked first, honest message if denied. Nearest place/ER: fresh location every time, city identified from GPS, quick reply with Google Maps link, say yes or tap to open. Take me to Facebook/Spotify/Maps/YouTube opens directly in every mode; account users link their own stuff, guests try-it only, owner fullest. Everything separate per user.",
+  "size": 8810355
 }
