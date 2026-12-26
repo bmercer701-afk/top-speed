@@ -1,8 +1,8 @@
 {
-  "version_code": 119,
-  "version_name": "2.57.6-global",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v119/bryans-ai-embedded.apk",
-  "sha256": "37882009dfa4118ebd9535b5cbeb63ddac6ee5a2e332a6adae88ab31da58eed1",
-  "notes": "Global knowledge in chat, all modes, no brain needed: timezone answered as timezone (device America/Chicago = Central CST/CDT, not clock time), date/time/day, where am I city/state/country from GPS, unit conversions (mi/km, F/C, lb/kg, gal/L and more), currency basics, US state + country capitals, time zone offsets/differences, common constants. No duplicate numbered answers. ER place name shown once. Situational + self awareness: knows itself/version/mode, what you just asked/said, screenshot/app context, guides next tap, never invents. Self-improvement: tell it what to fix about itself \u2014 saved to memory/behavior immediately + polish list with next-step boxes, honest it cannot rebuild its own APK. Self-fix patch: writes its own patch file, downloadable/shareable, share back for next build; behavior now, code queued, you tap Install. Share file/APK to Top Speed or attach File/APK in chat: evaluates version/hash/permissions/what changed, no silent install; shared code runs safely (JS in-app, Python/Rust via Termux) with output explained. Drive/Downloads: honest no direct access, tap routes to attach/open/share. Self-test 50 checks.",
-  "size": 8912755
+  "version_code": 120,
+  "version_name": "2.57.7-screenshot-paste",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v120/bryans-ai-embedded.apk",
+  "sha256": "c16e3e8e95b6e993dbbc3d6f315bcf50487f7914ca52c3db616415b6b7ec4dec",
+  "notes": "Screenshot attach fixed: tapping the screenshot-ready thumbnail or dashed box attaches it and shows it above the message bar \u2014 never zoom. Clipboard pictures work: Samsung keyboard Clipboard, select one or several screenshots, insert \u2014 they attach above the message bar (up to 4, each removable), then Send to have them read. Reaction badge sits on the bubble corner like Muse, not underneath. Long-press menu compact: reactions row + Copy/Share/Close, highlight/snippet secondary, no selection blobs covering buttons, message stays visible. Text selection: Copy full never selects/highlights; selected text shows Copy/Share/Highlight actions; user-sent bubbles and composer text selectable. Layout cleaned: slim header/hero, screenshot/attach bars as cards, room for messages and keyboard, no overlap. File access routing: ask for a file/Drive/Downloads and the picker opens automatically with why explained, tap-box fallbacks, returned file evaluated in chat \u2014 no dead end. Self-test 58 checks.",
+  "size": 8920947
 }
