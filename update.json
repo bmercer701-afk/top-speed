@@ -1,8 +1,8 @@
 {
-  "version_code": 123,
-  "version_name": "2.57.10-signin",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v123/bryans-ai-embedded.apk",
-  "sha256": "86bdf4696f8811b7fa3ec78f1c2bca2d489bc735ee34861e240567f33b56b5be",
-  "notes": "Owner/account sign-in chat routing opens sign-in in-app, never Maps; Back from chat reaches home/sign-in first (no Leave trap, no closing app); password eye show/hide on account + owner sign-in; passwords savable (autofill hints + credential manager offer); Tina: ask me something about someone or something. Self-test 73 checks.",
+  "version_code": 124,
+  "version_name": "2.57.11-app-builder",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v124/bryans-ai-embedded.apk",
+  "sha256": "6c9d05d29b0a260ef21cb00dffa009657ba4b2d0872af833de13b55124d210a6",
+  "notes": "App Builder routing: build me an AI / can you build me an AI / make me an AI assistant / build my app start the explain-first App Builder flow with large tap boxes and the FULL AI starter (chat, memory, commands, calculator, history, optional AI_API_KEY), never a tiny Hello World or minimal/dummy scaffold (dummy.bin/fake infer/manual folders rejected, one beginner Termux paste, tap-box next steps GitHub/Cloudflare/Play). Explicit hello-world examples still work. Clear App Builder link on chat/home owner+guest/account plus Tools. Next-step options fully visible above composer. Self-test 80 checks.",
   "size": 8937331
 }
