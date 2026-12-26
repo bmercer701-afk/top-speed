@@ -1,8 +1,8 @@
 {
-  "version_code": 117,
-  "version_name": "2.57.4-login-align",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v117/bryans-ai-embedded.apk",
-  "sha256": "705eff16ab907d6fcea0c72f7482992e56fe6f79b7479049926b55cff555c825",
-  "notes": "Clean Muse-like chat: slim header, hamburger menu top-right guest/account, no duplicate bottom nav, composer above keyboard, owner login aligned then back to chat. ER closest first with city tap options (Rolla before Salem). Tina idle/working with live activity. App Builder AI full starter, Termux loop, no trucking examples unless asked, Rust Cargo one-paste. Copy full message/code, share-return restore, language-aware Run, relevant next steps only, explain before taking you to an app, error-paste auto-fix, Ctrl-C/~$ guidance, voice garble (turn mugs=Termux), emotion-aware tone, numbers as digits, picture tap zoom, softer green professional look, self-test 31 checks.",
-  "size": 8855411
+  "version_code": 118,
+  "version_name": "2.57.5-option-boxes",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v118/bryans-ai-embedded.apk",
+  "sha256": "1b789347f357017895b632d860032f8256d4008960f0b5756bf8946b9f7b9214",
+  "notes": "Muse-style larger tappable next-step boxes: full-width stacked dashed-outline boxes with a clear 'What would you like to do next?' question, context-aware from what Top Speed just did (ER directions/call/another, App Builder ran/error/add feature/publish, picture zoom/explain, named-app Play Store download ask-first, no irrelevant Play Store). Vision describes only what is visible \u2014 no invented names, apps, or system messages, uncertain says so, concise. Stay on the ask: no unsolicited software-refresh plans, no trucker framing unless asked, no long code unless requested. Deep comprehension: intent over keywords, context/history, garbled voice charitable, statement vs request (telling it Muse helps polish = acknowledge, not plan/code), follow-up pronouns, emotion, numbers as digits, clarify only when truly ambiguous. Voice repeated phrases deduped. Softer professional user bubble. Screenshot ready-to-paste: tap composer after a screenshot, thumbnail shows above composer, one tap attaches, dismissible, no auto-send. Self-test 39 checks.",
+  "size": 8875891
 }
