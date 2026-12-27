@@ -1,8 +1,8 @@
 {
-  "version_code": 124,
-  "version_name": "2.57.11-app-builder",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v124/bryans-ai-embedded.apk",
-  "sha256": "6c9d05d29b0a260ef21cb00dffa009657ba4b2d0872af833de13b55124d210a6",
-  "notes": "App Builder routing: build me an AI / can you build me an AI / make me an AI assistant / build my app start the explain-first App Builder flow with large tap boxes and the FULL AI starter (chat, memory, commands, calculator, history, optional AI_API_KEY), never a tiny Hello World or minimal/dummy scaffold (dummy.bin/fake infer/manual folders rejected, one beginner Termux paste, tap-box next steps GitHub/Cloudflare/Play). Explicit hello-world examples still work. Clear App Builder link on chat/home owner+guest/account plus Tools. Next-step options fully visible above composer. Self-test 80 checks.",
-  "size": 8937331
+  "version_code": 125,
+  "version_name": "2.57.12-templates",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v125/bryans-ai-embedded.apk",
+  "sha256": "0d931841e0adcd69ec20e2e8153a321ad37948296b375aee5a7133f7eaa0cad4",
+  "notes": "App Builder conversational templates: 'I want to make an AI/app/game' asks plain questions (all-around AI first) with big tap boxes, then lays out a fresh complete tested starter from your answers \u2014 never skeleton/echo/Hello World/dummy scaffold, no I-70/trucker/cat examples unless you ask. Big options: Open Termux and run it (puts it in Termux for you when permission allows, clipboard fallback) / Copy to clipboard / Share, then It ran / Add feature / Error / Publish checklist GitHub-Cloudflare-Play. Spotify Play starts your own Spotify directly. Guest dropdown search never surfaces owner controls. Invite friends button (share sheet, you pick, nothing auto-sends). Brain tuning + hosted brain redeployed. Clean old Top Speed downloads (keep newest). Offline badge, larger text, haptics, smoother Tina. Self-test 93 checks.",
+  "size": 8961907
 }
