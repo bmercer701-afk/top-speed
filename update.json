@@ -1,8 +1,8 @@
 {
-  "version_code": 131,
-  "version_name": "2.57.18-tap-only",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v131/bryans-ai-embedded.apk",
-  "sha256": "735073d018e0e65969573834f9d5c01b07b04ab7f8614e14ac073dc4d96b847d",
-  "notes": "Bryan v130 live-test fixes: mic tap-only never auto-engages exit/re-enter (wake+conversation off migration), menu access in native header every screen guest+owner and keyboard-open, never invent Create New App/menu X, App Builder options persist leave/re-enter stage, composer sent text clears never refills, vision Termux success pkg not pip no contradiction and picture follow-up re-reads latest. Excalibur/builder order/guest Run/Tina/Spotify preserved. Self-test 151 checks.",
-  "size": 9043827
+  "version_code": 132,
+  "version_name": "2.57.19-login-tight",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v132/bryans-ai-embedded.apk",
+  "sha256": "6e8c8b81ac1fcc96e6e428ecd1245833a49cd800f21c95a497ba4f6cede637be",
+  "notes": "Bryan v131 live-test fixes: scrolling/swiping chat never resends or repeats messages/options (tap/send only, swipe-click swallowed, in-flight dedupe, options once); login page is Continue as guest/Account/Owner only with no chat/composer/chat menu, chat after choice; tight spacing last message-options-Tina-composer no big gap; guest+owner run test/run tests/self test routes self-test first; Not now dismisses options with no duplicates; Can you build me an AI and When you build me new AI start App Builder kind question. Mic tap-only/menu/Excalibur/builder order/guest/Tina/Spotify preserved. Self-test 157 checks.",
+  "size": 9035635
 }
