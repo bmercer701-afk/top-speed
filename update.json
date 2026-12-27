@@ -1,8 +1,8 @@
 {
-  "version_code": 130,
-  "version_name": "2.57.17-builder-flow",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v130/bryans-ai-embedded.apk",
-  "sha256": "71f0f53ce8597f17360dabbf454eab3d5f633d69e61806c15af7bd65df23c17f",
-  "notes": "Bryan v129 live-test fixes: guest Run in Termux again routing priority before coding toolbox, saved starter restores, no account wall. App Builder user-friendly order starter, run, add feature, brain key, publish; Want me to take you there now, paste in Termux press Enter type help; What feature Memory Voice Weather All of the above My own idea, Push Add feature paste Termux press Enter; brain key get-own-key route, key in Termux never chat. Excalibur named AI name preserved starter Termux help. Self-test 145 checks.",
+  "version_code": 131,
+  "version_name": "2.57.18-tap-only",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v131/bryans-ai-embedded.apk",
+  "sha256": "735073d018e0e65969573834f9d5c01b07b04ab7f8614e14ac073dc4d96b847d",
+  "notes": "Bryan v130 live-test fixes: mic tap-only never auto-engages exit/re-enter (wake+conversation off migration), menu access in native header every screen guest+owner and keyboard-open, never invent Create New App/menu X, App Builder options persist leave/re-enter stage, composer sent text clears never refills, vision Termux success pkg not pip no contradiction and picture follow-up re-reads latest. Excalibur/builder order/guest Run/Tina/Spotify preserved. Self-test 151 checks.",
   "size": 9043827
 }
