@@ -1,8 +1,8 @@
 {
-  "version_code": 135,
-  "version_name": "2.57.22-mic-name-cast",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v135/bryans-ai-embedded.apk",
-  "sha256": "387e1f5f5d8da39a1062d990feb839250706d91689a1e70118689035a7d45e1e",
-  "notes": "Bryan v134 live-test fixes: mic never auto-opens or reposts own reply (echo guard, tap-armed final, wake/conversation forced off once); builder acknowledges chosen name before kind/starter, asks name if none before package, Excalibur full sticks folder/greeting never Ex; Termux new session, paste never into running AI (quit guard in starter), verify complete files, RUN_COMMAND grantability detected (invisible-in-Settings Termux builds get honest paste path), Allow dialog stays, return auto-runs when granted; mirror/cast Top Speed to TV via Smart View/Chromecast honest limits; backup/crash report/update check in chat. v134 onboarding/logo/tools/weather preserved. Self-test 170 checks.",
-  "size": 8957811
+  "version_code": 136,
+  "version_name": "2.57.23-voice-rerun",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v136/bryans-ai-embedded.apk",
+  "sha256": "3d19c014f1aa3430f75d6c8b6ff3a7534a9272de9cc1ffda1ee060f08e1a4775",
+  "notes": "Bryan v135 live-test fixes: mic partial echo never auto-sends a garbled second bubble (partials only while tap-armed/recording, exactly one final per tap, tap-only); Termux:API dead Play link replaced with honest F-Droid-only route + signature-match warning, starter voice speaks via espeak installed inside Termux (no extra app needed), 'voice up weather' does both, weather uses actual location never hardcoded Rolla; composer clears after send and on return from Play/Termux, sent text never a draft; first Run in Termux paste present first trip (saved starter restored, clipboard re-copied on leave, permission screen first tap), Run in Termux again fresh paste after failure and any phrasing ('can we run in Termux again') guest no owner wall; smoke test loads main from its own folder and Termux block refuses wrong folder so an old main never runs, Charlotte full name sticks. v135 name/onboarding/logo/tools/weather preserved. Self-test 175 checks.",
+  "size": 8961907
 }
