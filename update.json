@@ -1,8 +1,8 @@
 {
-  "version_code": 128,
-  "version_name": "2.57.15-routing",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v128/bryans-ai-embedded.apk",
-  "sha256": "e2f662da8d687c49c6b0f63e7bf543bd195b51d87809f0df3ba5955edc8b74aa",
-  "notes": "Bryan v127 live-test fixes: Back chat to home/owner login page top, Back again Leave; logout login top; owner login chat top keyboard closed previous chat restored. Tap mic/chat bar scrolls bottom ready. Composer works every screen (Tools/Settings/Spotify build me an AI routes Chat App Builder), no overlap cards/code/options, X only with text clear-only. Sliding top chip row removed into menu. Play Spotify plays Bryan's Mix default directly, play/pause plain error, now-playing bar X hides while music keeps playing and reserves space. Starter Run/Copy/Share persist, never vanish/repeat kind. Termux Run auto-runs itself after Allow (code blocks too), smoke test matches starter and never overwrites main.py, lean scripts. Voice final-only partials replace (Run in tur/turm/Termux once, Excalibur), garbles term mucks/termites/turn mugs/muk/mux/turmeric/turmo = Termux. Listening text clean, + menu much smaller compact bubble. Self-test 133 checks.",
-  "size": 9023347
+  "version_code": 129,
+  "version_name": "2.57.16-guest-tina",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v129/bryans-ai-embedded.apk",
+  "sha256": "589eb5791c2aeab6ef249804c82cf20fe273b0942774cc5e5b0a66806cc5a0e9",
+  "notes": "Bryan v128 live-test fixes: owner sign-in/re-enter lands bottom restored chat keyboard closed; Back chat to login/home top then Leave, Tools/Settings Back to Chat never Leave first; no duplicate reprint/re-ask kind. Continue as guest truly Guest separate, guest Run in Termux again reruns starter no account wall. + menu whole thing much smaller compact bubble, screenshot tiny one-line, no Emoji Top hat kept. Tina working/idle visible owner+guest reserved space, Tap big mic text removed. Mic pauses Spotify while speaking resumes after. Termux auto-run new session never into running AI, quit guidance. Vision sharper, no guessing icons/keyboard, success not failure, truncated reply auto-continues. Player/composer reserve space. Self-test 141 checks.",
+  "size": 9027443
 }
