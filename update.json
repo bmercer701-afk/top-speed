@@ -1,8 +1,8 @@
 {
-  "version_code": 133,
-  "version_name": "2.57.20-login-logo",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v133/bryans-ai-embedded.apk",
-  "sha256": "f5d5fcd6a9f77c2471710c4ba117f967416f83a505c49834f6889f701231e571",
-  "notes": "Bryan v132 live-test fixes: guest Run in Termux again priority first in UI and Rust, never coding-toolbox account wall; first/login page ONLY Log in/Sign up/Owner sign-in/Continue as guest, no chat/composer/Tina/App Builder/Invite friends there (those after choice in chat/menu); new professional HD logo black top hat alone inside white circle, no ring around hat, app + Play icon assets. Scroll-no-resend/run tests/spacing/mic tap-only/menu/Excalibur preserved. Self-test 160 checks. Note: Bryan considering no trial + lower price \u2014 Play billing unchanged pending his final price.",
-  "size": 8949619
+  "version_code": 134,
+  "version_name": "2.57.21-onboarding",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v134/bryans-ai-embedded.apk",
+  "sha256": "d31dec9d537c8e5723074c9dfd429b611ca30b57e993bb3f5506eecc7138c585",
+  "notes": "Bryan v133 live-test fixes: onboarding first open 5 professional animated bubbles Next each final Next to sign-in (animated top hat little legs running fast, animated mock dropdown menus not screenshots); logo straight black top hat no taper no brown band inside white circle; App Builder download Termux + needed tools list one button each Play Store explain why, download/sign-in screenshot send me, ask need help; Termux auto-run Allow dialog stays, whole block copied first so paste never gone, verify complete files before running no pieces; Ex starter All features work: weather free no-key wttr/Open-Meteo, memory, voice espeak/Termux API, predict honest. v133 160 all modes/login only/guest Run preserved. Self-test 165 checks.",
+  "size": 8953715
 }
