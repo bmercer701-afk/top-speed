@@ -1,8 +1,8 @@
 {
-  "version_code": 127,
-  "version_name": "2.57.14-change-code",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v127/bryans-ai-embedded.apk",
-  "sha256": "f34889881e2b0890efeb1966842b415cd2ffedc1556e3c194682b20a7cdfc1a7",
-  "notes": "Change owner access code at top of Security & fingerprint (current/new/confirm, fingerprint confirm, masked dots + eye). App Builder auto-first in chat: kind/preference/starter laid out in chat, Run in Termux creates files itself and verifies them (no missing zip/APK/adb/curl paths), Copy/Share secondary, no internal template text, no huge PC keyboard, stage-aware options, starter package/Excalibur/name preserved. Architecture personalized, never generic Next App. Vision follow-up re-reads latest picture batch with correct count + retry. Compact attach strip, tight + menu (Camera/Photos/Videos/Files/File-APK/Top hat, no Emoji), screenshot only inside + menu. Chat persists/restores, composer clear never sends/refills, clean mic recording, Play Spotify plays default Mix, no invented settings. Voice dedupe repeats/partials, turn muk/mux/turmeric = Termux. Self-test 124 checks.",
-  "size": 9011059
+  "version_code": 128,
+  "version_name": "2.57.15-routing",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v128/bryans-ai-embedded.apk",
+  "sha256": "e2f662da8d687c49c6b0f63e7bf543bd195b51d87809f0df3ba5955edc8b74aa",
+  "notes": "Bryan v127 live-test fixes: Back chat to home/owner login page top, Back again Leave; logout login top; owner login chat top keyboard closed previous chat restored. Tap mic/chat bar scrolls bottom ready. Composer works every screen (Tools/Settings/Spotify build me an AI routes Chat App Builder), no overlap cards/code/options, X only with text clear-only. Sliding top chip row removed into menu. Play Spotify plays Bryan's Mix default directly, play/pause plain error, now-playing bar X hides while music keeps playing and reserves space. Starter Run/Copy/Share persist, never vanish/repeat kind. Termux Run auto-runs itself after Allow (code blocks too), smoke test matches starter and never overwrites main.py, lean scripts. Voice final-only partials replace (Run in tur/turm/Termux once, Excalibur), garbles term mucks/termites/turn mugs/muk/mux/turmeric/turmo = Termux. Listening text clean, + menu much smaller compact bubble. Self-test 133 checks.",
+  "size": 9023347
 }
