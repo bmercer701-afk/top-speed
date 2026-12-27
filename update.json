@@ -1,8 +1,8 @@
 {
-  "version_code": 125,
-  "version_name": "2.57.12-templates",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v125/bryans-ai-embedded.apk",
-  "sha256": "0d931841e0adcd69ec20e2e8153a321ad37948296b375aee5a7133f7eaa0cad4",
-  "notes": "App Builder conversational templates: 'I want to make an AI/app/game' asks plain questions (all-around AI first) with big tap boxes, then lays out a fresh complete tested starter from your answers \u2014 never skeleton/echo/Hello World/dummy scaffold, no I-70/trucker/cat examples unless you ask. Big options: Open Termux and run it (puts it in Termux for you when permission allows, clipboard fallback) / Copy to clipboard / Share, then It ran / Add feature / Error / Publish checklist GitHub-Cloudflare-Play. Spotify Play starts your own Spotify directly. Guest dropdown search never surfaces owner controls. Invite friends button (share sheet, you pick, nothing auto-sends). Brain tuning + hosted brain redeployed. Clean old Top Speed downloads (keep newest). Offline badge, larger text, haptics, smoother Tina. Self-test 93 checks.",
-  "size": 8961907
+  "version_code": 126,
+  "version_name": "2.57.13-new-look",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v126/bryans-ai-embedded.apk",
+  "sha256": "0f31b7512f202120e257e7c986331507b4fcfc4ce5e323429bd41ebe5515209a",
+  "notes": "New professional look like Muse chat: your messages warm brown/tan, Top Speed replies black/off-white, soft charcoal background, tan buttons \u2014 no bright green, no cheesy oversized controls. Tight chat bar: + on the left opens Camera/Photos/Videos/Files, message field middle, microphone/send arrow on the right. Normal password/access-code fields, small eye inside right, Tina never overlaps messages or Owner login button. Owner sign-in fixed end to end (top bar and menu: Owner/Account/Guest, specific plain errors, success returns owner mode). Menus never dead: Tools/Settings dropdowns open, every item routes or explains. Back button: closes menu/zoom/options, then home/sign-in, Leave only once home, never scrolls chat. Spotify Play 411 fixed with plain errors. Termux Allow prompt takes you there and retries. Starter pack guest App Builder, turn mugs = Termux, no guest owner leaks, plain errors, Run it in Termux primary. Self-test 107 checks.",
+  "size": 8982387
 }
