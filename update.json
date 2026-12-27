@@ -1,8 +1,8 @@
 {
-  "version_code": 134,
-  "version_name": "2.57.21-onboarding",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v134/bryans-ai-embedded.apk",
-  "sha256": "d31dec9d537c8e5723074c9dfd429b611ca30b57e993bb3f5506eecc7138c585",
-  "notes": "Bryan v133 live-test fixes: onboarding first open 5 professional animated bubbles Next each final Next to sign-in (animated top hat little legs running fast, animated mock dropdown menus not screenshots); logo straight black top hat no taper no brown band inside white circle; App Builder download Termux + needed tools list one button each Play Store explain why, download/sign-in screenshot send me, ask need help; Termux auto-run Allow dialog stays, whole block copied first so paste never gone, verify complete files before running no pieces; Ex starter All features work: weather free no-key wttr/Open-Meteo, memory, voice espeak/Termux API, predict honest. v133 160 all modes/login only/guest Run preserved. Self-test 165 checks.",
-  "size": 8953715
+  "version_code": 135,
+  "version_name": "2.57.22-mic-name-cast",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v135/bryans-ai-embedded.apk",
+  "sha256": "387e1f5f5d8da39a1062d990feb839250706d91689a1e70118689035a7d45e1e",
+  "notes": "Bryan v134 live-test fixes: mic never auto-opens or reposts own reply (echo guard, tap-armed final, wake/conversation forced off once); builder acknowledges chosen name before kind/starter, asks name if none before package, Excalibur full sticks folder/greeting never Ex; Termux new session, paste never into running AI (quit guard in starter), verify complete files, RUN_COMMAND grantability detected (invisible-in-Settings Termux builds get honest paste path), Allow dialog stays, return auto-runs when granted; mirror/cast Top Speed to TV via Smart View/Chromecast honest limits; backup/crash report/update check in chat. v134 onboarding/logo/tools/weather preserved. Self-test 170 checks.",
+  "size": 8957811
 }
