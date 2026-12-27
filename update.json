@@ -1,8 +1,8 @@
 {
-  "version_code": 132,
-  "version_name": "2.57.19-login-tight",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v132/bryans-ai-embedded.apk",
-  "sha256": "6e8c8b81ac1fcc96e6e428ecd1245833a49cd800f21c95a497ba4f6cede637be",
-  "notes": "Bryan v131 live-test fixes: scrolling/swiping chat never resends or repeats messages/options (tap/send only, swipe-click swallowed, in-flight dedupe, options once); login page is Continue as guest/Account/Owner only with no chat/composer/chat menu, chat after choice; tight spacing last message-options-Tina-composer no big gap; guest+owner run test/run tests/self test routes self-test first; Not now dismisses options with no duplicates; Can you build me an AI and When you build me new AI start App Builder kind question. Mic tap-only/menu/Excalibur/builder order/guest/Tina/Spotify preserved. Self-test 157 checks.",
-  "size": 9035635
+  "version_code": 133,
+  "version_name": "2.57.20-login-logo",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v133/bryans-ai-embedded.apk",
+  "sha256": "f5d5fcd6a9f77c2471710c4ba117f967416f83a505c49834f6889f701231e571",
+  "notes": "Bryan v132 live-test fixes: guest Run in Termux again priority first in UI and Rust, never coding-toolbox account wall; first/login page ONLY Log in/Sign up/Owner sign-in/Continue as guest, no chat/composer/Tina/App Builder/Invite friends there (those after choice in chat/menu); new professional HD logo black top hat alone inside white circle, no ring around hat, app + Play icon assets. Scroll-no-resend/run tests/spacing/mic tap-only/menu/Excalibur preserved. Self-test 160 checks. Note: Bryan considering no trial + lower price \u2014 Play billing unchanged pending his final price.",
+  "size": 8949619
 }
