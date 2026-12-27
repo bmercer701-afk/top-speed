@@ -1,8 +1,8 @@
 {
-  "version_code": 138,
-  "version_name": "2.57.25-voice-copy-icon",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v138/bryans-ai-embedded.apk",
-  "sha256": "ba6ffe92e5e31dee0f160a9ae461ad6abefbfaebae26c377adcb7de437e1440b",
-  "notes": "Bryan v137 live-test fixes: starter voice verified real PulseAudio sink + paplay/sox player or plain error with F-Droid Termux:API next step, voice test diagnostic, never claim success on returncode; square white app icon straight black hat no circle like Gemini/Muse; copy only when needed, no Copied toast on app switch, copy again/previous copy/copy history re-queue; run-again regenerates fresh current starter labeled v138; turamax/go back to Termux never Maps; weather town-answer alone works; vision concise no internal spec/markdown, Tina reserved; Termux auto-run on arrival new session verify complete files, Allow stays first tap, ungrantable plain paste fallback never pretend ran; auto-checks help/voice on/weather after install/verify/smoke prompt ready with waits. Self-test 189 checks.",
-  "size": 8945523
+  "version_code": 139,
+  "version_name": "2.57.26-hat-autorun",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v139/bryans-ai-embedded.apk",
+  "sha256": "62ffa3b138e8acb4793303ee1d56c3b61923ddb2f0a8b4e23d9bbcbe329875a0",
+  "notes": "Bryan v138 live-test fixes: app icon restyled to top-hat emoji look (taller crown, curved brim, blue band, soft shadowing) on white rounded-square background, square layout/size unchanged; Termux auto-run root cause: allow-external-apps=true switch now set by every starter paste, RUN_COMMAND session action sent as String \"0\", termux diagnostic line (version/granted/protection), ungrantable dialog plain reason + optional F-Droid Termux route with same-source backup warning, never pretend ran. Preserves audible starter voice, auto-checks help/voice/weather, weather exact/town/reuse, copy queue. Self-test 192 checks.",
+  "size": 8974195
 }
