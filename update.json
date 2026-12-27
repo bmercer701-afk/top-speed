@@ -1,8 +1,8 @@
 {
-  "version_code": 137,
-  "version_name": "2.57.24-voice-place",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v137/bryans-ai-embedded.apk",
-  "sha256": "e847bb98b4e43df600bc65b7af54e0971f5952d207c2e4893ff127eb3bcd229b",
-  "notes": "Bryan v136 live-test fixes: starter voice actually audible - espeak was silent because Termux PulseAudio was not running and the error was swallowed; now installs/starts PulseAudio, retries, wav fallback, plain error if still silent, voice on speaks; weather exact named place (Saint Robert, Missouri geocoded, never Gospel Ridge nearest station or Milwaukee IP), asks which town if none named/saved, all What-is-the-weather variants, remembers town; spacing tight - composer reserved once not twice, last text sits right above message bar; clipboard starter cleared after It ran so it stops pasting everywhere, quit-first guard kept. v136 175/name/tools preserved. Self-test 179 checks.",
-  "size": 8978291
+  "version_code": 138,
+  "version_name": "2.57.25-voice-copy-icon",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v138/bryans-ai-embedded.apk",
+  "sha256": "ba6ffe92e5e31dee0f160a9ae461ad6abefbfaebae26c377adcb7de437e1440b",
+  "notes": "Bryan v137 live-test fixes: starter voice verified real PulseAudio sink + paplay/sox player or plain error with F-Droid Termux:API next step, voice test diagnostic, never claim success on returncode; square white app icon straight black hat no circle like Gemini/Muse; copy only when needed, no Copied toast on app switch, copy again/previous copy/copy history re-queue; run-again regenerates fresh current starter labeled v138; turamax/go back to Termux never Maps; weather town-answer alone works; vision concise no internal spec/markdown, Tina reserved; Termux auto-run on arrival new session verify complete files, Allow stays first tap, ungrantable plain paste fallback never pretend ran; auto-checks help/voice on/weather after install/verify/smoke prompt ready with waits. Self-test 189 checks.",
+  "size": 8945523
 }
