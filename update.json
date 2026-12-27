@@ -1,8 +1,8 @@
 {
-  "version_code": 136,
-  "version_name": "2.57.23-voice-rerun",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v136/bryans-ai-embedded.apk",
-  "sha256": "3d19c014f1aa3430f75d6c8b6ff3a7534a9272de9cc1ffda1ee060f08e1a4775",
-  "notes": "Bryan v135 live-test fixes: mic partial echo never auto-sends a garbled second bubble (partials only while tap-armed/recording, exactly one final per tap, tap-only); Termux:API dead Play link replaced with honest F-Droid-only route + signature-match warning, starter voice speaks via espeak installed inside Termux (no extra app needed), 'voice up weather' does both, weather uses actual location never hardcoded Rolla; composer clears after send and on return from Play/Termux, sent text never a draft; first Run in Termux paste present first trip (saved starter restored, clipboard re-copied on leave, permission screen first tap), Run in Termux again fresh paste after failure and any phrasing ('can we run in Termux again') guest no owner wall; smoke test loads main from its own folder and Termux block refuses wrong folder so an old main never runs, Charlotte full name sticks. v135 name/onboarding/logo/tools/weather preserved. Self-test 175 checks.",
-  "size": 8961907
+  "version_code": 137,
+  "version_name": "2.57.24-voice-place",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v137/bryans-ai-embedded.apk",
+  "sha256": "e847bb98b4e43df600bc65b7af54e0971f5952d207c2e4893ff127eb3bcd229b",
+  "notes": "Bryan v136 live-test fixes: starter voice actually audible - espeak was silent because Termux PulseAudio was not running and the error was swallowed; now installs/starts PulseAudio, retries, wav fallback, plain error if still silent, voice on speaks; weather exact named place (Saint Robert, Missouri geocoded, never Gospel Ridge nearest station or Milwaukee IP), asks which town if none named/saved, all What-is-the-weather variants, remembers town; spacing tight - composer reserved once not twice, last text sits right above message bar; clipboard starter cleared after It ran so it stops pasting everywhere, quit-first guard kept. v136 175/name/tools preserved. Self-test 179 checks.",
+  "size": 8978291
 }
