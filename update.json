@@ -1,8 +1,8 @@
 {
-  "version_code": 129,
-  "version_name": "2.57.16-guest-tina",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v129/bryans-ai-embedded.apk",
-  "sha256": "589eb5791c2aeab6ef249804c82cf20fe273b0942774cc5e5b0a66806cc5a0e9",
-  "notes": "Bryan v128 live-test fixes: owner sign-in/re-enter lands bottom restored chat keyboard closed; Back chat to login/home top then Leave, Tools/Settings Back to Chat never Leave first; no duplicate reprint/re-ask kind. Continue as guest truly Guest separate, guest Run in Termux again reruns starter no account wall. + menu whole thing much smaller compact bubble, screenshot tiny one-line, no Emoji Top hat kept. Tina working/idle visible owner+guest reserved space, Tap big mic text removed. Mic pauses Spotify while speaking resumes after. Termux auto-run new session never into running AI, quit guidance. Vision sharper, no guessing icons/keyboard, success not failure, truncated reply auto-continues. Player/composer reserve space. Self-test 141 checks.",
-  "size": 9027443
+  "version_code": 130,
+  "version_name": "2.57.17-builder-flow",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v130/bryans-ai-embedded.apk",
+  "sha256": "71f0f53ce8597f17360dabbf454eab3d5f633d69e61806c15af7bd65df23c17f",
+  "notes": "Bryan v129 live-test fixes: guest Run in Termux again routing priority before coding toolbox, saved starter restores, no account wall. App Builder user-friendly order starter, run, add feature, brain key, publish; Want me to take you there now, paste in Termux press Enter type help; What feature Memory Voice Weather All of the above My own idea, Push Add feature paste Termux press Enter; brain key get-own-key route, key in Termux never chat. Excalibur named AI name preserved starter Termux help. Self-test 145 checks.",
+  "size": 9043827
 }
