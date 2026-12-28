@@ -1,8 +1,8 @@
 {
-  "version_code": 167,
-  "version_name": "2.57.54-chain-gang",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v167/bryans-ai-embedded.apk",
-  "sha256": "5c6fb4aff2ab8ac943e1be7aa9001bae4bf7f8d1f94c97e8e8568d63429b63b7",
-  "notes": "The Chain Gang: silver chain around the hat instead of a band. Chain delegate actually calls the sibling peer and reports back, no self-identity intercept. Top Speed is the Builder, builder inside Top Speed only, engine private; Excalibur/Anthony build commands connect direct to Top Speed Builder after user approves own build, owner never approves customers. Modes: build together linked or individual AIs simultaneously, each AI own project/ability, what worked chains back updating builder knowledge. Plain flagship $25 cap warning owner. Self-test 271.",
-  "size": 10428275
+  "version_code": 168,
+  "version_name": "2.57.55-the-chain",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v168/bryans-ai-embedded.apk",
+  "sha256": "2bb0bc2ea8b8b87dbad1abba3b6d5e46b77911190b26848cfb6ee449fdbd4084",
+  "notes": "v168 batch \u2014 weather exact US town/state (Saint Louis MO never Guadeloupe again), forgot-password email reset code (owner code never by email), accept-terms screen (Agree recorded with version+date; no agree = no account/Chain/Builder/subscription), The Chain rename, clean fresh start (just ask \u2014 no weather prompt, no capability list), guest sign-in popup fix (Continue as guest persists; picker never overlays answers; deliberate Account/menu tap only), bundle unlock (one Top Speed subscription unlocks The Chain \u2014 Excalibur/Anthony free, no double charge), Builder browser agent (live screen, zoom, takeover, one-packet questions, Play Console template saved for every future AI), brain-connect template memory for future AIs. Self-test 280.",
+  "size": 10473331
 }
