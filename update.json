@@ -1,8 +1,8 @@
 {
-  "version_code": 151,
-  "version_name": "2.57.38-brain-key-stage",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v151/bryans-ai-embedded.apk",
-  "sha256": "d009e19bcbc5e24f502e0b15f15ae735125a3d73b7b29f549456275cc69ea0ed",
-  "notes": "Add brain key Excalibur now opens the App Builder brain stage (Groq free first walkthrough, key in Termux only, never chat) instead of being saved as a memory. Name kept. Self-test 244.",
+  "version_code": 152,
+  "version_name": "2.57.39-local-stage-text",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v152/bryans-ai-embedded.apk",
+  "sha256": "9fc625797302670d41f0230c7945e0e104e7f9aa53be67c21ed6b894d9cefb9f",
+  "notes": "Add brain key Excalibur now shows the brain-key stage text naming Excalibur with Groq free/OpenAI paid options together \u2014 local builder stage text is never replaced by a brain-busy message. Tina pill full wording fits (wrap/shrink, no ellipsis). Self-test 245.",
   "size": 10334067
 }
