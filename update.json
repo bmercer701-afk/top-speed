@@ -1,8 +1,8 @@
 {
-  "version_code": 139,
-  "version_name": "2.57.26-hat-autorun",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v139/bryans-ai-embedded.apk",
-  "sha256": "62ffa3b138e8acb4793303ee1d56c3b61923ddb2f0a8b4e23d9bbcbe329875a0",
-  "notes": "Bryan v138 live-test fixes: app icon restyled to top-hat emoji look (taller crown, curved brim, blue band, soft shadowing) on white rounded-square background, square layout/size unchanged; Termux auto-run root cause: allow-external-apps=true switch now set by every starter paste, RUN_COMMAND session action sent as String \"0\", termux diagnostic line (version/granted/protection), ungrantable dialog plain reason + optional F-Droid Termux route with same-source backup warning, never pretend ran. Preserves audible starter voice, auto-checks help/voice/weather, weather exact/town/reuse, copy queue. Self-test 192 checks.",
-  "size": 8974195
+  "version_code": 140,
+  "version_name": "2.57.27-mic-voice-name",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v140/bryans-ai-embedded.apk",
+  "sha256": "b5e620c24f0878bb2d6692a31a1befe2399281c7a62afa947af0b9995bb3a48b",
+  "notes": "Bryan v139 live-test fixes: mic never engages on menu/app switch/typing, queued draft never triggers mic; composer never auto-sends while typing, typed message always shows, bar clears permanently after send; starter voice on speaks EVERY reply including weather, off is text only; Excalibur full name preserved (garble x caliber, never Top/caliber, folder excalibur); F-Droid + regular Termux ordered step queue before package installer (backup/uninstall Play Termux warning, same-source Termux:API optional, Allow Run commands, Display over other apps if needed, then Run) with remaining steps reloading in order, checked off, no duplicates; auto-Enter + noninteractive installs so config prompts never hang; plain short Termux error, no giant raw Intent; device town passed to starter weather, no hardcoded town. Preserves true auto-run, hat icon, copy queue, turamax. Self-test 201 checks.",
+  "size": 8978291
 }
