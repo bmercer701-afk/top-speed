@@ -1,8 +1,8 @@
 {
-  "version_code": 153,
-  "version_name": "2.57.40-key-guard",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v153/bryans-ai-embedded.apk",
-  "sha256": "c58d3819ef92c218ec696786cef69ab5f8238b8e00f28beac3e53f04ce0fd1e9",
-  "notes": "Generated AI starter never echoes, saves, speaks, or sends a brain key pasted at the You: prompt, and scrubs saved history/memory. Brain-key stage Step 1: quit current AI to normal Termux prompt first, check session/name, never paste key at You: or screenshot. Starter memory remember/recall fixed, town separate from facts, generic help placeholders, chosen name persists. Self-test 246.",
-  "size": 10334067
+  "version_code": 154,
+  "version_name": "2.57.41-brain-403",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v154/bryans-ai-embedded.apk",
+  "sha256": "a6f04aaf99eb572b4ddb8382d050a3f6a865378baafd4c9bb0234fc9bf23d143",
+  "notes": "Generated AI starter brain fix: permanent TopSpeed User-Agent/Accept headers (Groq 403 root cause), provider error body parsed and redacted, plain status guidance for 401/403/404/429/network, never says set key when key is set, smaller Groq model fallback on model-access errors, concise plain-words terminal replies with markdown stripped. Private .env beside the starter loads automatically, save-once walkthrough command does not display the key, regeneration preserves .env and .gitignore covers it. Self-test 247.",
+  "size": 10342259
 }
