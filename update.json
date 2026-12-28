@@ -1,8 +1,8 @@
 {
-  "version_code": 161,
-  "version_name": "2.57.48-anthony-offline",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v161/bryans-ai-embedded.apk",
-  "sha256": "0d494a1a1659cc140416510a9afd276a3cbcd048a1e252995281a72513f65018",
-  "notes": "Anthony packet offline builder not brain busy, advanced packet runner offline, truth framework general (paradigm lines held until fully understood). Self-test 266.",
-  "size": 10403699
+  "version_code": 162,
+  "version_name": "2.57.49-anthony-smoke",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v162/bryans-ai-embedded.apk",
+  "sha256": "63236aaac089b5c7861a60801675d0d5028867c21bc227d8d183d683d63e18b6",
+  "notes": "Anthony smoke temp in project folder no /tmp plain smoke ok, Termux voice Android TTS/espeak media-player route plain diagnostics, gravity factual Groq brain never local, advanced packet runner 1-10 offline. Self-test 267.",
+  "size": 10370931
 }
