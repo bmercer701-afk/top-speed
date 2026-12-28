@@ -1,8 +1,8 @@
 {
-  "version_code": 163,
-  "version_name": "2.57.50-voice-verified",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v163/bryans-ai-embedded.apk",
-  "sha256": "3fe0ec26707ee22901ce2a675fdee2ece766fc92bd4c634d847307d2ccdf3e0e",
-  "notes": "Anthony voice verified diagnostic no false negative (Bryan ears), gravity empty-reply retry smaller/non-reasoning model Anthony working label, advanced packet UI runner before learn, hosted vision picture read guest/account, red top hat dedupe, options semantic dedupe. Self-test 267.",
-  "size": 10375027
+  "version_code": 164,
+  "version_name": "2.57.51-natural-voice",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v164/bryans-ai-embedded.apk",
+  "sha256": "1ebf58e08958abd10372d9664e2836bbee464c0c2673a85b9d9f7458280e5c0f",
+  "notes": "Natural Android TTS primary (engines check no longer gates speak; espeak robot last resort plain why), Anthony gravity empty-reply retry short-prompt gpt-oss-20b/qwen (retired llama removed), Anthony working label both builders, quit once, no truck sign-off, stale builder options cleared, hosted vision owner+guest (worker 64KB body cap fixed, deployed), voice on speaks every reply and persists login/update. Self-test 267.",
+  "size": 10387315
 }
