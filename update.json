@@ -1,8 +1,8 @@
 {
-  "version_code": 152,
-  "version_name": "2.57.39-local-stage-text",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v152/bryans-ai-embedded.apk",
-  "sha256": "9fc625797302670d41f0230c7945e0e104e7f9aa53be67c21ed6b894d9cefb9f",
-  "notes": "Add brain key Excalibur now shows the brain-key stage text naming Excalibur with Groq free/OpenAI paid options together \u2014 local builder stage text is never replaced by a brain-busy message. Tina pill full wording fits (wrap/shrink, no ellipsis). Self-test 245.",
+  "version_code": 153,
+  "version_name": "2.57.40-key-guard",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v153/bryans-ai-embedded.apk",
+  "sha256": "c58d3819ef92c218ec696786cef69ab5f8238b8e00f28beac3e53f04ce0fd1e9",
+  "notes": "Generated AI starter never echoes, saves, speaks, or sends a brain key pasted at the You: prompt, and scrubs saved history/memory. Brain-key stage Step 1: quit current AI to normal Termux prompt first, check session/name, never paste key at You: or screenshot. Starter memory remember/recall fixed, town separate from facts, generic help placeholders, chosen name persists. Self-test 246.",
   "size": 10334067
 }
