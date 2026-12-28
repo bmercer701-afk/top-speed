@@ -1,8 +1,8 @@
 {
-  "version_code": 162,
-  "version_name": "2.57.49-anthony-smoke",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v162/bryans-ai-embedded.apk",
-  "sha256": "63236aaac089b5c7861a60801675d0d5028867c21bc227d8d183d683d63e18b6",
-  "notes": "Anthony smoke temp in project folder no /tmp plain smoke ok, Termux voice Android TTS/espeak media-player route plain diagnostics, gravity factual Groq brain never local, advanced packet runner 1-10 offline. Self-test 267.",
-  "size": 10370931
+  "version_code": 163,
+  "version_name": "2.57.50-voice-verified",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v163/bryans-ai-embedded.apk",
+  "sha256": "3fe0ec26707ee22901ce2a675fdee2ece766fc92bd4c634d847307d2ccdf3e0e",
+  "notes": "Anthony voice verified diagnostic no false negative (Bryan ears), gravity empty-reply retry smaller/non-reasoning model Anthony working label, advanced packet UI runner before learn, hosted vision picture read guest/account, red top hat dedupe, options semantic dedupe. Self-test 267.",
+  "size": 10375027
 }
