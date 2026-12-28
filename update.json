@@ -1,8 +1,8 @@
 {
-  "version_code": 146,
-  "version_name": "2.57.33-send-mic-off",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v146/bryans-ai-embedded.apk",
-  "sha256": "d37f6184124d72f0db84543a074206e3fa793421e2cd0658142f5bcd89ea5c40",
-  "notes": "Send disarms mic, no wake beep/restart. BlueParrott headset mic routing + noise suppression/gain, HD display GPU clarity, privacy no secrets given, professional compact interface, strongest affordable Sol brain caps. Self-test 225.",
-  "size": 9371507
+  "version_code": 147,
+  "version_name": "2.57.34-tina-compact",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v147/bryans-ai-embedded.apk",
+  "sha256": "7b55bc8c086df2c7a1538bb14877c4544dea6ac3cdab05da67d9bacf0919dbcd",
+  "notes": "Tina reserved top header no overlap, options compact, menu always opens, no beep run tests/app switch, rate-limit fallback brain retry plain, hard explain flagship brain, learning layer books/web/code legal sources, background knowledge sources direct links auto before answer. Self-test 233.",
+  "size": 9387891
 }
