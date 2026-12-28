@@ -1,8 +1,8 @@
 {
-  "version_code": 159,
-  "version_name": "2.57.46-anthony-name",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v159/bryans-ai-embedded.apk",
-  "sha256": "c4f67e96b8a84bb1823fe106f9e3e37de9f7011d2a1eebe892e0c035c078b9f4",
-  "notes": "Anthony name greeting/help/prefix every builder path, smoke predict pending-town, current-name Termux label, town carried, AI Connect dropdown guest/user/owner + Add peer feedback/preset, Quick settings clear Done no overlap, Latin deus fact-check, AI Connect packet precedence, Termux starter voice verified full chunks. Self-test 259.",
-  "size": 10370931
+  "version_code": 160,
+  "version_name": "2.57.47-anthony-weather",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v160/bryans-ai-embedded.apk",
+  "sha256": "00da4898833fc985dac9ac7d30bc3eec5f70d37b379eb4ae14520e0a087e82b1",
+  "notes": "Anthony packet beats weather, weather explicit-only Saint Louis mo, AI peers deduped idempotent, auto-add sibling peer switch owner on guest off, Anthony red top hat peer option honest disabled, packet runner numbered pass/fail, tight spacing, Termux voice volume/Bluetooth/TTS engine + town carry export, smoke plain no AssertionError, factual brain empty-reply retry. Self-test 265.",
+  "size": 10383219
 }
