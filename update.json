@@ -1,8 +1,8 @@
 {
-  "version_code": 164,
-  "version_name": "2.57.51-natural-voice",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v164/bryans-ai-embedded.apk",
-  "sha256": "1ebf58e08958abd10372d9664e2836bbee464c0c2673a85b9d9f7458280e5c0f",
-  "notes": "Natural Android TTS primary (engines check no longer gates speak; espeak robot last resort plain why), Anthony gravity empty-reply retry short-prompt gpt-oss-20b/qwen (retired llama removed), Anthony working label both builders, quit once, no truck sign-off, stale builder options cleared, hosted vision owner+guest (worker 64KB body cap fixed, deployed), voice on speaks every reply and persists login/update. Self-test 267.",
-  "size": 10387315
+  "version_code": 165,
+  "version_name": "2.57.52-no-resend",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v165/bryans-ai-embedded.apk",
+  "sha256": "1807fe4aad3a48f5973d1e9de3cc99a503194c7fd24cd0e47413a7c279cffc89",
+  "notes": "No resend/replay on open/login/update (history silent, packet confirmation once, builder options context only), Downloads auto-clean both APK families keep newest each with Android consent, Anthony gravity hosted Sol/Wikipedia fallback never empty guidance, canonical proven starter package name-only, deterministic intent table packet/build/brain/publish/weather, hosted flagship Sol everyday Top Speed+Excalibur+Anthony caps under $25/mo. Self-test 268.",
+  "size": 10391411
 }
