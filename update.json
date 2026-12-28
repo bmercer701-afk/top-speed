@@ -1,8 +1,8 @@
 {
-  "version_code": 157,
-  "version_name": "2.57.44-anthony-fresh",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v157/bryans-ai-embedded.apk",
-  "sha256": "04d9d996f1dc9ca6e32a214e8607c522f746b19d38fb5cd0bda478f5b77dc287",
-  "notes": "Explicit new named AI build (Bryan Anthony packet) starts fresh builder flow for that name, never reruns previous starter. Name sticks folder/greeting/help/replies. Google mic preserved. Self-test 251.",
-  "size": 10350451
+  "version_code": 158,
+  "version_name": "2.57.45-anthony-precedence",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v158/bryans-ai-embedded.apk",
+  "sha256": "7144afc0ed779ebe7649c2b376f3e22c81485349b51219eaf52f4ea1a3ddbafa",
+  "notes": "Explicit new named AI build packet beats brain-key/rerun/publish/add-feature routers; stage words in packet are plan. Anthony starter fresh, add brain key for Excalibur still brain stage. Self-test 252.",
+  "size": 10354547
 }
