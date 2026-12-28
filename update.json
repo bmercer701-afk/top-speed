@@ -1,8 +1,8 @@
 {
-  "version_code": 148,
-  "version_name": "2.57.35-quantum-menu",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v148/bryans-ai-embedded.apk",
-  "sha256": "76bd7de784efeee4401ff9562396f2f5ba93a0c9878c9669794730cffb849f0a",
-  "notes": "Explain quantum/topic flagship plain, never ML platform train-model text; dropdown menu visible/opens in chat thread (sticky header, kb-open, fixed dropdown). Self-test 235.",
-  "size": 9379699
+  "version_code": 149,
+  "version_name": "2.57.36-no-beeps",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v149/bryans-ai-embedded.apk",
+  "sha256": "945361fad3ed9071e119b4b4c93123f4e0003362bea4b42b158031afafc5f9a0",
+  "notes": "No beeps anywhere: send, reply lands, run tests, mic-ready, wake - tone generator removed, recognizer beep muted, send latch in background voice. One menu beside Guest, Tina full text, account bar compact. Quantum/hard topics flagship brain, no knowledge-library card, no irrelevant Related. Self-test 239.",
+  "size": 9375603
 }
