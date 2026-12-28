@@ -1,8 +1,8 @@
 {
-  "version_code": 149,
-  "version_name": "2.57.36-no-beeps",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v149/bryans-ai-embedded.apk",
-  "sha256": "945361fad3ed9071e119b4b4c93123f4e0003362bea4b42b158031afafc5f9a0",
-  "notes": "No beeps anywhere: send, reply lands, run tests, mic-ready, wake - tone generator removed, recognizer beep muted, send latch in background voice. One menu beside Guest, Tina full text, account bar compact. Quantum/hard topics flagship brain, no knowledge-library card, no irrelevant Related. Self-test 239.",
-  "size": 9375603
+  "version_code": 150,
+  "version_name": "2.57.37-scroll-no-resend",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v150/bryans-ai-embedded.apk",
+  "sha256": "8b2aa8ed285a5bb8b8201bfe6318e6d6b65f8975a83f5f4d6e151bd6c6d335c3",
+  "notes": "Scroll never resends messages: option click needs matching touch, auto-scroll slide-under click swallowed, duplicate option send dropped. Silent send: no audio-route/recognizer churn or tap sound on typed send (beep parked, Bryan phone test decides). Brain busy: backup retry with backoff, Try again option, no Groq/OpenAI key options for guest. Remember switch dot aligned on track. Self-test 243.",
+  "size": 10338163
 }
