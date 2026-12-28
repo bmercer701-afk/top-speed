@@ -1,8 +1,8 @@
 {
-  "version_code": 147,
-  "version_name": "2.57.34-tina-compact",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v147/bryans-ai-embedded.apk",
-  "sha256": "7b55bc8c086df2c7a1538bb14877c4544dea6ac3cdab05da67d9bacf0919dbcd",
-  "notes": "Tina reserved top header no overlap, options compact, menu always opens, no beep run tests/app switch, rate-limit fallback brain retry plain, hard explain flagship brain, learning layer books/web/code legal sources, background knowledge sources direct links auto before answer. Self-test 233.",
-  "size": 9387891
+  "version_code": 148,
+  "version_name": "2.57.35-quantum-menu",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v148/bryans-ai-embedded.apk",
+  "sha256": "76bd7de784efeee4401ff9562396f2f5ba93a0c9878c9669794730cffb849f0a",
+  "notes": "Explain quantum/topic flagship plain, never ML platform train-model text; dropdown menu visible/opens in chat thread (sticky header, kb-open, fixed dropdown). Self-test 235.",
+  "size": 9379699
 }
