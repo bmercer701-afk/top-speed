@@ -1,8 +1,8 @@
 {
-  "version_code": 160,
-  "version_name": "2.57.47-anthony-weather",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v160/bryans-ai-embedded.apk",
-  "sha256": "00da4898833fc985dac9ac7d30bc3eec5f70d37b379eb4ae14520e0a087e82b1",
-  "notes": "Anthony packet beats weather, weather explicit-only Saint Louis mo, AI peers deduped idempotent, auto-add sibling peer switch owner on guest off, Anthony red top hat peer option honest disabled, packet runner numbered pass/fail, tight spacing, Termux voice volume/Bluetooth/TTS engine + town carry export, smoke plain no AssertionError, factual brain empty-reply retry. Self-test 265.",
-  "size": 10383219
+  "version_code": 161,
+  "version_name": "2.57.48-anthony-offline",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v161/bryans-ai-embedded.apk",
+  "sha256": "0d494a1a1659cc140416510a9afd276a3cbcd048a1e252995281a72513f65018",
+  "notes": "Anthony packet offline builder not brain busy, advanced packet runner offline, truth framework general (paradigm lines held until fully understood). Self-test 266.",
+  "size": 10403699
 }
