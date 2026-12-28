@@ -1,8 +1,8 @@
 {
-  "version_code": 23,
-  "version_name": "0.2.3-full",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.3/excalibur.apk",
-  "sha256": "2b776e9e39b0ba07c954b5512d34ad3cdffae8544075cf21330d7168a0127a1b",
-  "size": 10387315,
-  "notes": "Anthony weather precedence, peer dedupe, auto-add sibling, Anthony red top hat, packet runner, spacing, Termux voice/town/smoke/brain. Self-test 263."
+  "version_code": 26,
+  "version_name": "0.2.6-full",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.6/excalibur.apk",
+  "sha256": "433266bfdd314aa10efc51847ee4a1fbc0b2ec3e69d8793d3608125643b38cd8",
+  "notes": "Anthony voice verified, gravity retry, packet runner, hosted vision, dedupes. Self-test 265.",
+  "size": 10403699
 }
