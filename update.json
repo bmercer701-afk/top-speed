@@ -1,8 +1,8 @@
 {
-  "version_code": 156,
-  "version_name": "2.57.43-google-mic",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v156/bryans-ai-embedded.apk",
-  "sha256": "a7c8a818aa51f869b743170f50e98b64974c8e8cf65024897f25857823ea0fde",
-  "notes": "Tap-to-talk mic now opens the Google speech dialog first, like Excalibur (Bryan: considerably better). One final transcript per tap, partials never sent, cancel is a clean stop, mic never auto-engages from menu/app-switch/typing/send/background, wake off by default, no beeps. BlueParrott/headset routing and Spotify pause/resume preserved; inline recognizer and recorder/Whisper remain fallback only if the Google dialog is unavailable. Self-test 250.",
-  "size": 10358643
+  "version_code": 157,
+  "version_name": "2.57.44-anthony-fresh",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v157/bryans-ai-embedded.apk",
+  "sha256": "04d9d996f1dc9ca6e32a214e8607c522f746b19d38fb5cd0bda478f5b77dc287",
+  "notes": "Explicit new named AI build (Bryan Anthony packet) starts fresh builder flow for that name, never reruns previous starter. Name sticks folder/greeting/help/replies. Google mic preserved. Self-test 251.",
+  "size": 10350451
 }
