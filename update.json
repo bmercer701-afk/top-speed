@@ -1,8 +1,8 @@
 {
-  "version_code": 140,
-  "version_name": "2.57.27-mic-voice-name",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v140/bryans-ai-embedded.apk",
-  "sha256": "b5e620c24f0878bb2d6692a31a1befe2399281c7a62afa947af0b9995bb3a48b",
-  "notes": "Bryan v139 live-test fixes: mic never engages on menu/app switch/typing, queued draft never triggers mic; composer never auto-sends while typing, typed message always shows, bar clears permanently after send; starter voice on speaks EVERY reply including weather, off is text only; Excalibur full name preserved (garble x caliber, never Top/caliber, folder excalibur); F-Droid + regular Termux ordered step queue before package installer (backup/uninstall Play Termux warning, same-source Termux:API optional, Allow Run commands, Display over other apps if needed, then Run) with remaining steps reloading in order, checked off, no duplicates; auto-Enter + noninteractive installs so config prompts never hang; plain short Termux error, no giant raw Intent; device town passed to starter weather, no hardcoded town. Preserves true auto-run, hat icon, copy queue, turamax. Self-test 201 checks.",
-  "size": 8978291
+  "version_code": 141,
+  "version_name": "2.57.28-images",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v141/bryans-ai-embedded.apk",
+  "sha256": "c5bc661ca588278a4c6d445ba9cb0bb3b5081c2566ee6eed2a4fac118a039079",
+  "notes": "Saydie/Bryan exact: ALL image questions route fast to picture search, never the brain thinking forever. Pictures/photos/images of X, show me X, what does X look like, search Google for pictures of X \u2014 guest/account/owner. Safe search always on, picture grid in chat, tap image to zoom, source under each, say more for more, hard timeout with plain Google Images (safe=active) fallback. Preserves v140 mic/composer/voice-every-reply/Excalibur name/F-Droid step queue/true auto-run/hat icon/guest separation. Self-test 205 checks.",
+  "size": 9019251
 }
