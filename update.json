@@ -1,8 +1,8 @@
 {
-  "version_code": 142,
-  "version_name": "2.57.29-16kb",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v142/bryans-ai-embedded.apk",
-  "sha256": "2b22e67ef3cf5e4d5ff0a42da0f59504274aa6ecc56bd490990e587af286e953",
-  "notes": "16 KB page-size compatibility fixed (all native libraries 16 KB aligned) and Play Data safety answers prepared. Preserves v141 image questions fast/safe, mic/composer, voice every reply, Excalibur name, F-Droid step queue, true auto-run, hat icon, guest separation. Self-test 206 checks.",
-  "size": 9334643
+  "version_code": 143,
+  "version_name": "2.57.30-remember",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v143/bryans-ai-embedded.apk",
+  "sha256": "6dc0cd3a60359d5eeaa1a171dd56f689309cdf98b59f4054424ab02cd1a60652",
+  "notes": "Remember this device on account and owner sign-in (stay signed in on this phone, logout clears it) and auto-clean old Top Speed APK downloads keeping newest only. Preserves v142 16 KB alignment, image questions, mic/composer, voice, auto-run. Self-test 208 checks.",
+  "size": 9338739
 }
