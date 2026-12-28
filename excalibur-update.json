@@ -1,7 +1,8 @@
 {
-  "version_code": 21,
-  "version_name": "0.2.1-full",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.1/excalibur.apk",
-  "sha256": "72f53ea2d763dc04c87e1142587ace82630dd14c8464e0a2a34632e7d1503770",
-  "notes": "Anthony fresh-builder fix: new named AI builds start fresh, packet brain-key/publish words stay plan steps."
+  "version_code": 23,
+  "version_name": "0.2.3-full",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.3/excalibur.apk",
+  "sha256": "2b776e9e39b0ba07c954b5512d34ad3cdffae8544075cf21330d7168a0127a1b",
+  "size": 10387315,
+  "notes": "Anthony weather precedence, peer dedupe, auto-add sibling, Anthony red top hat, packet runner, spacing, Termux voice/town/smoke/brain. Self-test 263."
 }
