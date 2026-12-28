@@ -1,8 +1,8 @@
 {
-  "version_code": 150,
-  "version_name": "2.57.37-scroll-no-resend",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v150/bryans-ai-embedded.apk",
-  "sha256": "8b2aa8ed285a5bb8b8201bfe6318e6d6b65f8975a83f5f4d6e151bd6c6d335c3",
-  "notes": "Scroll never resends messages: option click needs matching touch, auto-scroll slide-under click swallowed, duplicate option send dropped. Silent send: no audio-route/recognizer churn or tap sound on typed send (beep parked, Bryan phone test decides). Brain busy: backup retry with backoff, Try again option, no Groq/OpenAI key options for guest. Remember switch dot aligned on track. Self-test 243.",
-  "size": 10338163
+  "version_code": 151,
+  "version_name": "2.57.38-brain-key-stage",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v151/bryans-ai-embedded.apk",
+  "sha256": "d009e19bcbc5e24f502e0b15f15ae735125a3d73b7b29f549456275cc69ea0ed",
+  "notes": "Add brain key Excalibur now opens the App Builder brain stage (Groq free first walkthrough, key in Termux only, never chat) instead of being saved as a memory. Name kept. Self-test 244.",
+  "size": 10334067
 }
