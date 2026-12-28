@@ -1,8 +1,8 @@
 {
-  "version_code": 165,
-  "version_name": "2.57.52-no-resend",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v165/bryans-ai-embedded.apk",
-  "sha256": "1807fe4aad3a48f5973d1e9de3cc99a503194c7fd24cd0e47413a7c279cffc89",
-  "notes": "No resend/replay on open/login/update (history silent, packet confirmation once, builder options context only), Downloads auto-clean both APK families keep newest each with Android consent, Anthony gravity hosted Sol/Wikipedia fallback never empty guidance, canonical proven starter package name-only, deterministic intent table packet/build/brain/publish/weather, hosted flagship Sol everyday Top Speed+Excalibur+Anthony caps under $25/mo. Self-test 268.",
-  "size": 10391411
+  "version_code": 166,
+  "version_name": "2.57.53-flagship-first",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v166/bryans-ai-embedded.apk",
+  "sha256": "6eeccec22996a18ccfb5582e75de367b0eec75e3dd6bda7e73a46a86d38e4274",
+  "notes": "Anthony gravity: factual hosted flagship Sol FIRST, then Groq, then Wikipedia, plain route diag never bare empty guidance; stuck pending_town no longer intercepts factual questions; starter v166 stamp; Anthony voice respects your volume, never forces media volume 15. Preserves flagship/proven package/routing/Latin no-resend/Downloads clean. Self-test 269.",
+  "size": 10395507
 }
