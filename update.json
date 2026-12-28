@@ -1,8 +1,8 @@
 {
-  "version_code": 154,
-  "version_name": "2.57.41-brain-403",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v154/bryans-ai-embedded.apk",
-  "sha256": "a6f04aaf99eb572b4ddb8382d050a3f6a865378baafd4c9bb0234fc9bf23d143",
-  "notes": "Generated AI starter brain fix: permanent TopSpeed User-Agent/Accept headers (Groq 403 root cause), provider error body parsed and redacted, plain status guidance for 401/403/404/429/network, never says set key when key is set, smaller Groq model fallback on model-access errors, concise plain-words terminal replies with markdown stripped. Private .env beside the starter loads automatically, save-once walkthrough command does not display the key, regeneration preserves .env and .gitignore covers it. Self-test 247.",
-  "size": 10342259
+  "version_code": 155,
+  "version_name": "2.57.42-voice-full",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v155/bryans-ai-embedded.apk",
+  "sha256": "7745702ecafffc9feeabb46c87c73d78debc7d4b0d4be29b9cdc74183698eabd",
+  "notes": "Starter voice speaks the full reply in chunks, never truncated at 300 chars; Termux:API first, espeak/PulseAudio verified sink fallback, waits for each chunk. Rust starter gains voice on/off/test. Brain answers concise about 80-120 words unless detail asked. Publish stage: build installable APK (name/package/icon, no keys embedded), GitHub download/update, Cloudflare optional, Play closed-testing checklist with honest Allow/tap limits. Self-test 249.",
+  "size": 10358643
 }
