@@ -1,8 +1,8 @@
 {
-  "version_code": 26,
-  "version_name": "0.2.6-full",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.6/excalibur.apk",
-  "sha256": "433266bfdd314aa10efc51847ee4a1fbc0b2ec3e69d8793d3608125643b38cd8",
-  "notes": "Anthony voice verified, gravity retry, packet runner, hosted vision, dedupes. Self-test 265.",
-  "size": 10403699
+  "version_code": 27,
+  "version_name": "0.2.7-full",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.7/excalibur.apk",
+  "sha256": "b3bbc300d7ccd627c8ed43ba355b01ab4903ec0fe08ea8ac44c3ee16b249c5f3",
+  "notes": "Natural Android TTS primary, Anthony gravity retry, Anthony working label, quit once, hosted vision owner+guest, voice every reply persists. Self-test 265.",
+  "size": 10411891
 }
