@@ -1,8 +1,8 @@
 {
-  "version_code": 27,
-  "version_name": "0.2.7-full",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.7/excalibur.apk",
-  "sha256": "b3bbc300d7ccd627c8ed43ba355b01ab4903ec0fe08ea8ac44c3ee16b249c5f3",
-  "notes": "Natural Android TTS primary, Anthony gravity retry, Anthony working label, quit once, hosted vision owner+guest, voice every reply persists. Self-test 265.",
-  "size": 10411891
+  "version_code": 28,
+  "version_name": "0.2.8-full",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.8/excalibur.apk",
+  "sha256": "83f9cb847567aedda2690eda66d4df032b59bf954604ec70a88d85218efecbf1",
+  "size": 10415987,
+  "notes": "No resend on open, Downloads auto-clean both families, Anthony gravity hosted Sol fallback, canonical proven starter, intent table, flagship Sol everyday. Self-test 266."
 }
