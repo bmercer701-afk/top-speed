@@ -1,8 +1,8 @@
 {
-  "version_code": 144,
-  "version_name": "2.57.31-pictures",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v144/bryans-ai-embedded.apk",
-  "sha256": "0403a1eac564a838204dea8f67645aefc57821ec079cbb481cd1fb1392a5f485",
-  "notes": "Picture relevance fix: full plural subject (red pandas), singular animal search, color/background results filtered out, options wrap full subject. Viewport zoom reset: composer/send always visible, keyboard resize. Preserves v143 remember-device/auto-clean. Self-test 210 checks.",
-  "size": 9346931
+  "version_code": 145,
+  "version_name": "2.57.32-mic-disarm",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v145/bryans-ai-embedded.apk",
+  "sha256": "c4d35223bb06c79293c494340af6f90f9b2122d5ebc5cca0bae5a77d9d661776",
+  "notes": "Mic disarms on pause/background/app-switch/menu, never auto-engages. Excalibur memory remember/recall, Groq free strong brain + walkthroughs, Tina floating top tap-detail editable name blonde headphones, AI Connect Muse guest polish Allow, linked updates. Self-test 219.",
+  "size": 9379699
 }
