@@ -2,7 +2,7 @@
   "version_code": 159,
   "version_name": "2.57.46-anthony-name",
   "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v159/bryans-ai-embedded.apk",
-  "sha256": "24bc2dfc26a28b502908c1c869d545f1c55be0e5abfe4ddd88f272be689a9641",
-  "notes": "Anthony name in greeting/help/reply prefix on every builder path, smoke predict pending-town fix, current-name Termux label, saved town carried, AI Connect in dropdown guest/user/owner, Quick settings clear panel Done no overlap. Self-test 255.",
-  "size": 10362739
+  "sha256": "c4f67e96b8a84bb1823fe106f9e3e37de9f7011d2a1eebe892e0c035c078b9f4",
+  "notes": "Anthony name greeting/help/prefix every builder path, smoke predict pending-town, current-name Termux label, town carried, AI Connect dropdown guest/user/owner + Add peer feedback/preset, Quick settings clear Done no overlap, Latin deus fact-check, AI Connect packet precedence, Termux starter voice verified full chunks. Self-test 259.",
+  "size": 10370931
 }
