@@ -1,8 +1,8 @@
 {
-  "version_code": 166,
-  "version_name": "2.57.53-flagship-first",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v166/bryans-ai-embedded.apk",
-  "sha256": "6eeccec22996a18ccfb5582e75de367b0eec75e3dd6bda7e73a46a86d38e4274",
-  "notes": "Anthony gravity: factual hosted flagship Sol FIRST, then Groq, then Wikipedia, plain route diag never bare empty guidance; stuck pending_town no longer intercepts factual questions; starter v166 stamp; Anthony voice respects your volume, never forces media volume 15. Preserves flagship/proven package/routing/Latin no-resend/Downloads clean. Self-test 269.",
-  "size": 10395507
+  "version_code": 167,
+  "version_name": "2.57.54-chain-gang",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v167/bryans-ai-embedded.apk",
+  "sha256": "5c6fb4aff2ab8ac943e1be7aa9001bae4bf7f8d1f94c97e8e8568d63429b63b7",
+  "notes": "The Chain Gang: silver chain around the hat instead of a band. Chain delegate actually calls the sibling peer and reports back, no self-identity intercept. Top Speed is the Builder, builder inside Top Speed only, engine private; Excalibur/Anthony build commands connect direct to Top Speed Builder after user approves own build, owner never approves customers. Modes: build together linked or individual AIs simultaneously, each AI own project/ability, what worked chains back updating builder knowledge. Plain flagship $25 cap warning owner. Self-test 271.",
+  "size": 10428275
 }
