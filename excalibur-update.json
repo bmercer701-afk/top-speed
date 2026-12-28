@@ -1,8 +1,8 @@
 {
-  "version_code": 29,
-  "version_name": "0.2.9-full",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.9/excalibur.apk",
-  "sha256": "1b057a5c5f12632c651cc36715c3a575bb37bfce6e2303ccbbb89b53248a5c30",
-  "notes": "Anthony gravity factual hosted flagship first, Groq, Wikipedia, plain route diag, pending-town bypass fixed, starter v166, voice respects your volume. Self-test 267.",
-  "size": 10411891
+  "version_code": 30,
+  "version_name": "0.2.10-full",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.10/excalibur.apk",
+  "sha256": "c82df3378e3a94ea3dce212556fcbb595cabb8dfac80be0baa39ff025d220f28",
+  "notes": "The Chain Gang: chain delegate calls sibling peer and reports back. No App Builder here; build commands connect direct to Top Speed Builder after user approves own build (together linked or individual simultaneously), knowledge chain updates builder. Sword unchanged. Self-test 269.",
+  "size": 10465139
 }
