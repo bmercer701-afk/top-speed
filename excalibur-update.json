@@ -1,8 +1,8 @@
 {
-  "version_code": 37,
-  "version_name": "0.2.17-full",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.17/excalibur.apk",
-  "sha256": "7fc41b945e19ec528b408ee327ec435f1d9ea62532321d19ea02aa7655bff721",
-  "size": 10510195,
-  "notes": "0.2.17: Voice button look only: the chat composer's microphone-emoji button is now a clean gold up-arrow button in the same place \u2014 same button, same tap-to-talk / Google mic behavior, microphone code untouched. Nothing else changes in this update. Self-test 290."
+  "version_code": 38,
+  "version_name": "0.2.18-full",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.18/excalibur.apk",
+  "sha256": "34397f61b34a435df5b837bd99d8dda7c7a927c26aa252e25be6c3955802e746",
+  "size": 10559347,
+  "notes": "0.2.18-full \u2014 Chat-first: Tools keeps only AI Connect, In-app browser, Account sign-in, Settings \u2014 everything else by asking in chat. No Builder in Excalibur for anyone: build asks go through The Chain to the Builder's owner for approval. Browser mirror settles when Top Speed's task ends. Trade math computed in chat (square footage, concrete, electrical, roofing, HVAC, trucking, business and more). 'Connect my Spotify' by chat, your own account. Onboarding bubbles explain abilities; chat page stays a clean open thread. Self-test 326."
 }
