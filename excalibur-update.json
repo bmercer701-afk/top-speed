@@ -1,8 +1,8 @@
 {
-  "version_code": 35,
-  "version_name": "0.2.15-full",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.15/excalibur.apk",
-  "sha256": "bfdb945c944dc8551d8d3c4eaab3ad1f2bf973e0e2651d06a9a144d82ad24258",
-  "size": 10506099,
-  "notes": "v171 batch \u2014 Peer browse triggers: in AI Connect, plain Send or Delegate to your Top Speed peer now routes browse-shaped messages (a bare address like Wikipedia.org or \u201cwikipedia dot org\u201d, \u201cbrowse \u2026\u201d, \u201csearch for \u2026\u201d, \u201copen <site>\u201d, \u201cgo to \u2026\u201d) to Top Speed's browse agent instead of its ordinary brain; ordinary messages chat as before, other peers unchanged. Mirror card fixed and pinned at the TOP of the AI Connect panel and actually visible (0.2.14's was hidden by the panel focus layout) \u2014 starts polling when the panel opens, shows title/address/steps/text live, keeps the last result; a shared-state window, not a screen picture. Truthful Anthony peer state: the panel probes Anthony on this phone and enables Add Anthony peer with honest wording. Self-test 288."
+  "version_code": 36,
+  "version_name": "0.2.16-full",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.16/excalibur.apk",
+  "sha256": "63600d4aac4316b32caae803f033a5c77baf4b6601ace0cdf5937378055f282c",
+  "size": 10510195,
+  "notes": "0.2.16: v173 batch \u2014 Mirror upgrade: the \ud83c\udf10 Top Speed browser mirror in AI Connect now polls Top Speed about every 0.7 seconds while it is actively browsing (2 seconds when idle), updates title/address/steps/text live without flicker, and shows live HD snapshots of Top Speed's browser window (refreshed every few seconds) when Top Speed sends them \u2014 labeled honestly: snapshots plus status, not a continuous video; with no snapshot it keeps the plain state window and says so. Self-test 289."
 }
