@@ -1,8 +1,8 @@
 {
-  "version_code": 36,
-  "version_name": "0.2.16-full",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.16/excalibur.apk",
-  "sha256": "63600d4aac4316b32caae803f033a5c77baf4b6601ace0cdf5937378055f282c",
+  "version_code": 37,
+  "version_name": "0.2.17-full",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.17/excalibur.apk",
+  "sha256": "7fc41b945e19ec528b408ee327ec435f1d9ea62532321d19ea02aa7655bff721",
   "size": 10510195,
-  "notes": "0.2.16: v173 batch \u2014 Mirror upgrade: the \ud83c\udf10 Top Speed browser mirror in AI Connect now polls Top Speed about every 0.7 seconds while it is actively browsing (2 seconds when idle), updates title/address/steps/text live without flicker, and shows live HD snapshots of Top Speed's browser window (refreshed every few seconds) when Top Speed sends them \u2014 labeled honestly: snapshots plus status, not a continuous video; with no snapshot it keeps the plain state window and says so. Self-test 289."
+  "notes": "0.2.17: Voice button look only: the chat composer's microphone-emoji button is now a clean gold up-arrow button in the same place \u2014 same button, same tap-to-talk / Google mic behavior, microphone code untouched. Nothing else changes in this update. Self-test 290."
 }
