@@ -1,8 +1,8 @@
 {
-  "version_code": 17,
-  "version_name": "0.1.7-full",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.7/anthony.apk",
-  "sha256": "533dca984affa09b8723a1cfeb11d8466548ebea8d659b36290b16c103f3f8ed",
-  "size": 10481523,
-  "notes": "0.1.7: Voice button look only: the chat composer's microphone-emoji button is now a clean gold up-arrow button in the same place \u2014 same button, same tap-to-talk / Google mic behavior, microphone code untouched. Nothing else changes in this update. Self-test 290."
+  "version_code": 18,
+  "version_name": "0.1.8-full",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.8/anthony.apk",
+  "sha256": "fb25ddf157b60f3da42743526b6e88e9f2948a85ba6de3b020931203d46f9a48",
+  "size": 10530675,
+  "notes": "0.1.8-full \u2014 Chat-first: Tools keeps only AI Connect, In-app browser, Account sign-in, Settings \u2014 everything else by asking in chat. No Builder in Anthony for anyone: build asks go through The Chain to the Builder's owner for approval. Browser mirror settles when Top Speed's task ends. Trade math computed in chat (square footage, concrete, electrical, roofing, HVAC, trucking, business and more). 'Connect my Spotify' by chat, your own account. Onboarding bubbles explain abilities; chat page stays a clean open thread. Self-test 326."
 }
