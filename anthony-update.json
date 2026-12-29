@@ -1,1 +1,8 @@
-{"version_code":15,"version_name":"0.1.5-full","apk_url":"https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.5/anthony.apk","sha256":"e836cf7e5d2683d5d9ca5f83bf1b20a42bf48c89a08cbd64a8803658f93d3989","size":10481523,"notes":"v171 batch — Peer browse triggers in AI Connect: a browse ask sent to your Top Speed peer (bare address like Wikipedia.org, spoken “wikipedia dot org” sent as wikipedia.org, or browse / search / open / go to / take me to …) now runs Top Speed's browser agent instead of its ordinary brain, via Send or Delegate; plain messages and other peers unchanged. Same trigger in chat via ALLOW BROWSE. Mirror window fixed: pinned at the TOP of the AI Connect panel (Tools → AI Connect → 🌐 Top Speed browser (top of the panel)), visible in Guest layout too, idle line “No browse running”, live page title/address/steps/text while a task runs, polling starts when the panel opens. Self-test 288."}
+{
+  "version_code": 16,
+  "version_name": "0.1.6-full",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.6/anthony.apk",
+  "sha256": "d5c8fcc55e35cca3fa0dc9aac90ea96a7656ee0039f63a761247d969577c3ded",
+  "size": 10485619,
+  "notes": "0.1.6: v173 batch \u2014 Mirror upgrade: the \ud83c\udf10 Top Speed browser mirror in AI Connect now polls Top Speed about every 0.7 seconds while it is actively browsing (2 seconds when idle), updates title/address/steps/text live without flicker, and shows live HD snapshots of Top Speed's browser window (refreshed every few seconds) when Top Speed sends them \u2014 labeled honestly: snapshots plus status, not a continuous video; with no snapshot it keeps the plain state window and says so. Self-test 289."
+}
