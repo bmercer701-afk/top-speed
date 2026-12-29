@@ -1,8 +1,1 @@
-{
-  "version_code": 13,
-  "version_name": "0.1.3-full",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.3/anthony.apk",
-  "sha256": "b321093f2a0d485432433fbc7a653ee4abd87da142f549e9e6e190b404a33d66",
-  "notes": "v169 batch \u2014 Delegate task fix: AI Connect Delegate sends the task to the picked peer as a peer task and the peer answers direct from its brain, bypassing builder stages, the brain-key stage, weather and packet routers (the delegate wrapper text can no longer trip the brain-key stage); empty Delegate/Send box now says Type a task first instead of silence; plain chat routing unchanged; Forgot password button visible on the account sign-in card in every role (was hidden unless guest; owner access code is still never reset by email). Self-test 282.",
-  "size": 10452851
-}
+{"apk_url":"https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.4/anthony.apk","notes":"v170 batch — New top hat artwork: taller crown that flares slightly at the top (never tapered), curved brim, silver Chain band kept; the red hat no longer reads as a pilgrim hat. Plus the mirror window client: ask Anthony to have Top Speed browse the web (“ask Top Speed to browse …”, “have Top Speed look up … on the web”, “browse … for me”) and, after your Allow tap, the task goes to Top Speed as a browse task over AI Connect; a live mirror panel (🌐 Top Speed browser in AI Connect) polls Top Speed's browser state every ~1.5s showing page title, address, steps, and text — a shared-state window, not a screen picture — and the final answer reports back in the AI Connect thread and chat. Plain Send and Delegate unchanged. Self-test 285.","sha256":"801c2b7cb148c5439602732bbc4e58385ebb244c92443bda298343a265fcfee9","size":10456947,"version_code":14,"version_name":"0.1.4-full"}
