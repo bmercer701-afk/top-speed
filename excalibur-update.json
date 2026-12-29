@@ -1,8 +1,8 @@
 {
-  "version_code": 32,
-  "version_name": "0.2.12-full",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.12/excalibur.apk",
-  "sha256": "e7b5609477d52a6a5707e662905c588b67b6cc5fbf3cefa24c9236bead2557d1",
-  "notes": "v168 batch \u2014 weather exact US town/state (Saint Louis MO never Guadeloupe again), forgot-password email reset code (owner code never by email), accept-terms screen (Agree recorded with version+date; no agree = no account/Chain/Builder/subscription), The Chain rename, clean fresh start (just ask \u2014 no weather prompt, no capability list), guest sign-in popup fix (Continue as guest persists; picker never overlays answers; deliberate Account/menu tap only), bundle unlock (one Top Speed subscription unlocks The Chain \u2014 Excalibur/Anthony free, no double charge), Builder browser agent (live screen, zoom, takeover, one-packet questions, Play Console template saved for every future AI), brain-connect template memory for future AIs. Self-test 279.",
-  "size": 10469235
+  "version_code": 33,
+  "version_name": "0.2.13-full",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.13/excalibur.apk",
+  "sha256": "42c52422d10e303c6310da17a72cdbaf5a0d9a7205beac2b5dcab2dbe5434a34",
+  "notes": "v169 batch \u2014 Delegate task fix: AI Connect Delegate sends the task to the picked peer as a peer task and the peer answers direct from its brain, bypassing builder stages, the brain-key stage, weather and packet routers (the delegate wrapper text can no longer trip the brain-key stage); empty Delegate/Send box now says Type a task first instead of silence; plain chat routing unchanged; Forgot password button visible on the account sign-in card in every role (was hidden unless guest; owner access code is still never reset by email). Self-test 283.",
+  "size": 10235763
 }
