@@ -1,8 +1,1 @@
-{
-  "version_code": 39,
-  "version_name": "0.2.19-full",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.19/excalibur.apk",
-  "sha256": "aa305e4bacd2cd26ce77e28ac19fad7a829e3cd95643032f8701533b8b4f0a91",
-  "size": 10710899,
-  "notes": "0.2.19-full \u2014 Chain knowledge pool client (share/learn general know-how, Settings toggle, reference-only labeling) + security guards. The build-request confirmation now includes the honest process notice (owner approval + email/account setup + Google cooldown + Play review days). Self-test 335."
-}
+{"apk_url":"https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.20/excalibur.apk","notes":"0.2.20-full — the chat bar is BACK and untouchable (same cleanup bug as Top Speed: the sign-in choice card was deleted and the composer was trapped hidden — restored, with a fast path so returning users land straight in a clean chat: header, thread, chat bar, nothing else). NEW inside Excalibur: the Builder Crew roster — pick from the 12 crew names in Settings (Excalibur, Anthony, Bob, Alex, Tina, Anthony 2, Sheila, Bob 2, Tina 2, Heather, Python, Rust) with Build My Own AI last; owner sign-in adds an on/off switch per name plus add-a-name. Role split: owner sign-in sees the full app; regular users get the base (chat, own account sign-in, basic settings). AI Connect: the browser mirror is at the top of AI Connect as before; connection settings are owner-only (built-in links locked); linking a new AI happens by asking in chat. The Chain knowledge pool is LIVE and always on (no switch; general know-how only). Self-test 345.","sha256":"2a98039dff3bab2ad2e909755644fe318309048f9a431e1c89b6f561469a53ba","size":10768243,"version_code":40,"version_name":"0.2.20-full"}
