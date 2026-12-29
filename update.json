@@ -1,8 +1,8 @@
 {
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v174/bryans-ai-embedded.apk",
-  "notes": "v174 \u2014 Voice button look only: the chat composer's microphone-emoji button is now a clean gold up-arrow button in the same place \u2014 same button, same tap-to-talk / Google mic behavior, microphone code untouched. Nothing else changes in this update. Self-test 302.",
-  "sha256": "b67f726458617348e85cda3bb7271b88059352e196944322ccde7ca14beb8abd",
-  "size": 10551155,
-  "version_code": 174,
-  "version_name": "2.57.61-the-chain"
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v175/bryans-ai-embedded.apk",
+  "notes": "v175 \u2014 the big one. Browser agent: hard-site pack (CAPTCHA/login-wall/money stops, patient loads, selects/checkboxes, uploads stay manual), browser reset after each task + resume memory ('continue' picks back up). Play Console proven-steps template. Builder: private to the owner now; Excalibur/Anthony build requests come through The Chain and wait for Bryan's Allow. Builder targets (Android, Website, Windows, Linux/Mac, Raspberry Pi, plain code) + template library (AI, game, WordPress theme+plugin, business site, tool, chat) + crew system + knowledge save (entries count only after YOU confirm them on your phone). Trade math in chat: square footage, concrete, board feet, paint, tile, electrical, roofing, HVAC, drywall, block, plumbing, trucking fuel/revenue, markup/tax/loan \u2014 computed exactly, assumptions printed. 'Connect my Spotify' by chat, per-account. Chat page stays clean. Self-test 351.",
+  "sha256": "429b6658e7f6e0fd0614032d058bd4170c81291ffda07acbdb65fe52936887c4",
+  "size": 10854259,
+  "version_code": 175,
+  "version_name": "2.57.62-the-chain"
 }
