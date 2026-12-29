@@ -1,8 +1,8 @@
 {
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v173/bryans-ai-embedded.apk",
-  "notes": "v173 \u2014 Form fills now actually reach the browser panel (and say so if they can't), the chat page is a clean open thread, scrolling is calm, you can WATCH Top Speed browse in a live window over the chat, and the browser/reader renders in HD with full-resolution snapshots for the Chain mirror. 1) Fill fix: a queued fill (e.g. 'browse iheart.com and sign up with email: \u2026, name: \u2026') is picked up by the browser panel \u2014 automatically from chat, or when you open Tools \u2192 In-app browser \u2014 fills the safe fields in the native browser window with a visible step banner, and stops before any password, payment field, or final submit, as always. If the panel can't take the task, chat now says why instead of staying silent. 2) Clean chat: morning recap, sign-in buttons, suggestion chips, the App Builder banner, the Tina strip, and the Spotify playlist strip are OFF the chat page \u2014 recap and your music live in Tools now; account sign-in is in Tools and Settings. Nothing brings them back on open. 3) Calm scrolling: sending, opening panels, and returning to chat no longer yank the thread up and down. 4) Watch window: when Top Speed browses, a live browser window opens over the chat showing the actual pages loading and changing, with the current step; when it stops for a password/payment/final tap, the window stays up so you can tap it yourself. 5) HD reader: browser pages render at full device resolution and the snapshots shared with the Excalibur/Anthony mirror are full-width HD. Self-test 301.",
-  "sha256": "b669260d607d2312c577ff349cbee09cc5593111011320a6980d6fc45508620d",
-  "size": 10555251,
-  "version_code": 173,
-  "version_name": "2.57.60-the-chain"
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v174/bryans-ai-embedded.apk",
+  "notes": "v174 \u2014 Voice button look only: the chat composer's microphone-emoji button is now a clean gold up-arrow button in the same place \u2014 same button, same tap-to-talk / Google mic behavior, microphone code untouched. Nothing else changes in this update. Self-test 302.",
+  "sha256": "b67f726458617348e85cda3bb7271b88059352e196944322ccde7ca14beb8abd",
+  "size": 10551155,
+  "version_code": 174,
+  "version_name": "2.57.61-the-chain"
 }
