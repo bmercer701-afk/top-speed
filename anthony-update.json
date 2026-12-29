@@ -1,8 +1,8 @@
 {
-  "version_code": 18,
-  "version_name": "0.1.8-full",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.8/anthony.apk",
-  "sha256": "fb25ddf157b60f3da42743526b6e88e9f2948a85ba6de3b020931203d46f9a48",
-  "size": 10530675,
-  "notes": "0.1.8-full \u2014 Chat-first: Tools keeps only AI Connect, In-app browser, Account sign-in, Settings \u2014 everything else by asking in chat. No Builder in Anthony for anyone: build asks go through The Chain to the Builder's owner for approval. Browser mirror settles when Top Speed's task ends. Trade math computed in chat (square footage, concrete, electrical, roofing, HVAC, trucking, business and more). 'Connect my Spotify' by chat, your own account. Onboarding bubbles explain abilities; chat page stays a clean open thread. Self-test 326."
+  "version_code": 19,
+  "version_name": "0.1.9-full",
+  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.9/anthony.apk",
+  "sha256": "382ae2b5511d01ac5502bf32e2b2163672e4a2f4cfbab3fad8ab39c789eb03a8",
+  "size": 10461043,
+  "notes": "0.1.9-full \u2014 Chain knowledge pool client (share/learn general know-how, Settings toggle, reference-only labeling) + security guards. The build-request confirmation now includes the honest process notice (owner approval + email/account setup + Google cooldown + Play review days). Self-test 335."
 }
