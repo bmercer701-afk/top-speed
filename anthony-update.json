@@ -1,8 +1,1 @@
-{
-  "version_code": 19,
-  "version_name": "0.1.9-full",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.9/anthony.apk",
-  "sha256": "382ae2b5511d01ac5502bf32e2b2163672e4a2f4cfbab3fad8ab39c789eb03a8",
-  "size": 10461043,
-  "notes": "0.1.9-full \u2014 Chain knowledge pool client (share/learn general know-how, Settings toggle, reference-only labeling) + security guards. The build-request confirmation now includes the honest process notice (owner approval + email/account setup + Google cooldown + Play review days). Self-test 335."
-}
+{"apk_url":"https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.10/anthony.apk","notes":"0.1.10-full — Anthony gets the full current design: the chat bar is BACK and untouchable (the cleanup had deleted the sign-in choice card and trapped the composer hidden — restored, with a fast path so returning users land straight in a clean chat: header, thread, chat bar, nothing else). The Builder Crew roster is inside Anthony too: pick from the 12 crew names in Settings with Build My Own AI last; owner sign-in adds an on/off switch per name plus add-a-name. Role split: owner sign-in sees the full app; regular users get the base (chat, own account sign-in, basic settings). AI Connect: the browser mirror is at the top of AI Connect as before; connection settings are owner-only (built-in links locked); linking a new AI happens by asking in chat. The Chain knowledge pool is LIVE and always on (no switch; general know-how only). Self-test 345.","sha256":"d62aab85843211953132e956b708c301aaae05af4be9b7c62c2be398cf9177a9","size":10751859,"version_code":20,"version_name":"0.1.10-full"}
