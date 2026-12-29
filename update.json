@@ -1,8 +1,1 @@
-{
-  "version_code": 169,
-  "version_name": "2.57.56-the-chain",
-  "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v169/bryans-ai-embedded.apk",
-  "sha256": "71f1abc18770754ab00a3f6e69c263439ad032beb1d34c24063b7bb87835efe3",
-  "notes": "v169 batch \u2014 Delegate task fix: AI Connect Delegate sends the task to the picked peer as a peer task and the peer answers direct from its brain, bypassing builder stages, the brain-key stage, weather and packet routers (the delegate wrapper text can no longer trip the brain-key stage); empty Delegate/Send box now says Type a task first instead of silence; plain chat routing unchanged; Forgot password button visible on the account sign-in card in every role (was hidden unless guest; owner access code is still never reset by email). Self-test 284.",
-  "size": 10456947
-}
+{"apk_url":"https://github.com/bmercer701-afk/top-speed/releases/download/v170/bryans-ai-embedded.apk","notes":"v170 — Browser panel fix: a garbled preset/wildcard address (https://%2A.firebaseapp.com with a stray backtick) can never load raw again; invalid addresses become a search instead of ERR_INVALID_URL, and a poisoned stored last-page is wiped. New top hat artwork: taller crown that flares slightly at the top (never tapered), curved brim, silver Chain band — no more pilgrim hat. NEW browser agent: say 'browse <site or question>' and Top Speed fetches pages, follows links, and reads them back step by step; it stops cold at passwords, payment/card details, and final submits and tells you to take over. NEW mirror window groundwork: the agent's live state (status, page title, address, text) is shared at /browser-state so Excalibur and Anthony can show what Top Speed is browsing. Self-test 288.","sha256":"df736fb1e36caa3da1692d51cbff3f501282a210a1366d79bcb6f173743c1a5d","size":10493811,"version_code":170,"version_name":"2.57.57-the-chain"}
