@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.28/excalibur.apk",
- "notes": "0.2.28-full \u2014 THE SHARED-PACKAGE REBUILD + NEW LOGO. Built from Top Speed's proven package (same core as Top Speed v187 / Anthony 0.1.21), keeping Excalibur's own blue look exactly. New logo: royal blue top hat with crossed silver swords and a gold chain (launcher + in-app). Browse works from chat \u2014 ask 'Browse wikipedia.org and tell me what you find' and he answers from the real page; the watch card opens in the chat thread with real steps, live time and the page picture, and Retry re-opens it. Round mic button now runs the proven boom-mic workings (Google mic). Owner door fixed (claim mode). No sherpa. Self-test 439.",
- "sha256": "b7a62ceb70c6b91305fbcbeb0725a7403f899e2807bfdba0c96d5624e8318abf",
- "size": 12656499,
- "version_code": 48,
- "version_name": "0.2.28-full"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.29/excalibur.apk",
+ "notes": "0.2.29 \u2014 AI CONNECT PEER CONVERSATION. Build asks in chat connect Excalibur to Top Speed live: Top Speed answers in-thread with tappable option buttons, a watch card shows what it is doing, and a banner chip lets you tap back to Excalibur anytime. Peer secret ships (automatic on this phone \u2014 same signing certificate). Blue theme, round mic and the browse watch card unchanged. Self-test 445.",
+ "sha256": "fb348a7d068773635b9fa7016d9da95a35fde0e8697373f5ce13254754bbbcf7",
+ "size": 12734323,
+ "version_code": 49,
+ "version_name": "0.2.29"
 }
