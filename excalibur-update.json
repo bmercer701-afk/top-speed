@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.27/excalibur.apk",
- "notes": "0.2.27-full \u2014 THE MIC SWAP + Build 2. TALK IS NOW ON-DEVICE: sherpa-onnx streaming hears you live on the phone itself (words appear while you talk), silence ends a sentence but never the session, and only the bar's stop/send/trash stops it \u2014 no more 1-second cutoffs, no trapped bar. First mic use downloads the voice model once (about 74 MB). Send still double-checks with Whisper. ROUTING: fastText engine behind the routes (your exact sentences trained in) + the full corpus gate, Wikipedia factual lookups with Wikidata fallback, no sign-up lectures, no echo-bounce. WATCH CARD rebuilt: live event stream (SSE) with stale-connection honesty, step checklist, capped result summary. SELF-UPDATE IN CHAT: say 'update yourself' and it checks + reports right in the thread. Self-test 413.",
- "sha256": "09b348126437d9ab25744a7f39336a0afe55c75981dbd64ac8bb77d529176075",
- "size": 18726977,
- "version_code": 47,
- "version_name": "0.2.27-full"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.28/excalibur.apk",
+ "notes": "0.2.28-full \u2014 THE SHARED-PACKAGE REBUILD + NEW LOGO. Built from Top Speed's proven package (same core as Top Speed v187 / Anthony 0.1.21), keeping Excalibur's own blue look exactly. New logo: royal blue top hat with crossed silver swords and a gold chain (launcher + in-app). Browse works from chat \u2014 ask 'Browse wikipedia.org and tell me what you find' and he answers from the real page; the watch card opens in the chat thread with real steps, live time and the page picture, and Retry re-opens it. Round mic button now runs the proven boom-mic workings (Google mic). Owner door fixed (claim mode). No sherpa. Self-test 439.",
+ "sha256": "b7a62ceb70c6b91305fbcbeb0725a7403f899e2807bfdba0c96d5624e8318abf",
+ "size": 12656499,
+ "version_code": 48,
+ "version_name": "0.2.28-full"
 }
