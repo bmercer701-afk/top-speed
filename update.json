@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v183/bryans-ai-embedded.apk",
- "notes": "v183 \u2014 BUILD 1, the must-work basics. MIC: the talk path was hunted end to end \u2014 the recorder's start was being silently aborted by incidental stops (keyboard focus churn, page blur, app pause) in the first second; a talk capture now ends ONLY when you press send, stop, or trash, and the whole path logs itself so any failure names itself. A watchdog releases the bar if the mic ever dies on its own. TINA: her bubble sits FIRST at the very top of the chat thread with Tina's own picture \u2014 hat logos can never be her picture again. SPOTIFY BAR: gone from the chat view for good (the player code now hard-hides it every time it runs; controls stay in the Spotify card). TERMS GATE: it can no longer cover the app when its status check can't load \u2014 the chat bar is never held hostage. SEND: one tap on the gold arrow sends, always. Self-test 430.",
- "sha256": "121fc8c75f4b6ee73c16f3a9027296d33307b69e076035a9be30a43ce579f987",
- "size": 11382643,
- "version_code": 183,
- "version_name": "2.57.70-the-chain"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v184/bryans-ai-embedded.apk",
+ "notes": "v184 \u2014 THE MIC SWAP + BUILD 2. MIC: the talk path is now sherpa-onnx on-device streaming (Zipformer English int8) \u2014 one native recorder feeds the recognizer AND the waveform; live words appear while you talk; silence ends a sentence, never the session; only the bar's stop/send/trash stops it; the model downloads on first mic use (not in the APK). Whisper still re-checks your words when you send. WATCH EVENTS: Top Speed now streams its browse steps to Excalibur/Anthony over SSE with replay + heartbeats, capped browse summaries in chat (full page held by the app, not pasted), snapshot frames only when the page changes. ROUTING: the fastText engine is wired behind the routes (Bryan-corpus model, threshold 0.5 \u2014 unsure asks fall through to the brain). SELF-UPDATE: say 'update yourself' or 'check for updates' in chat and it runs in the thread. Self-test 438.",
+ "sha256": "cda36a49cb2b0ac258e2a38b0d963a26a5e883807b178b0a7789b49e0ac94554",
+ "size": 19988545,
+ "version_code": 184,
+ "version_name": "2.57.71-the-chain"
 }
