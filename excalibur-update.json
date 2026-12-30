@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.25/excalibur.apk",
- "notes": "0.2.25-full — v182. MIC STAYS ON UNTIL YOU SEND: push the mic and recording continues until you press the gold arrow — no 1-second cutoff, no silence shutoff (10-minute cap only). VOICE BAR IS HERE NOW: trash, timer, a waveform of vertical lines spiking with your voice and syllables (real mic level, 10 updates a second), stop-to-review, gold send — same as Top Speed. BROWSE RUNS AT ONCE: ask 'search the web for X', 'look up X', 'can you find me X' and AI Connect connects to Top Speed and browses automatically — no ALLOW BROWSE, no panel. The watch window lives in Excalibur's chat only (not Top Speed's), shows the LIVE VIEW — actual pictures of the page as Top Speed browses — and only says 'showed' when a picture really showed; otherwise it says plainly it could not picture the page and gives the steps as text. Empty searches now retry a second route, and known places (Play Console) go straight there. NO LENGTH LIMIT: messages are never bounced as too long. SEND ARROW: one tap sends, arrow always shows when the box has text. NEW LOGO: Excalibur's picture is now the top hat with the silver chain and crossed swords on it — that's the bubble picture too (picture, name underneath, live status, in its own space at the top of the chat). 'Sign me up in google play store' and named-site sign-ins (iHeartRadio) are browse tasks now, never Excalibur's own sign-in. Spotify player bar removed from the chat view. Chat-first Gmail linking ('connect my Gmail', 'tell me what my Gmail says'). Self-test 395.",
- "sha256": "5e3e044879b2bd731086ef20c10dba8122eaa01145aa307e8781d76a9139cb9b",
- "size": 10911603,
- "version_code": 45,
- "version_name": "0.2.25-full"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.26/excalibur.apk",
+ "notes": "0.2.26-full \u2014 BUILD 1, the must-work basics. VOICE BAR TRAP FIXED: the bar used to close only when your words landed as text \u2014 if transcription stalled, the bar trapped the whole app until force-close. Now stop/send ALWAYS frees the bar within a moment and brings your keyboard/composer back; your words still land in the box when they are ready, and if no words were caught you are told plainly. A watchdog also releases the bar if the mic dies on its own. MIC START PROTECTED: incidental stops can no longer kill a starting recording \u2014 only the bar's send/stop/trash ends it. TERMS GATE: can no longer cover the app when its status check can't load. Self-test 402.",
+ "sha256": "141a997110262c15affffc142ae386726d8c005ca6af1d45c49bc590b2a88942",
+ "size": 10940275,
+ "version_code": 46,
+ "version_name": "0.2.26-full"
 }
