@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.15/anthony.apk",
- "notes": "0.1.15-full — v182. MIC STAYS ON UNTIL YOU SEND: push the mic and recording continues until you press the gold arrow — no 1-second cutoff, no silence shutoff (10-minute cap only). VOICE BAR IS HERE NOW: trash, timer, a waveform of vertical lines spiking with your voice and syllables (real mic level, 10 updates a second), stop-to-review, gold send — same as Top Speed. BROWSE RUNS AT ONCE: ask 'search the web for X', 'look up X', 'can you find me X' and AI Connect connects to Top Speed and browses automatically — no ALLOW BROWSE, no panel. The watch window lives in Anthony's chat only, shows the LIVE VIEW — actual pictures of the page as Top Speed browses — and only says 'showed' when a picture really showed (the 'showed' honesty fix is in Anthony now too). Empty searches retry a second route; known places (Play Console) go straight there. NO LENGTH LIMIT: 'Can you help me build an a I? Named shirley' is answered as a build ask, never bounced as too long. SEND ARROW: one tap sends, arrow always shows when the box has text. ANTHONY'S PICTURE: a man typing at his computer wearing Anthony's red top hat — picture, name underneath, live status, in its own space at the top of the chat. Spotify player bar removed from the chat view. Chat-first Gmail linking. Self-test 399.",
- "sha256": "b73105afbdb1870c8c98be90e149247f8382441466f30e291b3690e3f7317bf8",
- "size": 11120499,
- "version_code": 25,
- "version_name": "0.1.15-full"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.16/anthony.apk",
+ "notes": "0.1.16-full \u2014 BUILD 1, the must-work basics. DEAD-APP FIX: Anthony 0.1.15 could come up with no message bar and every tap dead \u2014 the terms-agreement screen's background layer was covering the whole app whenever its status check failed to load, eating every tap. The gate now only appears when the status positively says terms are not accepted; a failed check leaves the app fully usable. Your chat bar is never removed and never covered. MIC: talk start protected (only send/stop/trash ends a recording) and a failed transcription always releases the bar with a plain note. Self-test 410.",
+ "sha256": "a9ba87c636eabb81be579af1863936dbad4049347a3dcbce0fad14e6eeb30df9",
+ "size": 11145075,
+ "version_code": 26,
+ "version_name": "0.1.16-full"
 }
