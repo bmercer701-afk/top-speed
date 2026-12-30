@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.29/excalibur.apk",
- "notes": "0.2.29 \u2014 AI CONNECT PEER CONVERSATION. Build asks in chat connect Excalibur to Top Speed live: Top Speed answers in-thread with tappable option buttons, a watch card shows what it is doing, and a banner chip lets you tap back to Excalibur anytime. Peer secret ships (automatic on this phone \u2014 same signing certificate). Blue theme, round mic and the browse watch card unchanged. Self-test 445.",
- "sha256": "fb348a7d068773635b9fa7016d9da95a35fde0e8697373f5ce13254754bbbcf7",
- "size": 12734323,
- "version_code": 49,
- "version_name": "0.2.29"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.30/excalibur.apk",
+ "notes": "0.2.30 \u2014 EMAIL CONFIRMATION arrives in Excalibur (confirm link or 6-digit code; every sign-up field required). The AI Connect panel is gone \u2014 connection is automatic, plain chat does the asking, and a live window shows the work. Chester joins his peer roster. Search and browse asks hand off to Top Speed. Brighter blue + yellow theme; builder-person naming cleaned up.",
+ "sha256": "45172dfd24ea45478ba104efe1be957799c845f5764f60291aeff14168cf1c3f",
+ "size": 13000563,
+ "version_code": 50,
+ "version_name": "0.2.30"
 }
