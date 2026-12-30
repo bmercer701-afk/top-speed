@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v184/bryans-ai-embedded.apk",
- "notes": "v184 \u2014 THE MIC SWAP + BUILD 2. MIC: the talk path is now sherpa-onnx on-device streaming (Zipformer English int8) \u2014 one native recorder feeds the recognizer AND the waveform; live words appear while you talk; silence ends a sentence, never the session; only the bar's stop/send/trash stops it; the model downloads on first mic use (not in the APK). Whisper still re-checks your words when you send. WATCH EVENTS: Top Speed now streams its browse steps to Excalibur/Anthony over SSE with replay + heartbeats, capped browse summaries in chat (full page held by the app, not pasted), snapshot frames only when the page changes. ROUTING: the fastText engine is wired behind the routes (Bryan-corpus model, threshold 0.5 \u2014 unsure asks fall through to the brain). SELF-UPDATE: say 'update yourself' or 'check for updates' in chat and it runs in the thread. Self-test 438.",
- "sha256": "cda36a49cb2b0ac258e2a38b0d963a26a5e883807b178b0a7789b49e0ac94554",
- "size": 19988545,
- "version_code": 184,
- "version_name": "2.57.71-the-chain"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v186/bryans-ai-embedded.apk",
+ "notes": "v186 — THE OWNER DOOR + MIC FIX. OWNER: tapping Owner sign in now always lands on the owner panel — never the account sign-up card. On a phone with no owner yet, that panel opens in claim mode: 'Claim this phone as owner' — type your name and the owner password you choose, and you are owner on the spot (works even if you already signed up for an account first; no uninstall, no data loss — this installs as a plain update). Claim only works on the phone itself, never from a shared link. MIC: the talk button carries Anthony 0.1.20's proven fix — the tap restarts the input connection and force-shows the keyboard if needed, so the Google keyboard really opens; dictate with the keyboard's own mic key. Google keyboard mic is the talk path; no sherpa anywhere. Self-test 438.",
+ "sha256": "78d347fa75a3c59710987d9d3358b648451ea937191ec7584583571b56a8531c",
+ "size": 12463987,
+ "version_code": 186,
+ "version_name": "2.57.73-the-chain"
 }
