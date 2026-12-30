@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.16/anthony.apk",
- "notes": "0.1.16-full \u2014 BUILD 1, the must-work basics. DEAD-APP FIX: Anthony 0.1.15 could come up with no message bar and every tap dead \u2014 the terms-agreement screen's background layer was covering the whole app whenever its status check failed to load, eating every tap. The gate now only appears when the status positively says terms are not accepted; a failed check leaves the app fully usable. Your chat bar is never removed and never covered. MIC: talk start protected (only send/stop/trash ends a recording) and a failed transcription always releases the bar with a plain note. Self-test 410.",
- "sha256": "a9ba87c636eabb81be579af1863936dbad4049347a3dcbce0fad14e6eeb30df9",
- "size": 11145075,
- "version_code": 26,
- "version_name": "0.1.16-full"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.17/anthony.apk",
+ "notes": "0.1.17-full — v184. MIC SWAP: talk mode is now sherpa-onnx on-device streaming (one native mic, live words in the box as you talk, silence ends a sentence — never the session; only the bar's stop/send/trash stops it). Model downloads once on first mic use (Zipformer English int8, Apache-2.0), never bundled, never re-downloaded. Whisper re-check on send stays as the accuracy backstop. ROUTING: the routing pack is registered and the fastText engine (routing-bryan.ftz, threshold 0.90, below it falls through to the brain) runs behind it — every one of Bryan's corpus sentences is gated in the self-test. FACTS: plain factual questions are looked up (Wikipedia, Wikidata CC0 fallback) even with the brain connected. WATCH CARD: rebuilt on the AG-UI event contract (SSE, STATE_DELTA, blob frames, stale-connection honesty, capped result summary). SELF-UPDATE: say 'update yourself' in chat. Self-test 420.",
+ "sha256": "852110189d42572c7f9eaf0c9936a06548d8dac91d064630e54e6efa1d64219a",
+ "size": 20381761,
+ "version_code": 27,
+ "version_name": "0.1.17-full"
 }
