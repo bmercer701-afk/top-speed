@@ -1,8 +1,8 @@
 {
- "version_code": 2,
- "version_name": "0.1.1",
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/chester-v0.1.1/chester.apk",
- "sha256": "d2b694cc6f831405cf2d78abffc2b85e51e7758c5978bd3fda29228c90218b14",
- "size": 12689267,
- "notes": "0.1.1 \u2014 Thinking indicator now says Chester (was Tina); owner door fixed on fresh installs (claim panel reachable from every entry); sign-up requires a confirmed recovery email for forgot-password; Chester's real logo (silver top hat, gold heart, silver chain); accent theme red (was green). Plain update over 0.1.0."
+ "version_code": 3,
+ "version_name": "0.1.2",
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/chester-v0.1.2/chester.apk",
+ "sha256": "5ade108eac386b2d69fddb399262266f2aeb1cfee2fa74c978ea398b0d1e977e",
+ "size": 12742515,
+ "notes": "0.1.2 \u2014 Real email confirmation: sign-up emails a Confirm link (secure HTTPS, one-use, 24h) + 6-digit code; Forgot password only sends reset codes to confirmed emails; honest delivery messages (no more 'on its way' when nothing sent); all sign-up/sign-in fields required. Plain update over 0.1.1."
 }
