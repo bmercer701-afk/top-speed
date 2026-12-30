@@ -1,8 +1,8 @@
 {
- "version_code": 5,
- "version_name": "0.1.4",
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/chester-v0.1.4/chester.apk",
- "sha256": "8ecb0281882b576fe32bb512a3375e8db494a81cf7f8a508dd60186a6e177fc2",
- "size": 13213555,
- "notes": "0.1.4 \u2014 AI Connect peer conversation: build asks and chain asks in Chester chat open a live conversation with Top Speed (its replies, tappable option buttons, watch card, and banner with \u2715 in Chester thread). Peer secret layer 1 ships (automatic on this phone; forged peer requests stay plain chat). New builder-person picture in the dock + top bubble. Name stays Chester Doyle Hiatt. Plain update over 0.1.3."
+ "version_code": 6,
+ "version_name": "0.1.5",
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/chester-v0.1.5/chester.apk",
+ "sha256": "6fde46858bd7537bcee4f95d18152e611f6eec92bd021ec93c0168688f0bf448",
+ "size": 13414259,
+ "notes": "0.1.5 \u2014 Builder-person card now shows Chester\u2019s own picture (fixed \u2014 it showed the wrong picture before). AI Connect panel is gone: connection is automatic, plain chat does the asking, and a live window shows the work. Build asks route to Top Speed the Builder; search/browse hands off to Top Speed. Old built-in command-brain replies are gone. Name stays Chester Doyle Hiatt. Plain update over 0.1.4."
 }
