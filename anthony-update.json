@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.21/anthony.apk",
- "notes": "0.1.21-full \u2014 THE BOOM MIC: the same part Bryan phone-verified in Top Speed v187. The message-bar talk button is the old boom \ud83c\udfa4 again (the v178 button): tap it, the Google mic dialog opens ('Opening Google mic\u2026'), talk, words land in the box, tap the gold send arrow. The keyboard-handoff tap is retired from this button; the keyboard's own mic key still works as before. Also: the v186 owner door \u2014 Owner sign in lands on the owner panel in claim mode ('\ud83c\udfa9 Claim this phone as owner') on an unclaimed phone, even after an account sign-up; claim is local-only and closes once claimed. Name sweep intact (Message Anthony\u2026, Built with Top Speed, Top Speed Monthly). Self-test 437/437.",
- "sha256": "7f3ecd333e94b75e8b217c734954aed0bebf55868a11ef1e185bf2de5c508ef4",
- "size": 12681075,
- "version_code": 31,
- "version_name": "0.1.21-full"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.22/anthony.apk",
+ "notes": "0.1.22-full \u2014 AI CONNECT PEER CONVERSATION. Build asks in Anthony chat connect live to Top Speed: Top Speed answers in Anthony's thread with tappable option buttons, a watch card shows what it is doing, and a banner chip lets you tap back to Anthony anytime. Peer secret ships (automatic on this phone \u2014 same signing certificate). Boom mic and the owner door unchanged. Self-test 443.",
+ "sha256": "298751917c9e4a0a6f95855432fa75e4a46609df23c40af6370fe172ed7e5a55",
+ "size": 12869491,
+ "version_code": 32,
+ "version_name": "0.1.22-full"
 }
