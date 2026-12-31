@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.32/excalibur.apk",
- "notes": "0.2.32 \u2014 v191 round: the peer relay now carries Top Speed's fire action, so a build confirmed in Excalibur actually fires in Termux, with a token-verified delivery receipt and honest \"Sent to Termux\" / \"Ran in Termux\" log lines. Turns route by meaning while a build is open; runs queue; the run timer only watches and reports. Watch-window snapshots render HD (1440x2160), whole frame in frame. Browse fixes: exact Wikipedia titles + search fallback, search-first topic jumps, no false human-check claims, one automatic brain retry. Speakeasy joins the peer roster. Email confirmation, automatic connection (no panel), brighter blue + yellow theme.",
- "sha256": "2f5c52e4db7a4a4ea59eb6d750969a81e4997f0d526596c7eb7cc38f187089df",
- "size": 13844339,
- "version_code": 52,
- "version_name": "0.2.32"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.33/excalibur.apk",
+ "notes": "0.2.33 \u2014 v192 FOLLOW-UP ROUND. Build armor (run state survives process death; quoted speech never cancels), status truth from Top Speed's record + unprompted run/download-ready posts, starter download by intent (no name stealing), silent background runs, non-owner download-for-you flow, Termux bridge (visible session, live stream into the watch window, take-over/hand-back), feature-ask routing with relay clarity, person editor on the chat head (one record), chat declutter, anchored watch window with status line + journal restore, brain-failure reason logging, and default digital assistant registration.",
+ "sha256": "8f40a09d91659b6252a9f165550ce7fbbb9a36285371c94445cad14f9814fe22",
+ "size": 14188563,
+ "version_code": 53,
+ "version_name": "0.2.33"
 }
