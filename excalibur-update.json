@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.33/excalibur.apk",
- "notes": "0.2.33 \u2014 v192 FOLLOW-UP ROUND. Build armor (run state survives process death; quoted speech never cancels), status truth from Top Speed's record + unprompted run/download-ready posts, starter download by intent (no name stealing), silent background runs, non-owner download-for-you flow, Termux bridge (visible session, live stream into the watch window, take-over/hand-back), feature-ask routing with relay clarity, person editor on the chat head (one record), chat declutter, anchored watch window with status line + journal restore, brain-failure reason logging, and default digital assistant registration.",
- "sha256": "8f40a09d91659b6252a9f165550ce7fbbb9a36285371c94445cad14f9814fe22",
- "size": 14188563,
- "version_code": 53,
- "version_name": "0.2.33"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.34/excalibur.apk",
+ "notes": "0.2.34 \u2014 v193 ROUND. Build-ask relay with the interview continuing in-thread, the 64x64 watch bubble (live feed, 8s heartbeat, tap-to-open journal, take control/hand back), brain-refusal honesty with shelf/text fallback, intent-routing guard (browse never becomes a build; mixed prompts ask first), yes-means-do-it (one confirmation, never re-asked), name grammar (never 'to'), download reroute after confirmed check-in, title-bar duplicate mark removed, 'Make me your main AI' Settings door. Everything from v192 stands.",
+ "sha256": "2d146e8b5e235bf398f57bb35ad4e565efabab020a00947f4cfa8bd7bdbb2dce",
+ "size": 14430227,
+ "version_code": 54,
+ "version_name": "0.2.34"
 }
