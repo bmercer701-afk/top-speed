@@ -1,8 +1,8 @@
 {
- "version_code": 6,
- "version_name": "0.1.5",
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/chester-v0.1.5/chester.apk",
- "sha256": "6fde46858bd7537bcee4f95d18152e611f6eec92bd021ec93c0168688f0bf448",
- "size": 13414259,
- "notes": "0.1.5 \u2014 Builder-person card now shows Chester\u2019s own picture (fixed \u2014 it showed the wrong picture before). AI Connect panel is gone: connection is automatic, plain chat does the asking, and a live window shows the work. Build asks route to Top Speed the Builder; search/browse hands off to Top Speed. Old built-in command-brain replies are gone. Name stays Chester Doyle Hiatt. Plain update over 0.1.4."
+ "version_code": 7,
+ "version_name": "0.1.6",
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/chester-v0.1.6/chester.apk",
+ "sha256": "2836fbb74ff37e6af1469989fb58b136df189cbd0340edbdb2ef26590347f0bf",
+ "size": 13520755,
+ "notes": "0.1.6 \u2014 v190 round: the watch window now shows PICTURES of every page Top Speed visits while working, in order. Builder runs verified before being called done, run state remembered, honest Downloads offer, plain pre-run confirmation list. Voice-gender fix in the TTS voice picker. His own picture on every builder-person surface; connection automatic (no panel); build asks route to Top Speed the Builder; search/browse hands off to Top Speed. Name stays Chester Doyle Hiatt. Plain update over 0.1.5."
 }
