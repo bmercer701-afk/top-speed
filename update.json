@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v190/bryans-ai-embedded.apk",
- "notes": "v190 \u2014 v190 round \u2014 the watch window now shows PICTURES: every page Top Speed visits while working for a sibling lands in the window in order (ordered snapshot stream over the authenticated peer channel), not just text steps. Builder runs are verified server-side before anyone is told a run worked (run-verification gate), run state is remembered across the flow, the Downloads offer is honest about what actually landed, stage wording swept clean, simple-app asks route simply, and a plain pre-run confirmation list shows before a build fires. Voice-gender fix in the TTS voice picker. Everything from v189 stands: meaning-based Builder stages, auto-run starter flow through the granted Termux door (Top Speed the Builder only), email confirmation + route-back, family self-knowledge and search ownership, browse by meaning, dead option bubbles retire, no AI Connect panel (connection automatic), full-family peer rosters.",
- "sha256": "ad2eddd05b4e3fd81d90770d51122235086070fd14fe28c01d748d9f98eb2da5",
- "size": 13012851,
- "version_code": 190,
- "version_name": "2.57.77-the-chain"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v191/bryans-ai-embedded.apk",
+ "notes": "v191 \u2014 v191 round \u2014 the proving-pair round: a build asked for in a sibling app now RELAYS its fire action faithfully to Top Speed (the sibling end passes the termux_run action through instead of dropping it), the Confirm-to-fire wording is honest about what actually happened, and a token-verified delivery receipt flips the build log fire line to delivered only when the run really fired. Builds queue when one is already running, the run timer holds the Termux door open instead of killing a live run, and mid-build browse asks browse instead of hitting the run-state reply. Browse is sharper: exact Wikipedia article matching, search-first for loose asks, a readable-page check that vetoes challenge pages, and no downgrade from HTTPS to HTTP. The watch window snapshots are now HD (1440x2160). Speakeasy joins the family roster as the fifth app (port 3004) in the peer lists. Everything from v190 stands: verified runs, the pre-run confirmation list, the permanent build log, meaning-based Builder stages, email confirmation, and automatic family connection with no AI Connect panel.",
+ "sha256": "e74bbaa7914005e927575192c123ba88c914a50c741a940465051e1f20673e4e",
+ "size": 13856627,
+ "version_code": 191,
+ "version_name": "2.57.78-the-chain"
 }
