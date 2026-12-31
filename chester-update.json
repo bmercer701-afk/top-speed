@@ -1,8 +1,8 @@
 {
- "version_code": 8,
- "version_name": "0.1.7",
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/chester-v0.1.7/chester.apk",
- "sha256": "aee9db76f2bba7dc9d35a0e37c38b34f3b07c46f6f2bf0a9044a671477d67d22",
- "size": 14274419,
- "notes": "0.1.7 \u2014 v191 round: the peer relay now carries Top Speed's fire action, so a build confirmed in Chester actually fires in Termux, with a token-verified delivery receipt and honest \"Sent to Termux\" / \"Ran in Termux\" log lines. Turns route by meaning while a build is open; runs queue; the run timer only watches and reports. Watch-window snapshots render HD (1440x2160), whole frame in frame. Browse fixes: exact Wikipedia titles + search fallback, search-first topic jumps, no false human-check claims, one automatic brain retry. Speakeasy joins the peer roster. His own picture on every builder-person surface; connection automatic (no panel); build asks route to Top Speed the Builder; search/browse hands off to Top Speed. Name stays Chester Doyle Hiatt. Plain update over 0.1.6."
+ "version_code": 9,
+ "version_name": "0.1.8",
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/chester-v0.1.8/chester.apk",
+ "sha256": "8d7a2b2b71361afefdebdd83a2b12692be4901798f68ca0a8ce2f04288f34a71",
+ "size": 14622739,
+ "notes": "0.1.8 \u2014 v192 FOLLOW-UP ROUND. Build armor (run state survives process death; quoted speech never cancels), status truth from Top Speed's record + unprompted run/download-ready posts, starter download by intent (no name stealing), silent background runs, non-owner download-for-you flow, Termux bridge (visible session, live stream into the watch window, take-over/hand-back), feature-ask routing with relay clarity, person editor on the chat head (one record), chat declutter, anchored watch window with status line + journal restore, brain-failure reason logging, and default digital assistant registration. Name stays Chester Doyle Hiatt."
 }
