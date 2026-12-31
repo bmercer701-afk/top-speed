@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.31/excalibur.apk",
- "notes": "0.2.31 \u2014 v190 round: the watch window now shows PICTURES of every page Top Speed visits while working, in order. Builder runs verified before being called done, run state remembered, honest Downloads offer, plain pre-run confirmation list. Voice-gender fix in the TTS voice picker. Email confirmation, automatic connection (no panel), Chester on the roster, search/browse hand off to Top Speed, brighter blue + yellow theme.",
- "sha256": "88329b7cdd338cfd05f44473b90e0f144d506d812ee35301c7440aac84d7b254",
- "size": 13098867,
- "version_code": 51,
- "version_name": "0.2.31"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.32/excalibur.apk",
+ "notes": "0.2.32 \u2014 v191 round: the peer relay now carries Top Speed's fire action, so a build confirmed in Excalibur actually fires in Termux, with a token-verified delivery receipt and honest \"Sent to Termux\" / \"Ran in Termux\" log lines. Turns route by meaning while a build is open; runs queue; the run timer only watches and reports. Watch-window snapshots render HD (1440x2160), whole frame in frame. Browse fixes: exact Wikipedia titles + search fallback, search-first topic jumps, no false human-check claims, one automatic brain retry. Speakeasy joins the peer roster. Email confirmation, automatic connection (no panel), brighter blue + yellow theme.",
+ "sha256": "2f5c52e4db7a4a4ea59eb6d750969a81e4997f0d526596c7eb7cc38f187089df",
+ "size": 13844339,
+ "version_code": 52,
+ "version_name": "0.2.32"
 }
