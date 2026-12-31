@@ -1,0 +1,8 @@
+{
+ "version_code": 1,
+ "version_name": "0.1.0",
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/speakeasy-v0.1.0/speakeasy.apk",
+ "sha256": "72464483230191f57f1dbd34dbe974700d949d3d10d390d168461c0c74c41280",
+ "size": 13094771,
+ "notes": "0.1.0 \u2014 first Speakeasy release (5th family app, v190-level shared package): own name/package com.topspeed.speakeasy/port 3004, roster Top Speed 3000 / Excalibur 3001 / Anthony 3002 / Chester 3003, no AI Connect panel (connection automatic), build asks route to Top Speed the Builder, search/browse hands off to Top Speed, email confirmation, boom mic, + bubble, owner door. TEMPORARY family black/gold top-hat logo as builder-person picture + launcher art and temporary black + gold theme until Bryan picks the real face/colors."
+}
