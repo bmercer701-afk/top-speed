@@ -1,8 +1,8 @@
 {
- "version_code": 1,
- "version_name": "0.1.0",
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/speakeasy-v0.1.0/speakeasy.apk",
- "sha256": "72464483230191f57f1dbd34dbe974700d949d3d10d390d168461c0c74c41280",
- "size": 13094771,
- "notes": "0.1.0 \u2014 first Speakeasy release (5th family app, v190-level shared package): own name/package com.topspeed.speakeasy/port 3004, roster Top Speed 3000 / Excalibur 3001 / Anthony 3002 / Chester 3003, no AI Connect panel (connection automatic), build asks route to Top Speed the Builder, search/browse hands off to Top Speed, email confirmation, boom mic, + bubble, owner door. TEMPORARY family black/gold top-hat logo as builder-person picture + launcher art and temporary black + gold theme until Bryan picks the real face/colors."
+ "version_code": 2,
+ "version_name": "0.1.1",
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/speakeasy-v0.1.1/speakeasy.apk",
+ "sha256": "4ba8553b5cfcf2da92f716e72679f163c34302ca020753e4eb800c8ccbaa92ac",
+ "size": 14077971,
+ "notes": "0.1.1 \u2014 v192 follow-up level: Termux bridge + live watch window + take control/hand back, build armor, brain-down status truth, starter download delivery + download-for-you flow, chat-head person editor + declutter, default-assistant registration, purple/yellow theme with crossed yellow Indian arrows on the purple top hat (silver chain). Includes the sibling called-form name-guard fix: build asks carrying a name in the sentence ('called X') get the name asked explicitly first; only the answer forwards to Top Speed the Builder."
 }
