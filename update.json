@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v189/bryans-ai-embedded.apk",
- "notes": "v189 \u2014 Builder round \u2014 meaning-based Builder stages (no keyword gates, no hiccups on plain-word answers), no template/code dumps in chat, live watch window in sibling threads, crew switches now server-side with the crew bubble in Tools and the \u2630 menu, auto-run starter flow (ready questions \u2192 features in your own words \u2192 BUILD NOW \u2192 Downloads offer; Termux runs fire from chat through the already-granted door, non-interactive, kept running in the background; Termux answers only to Top Speed the Builder), email confirmation (Chester-proven pattern) + route-back, peer standing fixed (owner never guest-gated), family self-knowledge + search ownership (siblings hand searches to Top Speed; peer-addressed asks route to the peer layer first), browse by meaning (no glued URLs), dead option bubbles retire, AI Connect peer panel REMOVED from Top Speed (he listens and answers automatically; siblings keep the asking side), full-family peer rosters (Chester included, no self-listing).",
- "sha256": "286f0629d6e25fd0b40ca1291ec11cefa9fbaa8041f8d05aa007f376c462bf48",
- "size": 12898163,
- "version_code": 189,
- "version_name": "2.57.76-the-chain"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v190/bryans-ai-embedded.apk",
+ "notes": "v190 \u2014 v190 round \u2014 the watch window now shows PICTURES: every page Top Speed visits while working for a sibling lands in the window in order (ordered snapshot stream over the authenticated peer channel), not just text steps. Builder runs are verified server-side before anyone is told a run worked (run-verification gate), run state is remembered across the flow, the Downloads offer is honest about what actually landed, stage wording swept clean, simple-app asks route simply, and a plain pre-run confirmation list shows before a build fires. Voice-gender fix in the TTS voice picker. Everything from v189 stands: meaning-based Builder stages, auto-run starter flow through the granted Termux door (Top Speed the Builder only), email confirmation + route-back, family self-knowledge and search ownership, browse by meaning, dead option bubbles retire, no AI Connect panel (connection automatic), full-family peer rosters.",
+ "sha256": "ad2eddd05b4e3fd81d90770d51122235086070fd14fe28c01d748d9f98eb2da5",
+ "size": 13012851,
+ "version_code": 190,
+ "version_name": "2.57.77-the-chain"
 }
