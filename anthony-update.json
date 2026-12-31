@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.23/anthony.apk",
- "notes": "0.1.23-full \u2014 BUILDER ROUND (family v189). Build asks in Anthony chat connect live to Top Speed automatically: tappable Builder option buttons in Anthony's thread and a live watch window showing Top Speed's work. The AI Connect panel is GONE \u2014 connection is automatic under the hood; just ask in plain chat. Searches hand off to Top Speed too. Email confirmation + route-back, dead option bubbles retire, owner never guest-gated. Boom mic and the owner door unchanged. Self-test 451.",
- "sha256": "ef9a106468e7bc7c83ef29ee1ddf893ab069b83931b5c6cabfdb857d8547e39c",
- "size": 13029235,
- "version_code": 33,
- "version_name": "0.1.23-full"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.24/anthony.apk",
+ "notes": "0.1.24-full \u2014 v190 ROUND (family v190). The watch window now shows PICTURES of every page Top Speed visits while working, in order. Builder runs verified before being called done, run state remembered, honest Downloads offer, plain pre-run confirmation list. Voice-gender fix in the TTS voice picker. Build asks still connect live to Top Speed automatically; no AI Connect panel; searches hand off to Top Speed. Email confirmation + route-back, dead option bubbles retire, owner never guest-gated. Boom mic and the owner door unchanged.",
+ "sha256": "acbbfc36dc1fcd9136a1d6478e216977185a631d750f6605dc5e2cbb54c5fded",
+ "size": 13123443,
+ "version_code": 34,
+ "version_name": "0.1.24-full"
 }
