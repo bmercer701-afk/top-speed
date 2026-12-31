@@ -1,8 +1,8 @@
 {
- "version_code": 7,
- "version_name": "0.1.6",
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/chester-v0.1.6/chester.apk",
- "sha256": "2836fbb74ff37e6af1469989fb58b136df189cbd0340edbdb2ef26590347f0bf",
- "size": 13520755,
- "notes": "0.1.6 \u2014 v190 round: the watch window now shows PICTURES of every page Top Speed visits while working, in order. Builder runs verified before being called done, run state remembered, honest Downloads offer, plain pre-run confirmation list. Voice-gender fix in the TTS voice picker. His own picture on every builder-person surface; connection automatic (no panel); build asks route to Top Speed the Builder; search/browse hands off to Top Speed. Name stays Chester Doyle Hiatt. Plain update over 0.1.5."
+ "version_code": 8,
+ "version_name": "0.1.7",
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/chester-v0.1.7/chester.apk",
+ "sha256": "aee9db76f2bba7dc9d35a0e37c38b34f3b07c46f6f2bf0a9044a671477d67d22",
+ "size": 14274419,
+ "notes": "0.1.7 \u2014 v191 round: the peer relay now carries Top Speed's fire action, so a build confirmed in Chester actually fires in Termux, with a token-verified delivery receipt and honest \"Sent to Termux\" / \"Ran in Termux\" log lines. Turns route by meaning while a build is open; runs queue; the run timer only watches and reports. Watch-window snapshots render HD (1440x2160), whole frame in frame. Browse fixes: exact Wikipedia titles + search fallback, search-first topic jumps, no false human-check claims, one automatic brain retry. Speakeasy joins the peer roster. His own picture on every builder-person surface; connection automatic (no panel); build asks route to Top Speed the Builder; search/browse hands off to Top Speed. Name stays Chester Doyle Hiatt. Plain update over 0.1.6."
 }
