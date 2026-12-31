@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.30/excalibur.apk",
- "notes": "0.2.30 \u2014 EMAIL CONFIRMATION arrives in Excalibur (confirm link or 6-digit code; every sign-up field required). The AI Connect panel is gone \u2014 connection is automatic, plain chat does the asking, and a live window shows the work. Chester joins his peer roster. Search and browse asks hand off to Top Speed. Brighter blue + yellow theme; builder-person naming cleaned up.",
- "sha256": "45172dfd24ea45478ba104efe1be957799c845f5764f60291aeff14168cf1c3f",
- "size": 13000563,
- "version_code": 50,
- "version_name": "0.2.30"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.31/excalibur.apk",
+ "notes": "0.2.31 \u2014 v190 round: the watch window now shows PICTURES of every page Top Speed visits while working, in order. Builder runs verified before being called done, run state remembered, honest Downloads offer, plain pre-run confirmation list. Voice-gender fix in the TTS voice picker. Email confirmation, automatic connection (no panel), Chester on the roster, search/browse hand off to Top Speed, brighter blue + yellow theme.",
+ "sha256": "88329b7cdd338cfd05f44473b90e0f144d506d812ee35301c7440aac84d7b254",
+ "size": 13098867,
+ "version_code": 51,
+ "version_name": "0.2.31"
 }
