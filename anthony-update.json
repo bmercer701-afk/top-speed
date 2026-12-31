@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.25/anthony.apk",
- "notes": "0.1.25-full \u2014 v191 ROUND (family v191). Sibling relay now carries Top Speed's fire action through, with a token-verified delivery receipt; honest Confirm-to-Run wording, run queue and timer hold. Watch window shows sharper HD pictures (1440x2160) in order. Browse fixes and secure HTTPS upgrades. Speakeasy joins the peer roster as 5th app. Build asks still connect live to Top Speed automatically; no AI Connect panel; searches hand off to Top Speed. Email confirmation + route-back, dead option bubbles retire, owner never guest-gated. Boom mic unchanged.",
- "sha256": "05e23e16e348cb382b95ff12cedba217ed826e407b55e9f86aafb3249ecc26ec",
- "size": 13881203,
- "version_code": 35,
- "version_name": "0.1.25-full"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.26/anthony.apk",
+ "notes": "0.1.26-full \u2014 v192 FOLLOW-UP ROUND. Build armor (run state survives process death; quoted speech never cancels), status truth from Top Speed's record + unprompted run/download-ready posts, starter download by intent (no name stealing), silent background runs, non-owner download-for-you flow, feature-ask routing with relay clarity, person editor on the chat head (one record), chat declutter, anchored watch window with status line + journal restore, and default digital assistant registration. Everything from 0.1.25 stands.",
+ "sha256": "3ea781f04b3d332bb3905836dc1068479ea58f6de29fa6e0c81f4eb3acff9b15",
+ "size": 14196755,
+ "version_code": 36,
+ "version_name": "0.1.26-full"
 }
