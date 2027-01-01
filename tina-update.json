@@ -1,8 +1,8 @@
 {
- "version_code": 1,
- "version_name": "0.1.0",
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/tina-v0.1.0/tina.apk",
- "sha256": "dab7b93e5b74ba4d597e5f6a9dd9fe97ea43957cd15ca158d9555852870749cf",
- "size": 14508051,
- "notes": "0.1.0 \u2014 first release: shared-package level of Excalibur 0.2.36 (clean thread, T1-T13), hosted brain seat 'tina', carried fixes C1/C2/C3. TEMPORARY stand-in look (person picture, icon, teal user bubble) \u2014 Bryan picks the real look later."
+ "version_code": 2,
+ "version_name": "0.1.1",
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/tina-v0.1.1/tina.apk",
+ "sha256": "b4c4bc549c8edf60040516a8821d9dd7b13df672b4cd6748c562b42747352e68",
+ "size": 14356499,
+ "notes": "0.1.1 \u2014 FIX ROUND 3: honest brain refusals, one-message-one-count, house-billed peer traffic, local math, watch-window feed repaired, clean Wikipedia/browse answers, guest memory fixed, build fire builds the asked-for app, one-yes build flow, duplicate-build guard, app-tab self-navigation, signed export links, working Share, new starter set folded into the Builder. Boom mic unchanged."
 }
