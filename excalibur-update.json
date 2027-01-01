@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.36/excalibur.apk",
- "notes": "0.2.36 \u2014 v195 FIX ROUND 2. Watch window rebuilt (128x128 r28 bubble, body-level fixed mount, single writer, verified-live visibility, tap-through layer), thread purity (sign-in card deleted from the thread; main-AI offer + peer X to Settings only), header = name + three-dots, family layout standard (black/white, blue user bubble), wake195 passthrough, greeting by username, full-fleet roster, Share whole thread + run exports incl. failures, chain-tag scrub, doubling dedupe, stale-card closure, Guest-pill remedies. Everything from v194 stands.",
- "sha256": "1895e8ff5881c6fe16a0eee896ac35a48f6906fdcddafdd9ada772f13a2d8d1d",
- "size": 14491667,
- "version_code": 56,
- "version_name": "0.2.36"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.37/excalibur.apk",
+ "notes": "0.2.37 \u2014 FIX ROUND 3. Honest brain refusals (real reason named, never a fake 'connection down'), one-message-one-count, local math in chat (17 \u00d7 24 = 408), watch-window feed repaired (live terminal lines for the whole run, honest empty states), clean Wikipedia/browse answers, one-yes build flow with a resting Done, duplicate-build guard ('already running' checked against the run record), app-tab self-navigation ('take me to your tools' opens the Tools tab, not Google Maps), signed export links, working Share. Boom mic unchanged.",
+ "sha256": "26db4bbd4129eeb2aef4f3791dbf7dc764d2eb59b17db50ef8e87571b3941050",
+ "size": 14462995,
+ "version_code": 57,
+ "version_name": "0.2.37"
 }
