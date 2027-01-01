@@ -1,8 +1,8 @@
 {
- "version_code": 12,
- "version_name": "0.1.11",
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/chester-v0.1.11/chester.apk",
- "sha256": "3447e314b1122523675f8c6d25c964d18477ad3ddc6a236c7a8d299c3393c0ec",
- "size": 14766099,
- "notes": "0.1.11 \u2014 FIX ROUND 3: honest brain refusals, one-message-one-count, local math in chat, watch-window feed repaired, clean Wikipedia/browse answers, guest memory fixed, one-yes build flow, duplicate-build guard, app-tab self-navigation, signed export links, working Share. Boom mic unchanged."
+ "version_code": 13,
+ "version_name": "0.1.12",
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/chester-v0.1.12/chester.apk",
+ "sha256": "48d68e6258712c55a1b8caa8cc260c6109cf568218fb9870a65af66c27e79b42",
+ "size": 14762003,
+ "notes": "0.1.12 \u2014 counting-rule patch on top of 0.1.11: relayed messages between your own AI-Connect-linked apps bill the house, not your message caps. Everything else from 0.1.11 stands. Boom mic unchanged."
 }
