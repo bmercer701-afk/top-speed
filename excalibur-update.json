@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.37/excalibur.apk",
- "notes": "0.2.37 \u2014 FIX ROUND 3. Honest brain refusals (real reason named, never a fake 'connection down'), one-message-one-count, local math in chat (17 \u00d7 24 = 408), watch-window feed repaired (live terminal lines for the whole run, honest empty states), clean Wikipedia/browse answers, one-yes build flow with a resting Done, duplicate-build guard ('already running' checked against the run record), app-tab self-navigation ('take me to your tools' opens the Tools tab, not Google Maps), signed export links, working Share. Boom mic unchanged.",
- "sha256": "26db4bbd4129eeb2aef4f3791dbf7dc764d2eb59b17db50ef8e87571b3941050",
- "size": 14462995,
- "version_code": 57,
- "version_name": "0.2.37"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.38/excalibur.apk",
+ "notes": "0.2.38 \u2014 counting-rule patch on top of 0.2.37: messages relayed between your own AI-Connect-linked apps now bill the house, not your message caps. Everything else from 0.2.37 stands. Boom mic unchanged.",
+ "sha256": "7e48c550661227bb78f200db95d3927a6eececf1fb4017baf8c8a72960f4558f",
+ "size": 14348307,
+ "version_code": 58,
+ "version_name": "0.2.38"
 }
