@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.34/excalibur.apk",
- "notes": "0.2.34 \u2014 v193 ROUND. Build-ask relay with the interview continuing in-thread, the 64x64 watch bubble (live feed, 8s heartbeat, tap-to-open journal, take control/hand back), brain-refusal honesty with shelf/text fallback, intent-routing guard (browse never becomes a build; mixed prompts ask first), yes-means-do-it (one confirmation, never re-asked), name grammar (never 'to'), download reroute after confirmed check-in, title-bar duplicate mark removed, 'Make me your main AI' Settings door. Everything from v192 stands.",
- "sha256": "2d146e8b5e235bf398f57bb35ad4e565efabab020a00947f4cfa8bd7bdbb2dce",
- "size": 14430227,
- "version_code": 54,
- "version_name": "0.2.34"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/excalibur-v0.2.35/excalibur.apk",
+ "notes": "0.2.35 \u2014 v194 WATCH WINDOW FIX ROUND. Build-ask relay with the interview continuing in-thread, the 64x64 watch bubble (live feed, 8s heartbeat, tap-to-open journal, take control/hand back), brain-refusal honesty with shelf/text fallback, intent-routing guard (browse never becomes a build; mixed prompts ask first), yes-means-do-it (one confirmation, never re-asked), name grammar (never 'to'), download reroute after confirmed check-in, title-bar duplicate mark removed, 'Make me your main AI' Settings door. Everything from v192 stands.",
+ "sha256": "a6d93be05fe08f88f22a3514c07717007093b09ec2da1c9cb802240d534eb40c",
+ "size": 14413843,
+ "version_code": 55,
+ "version_name": "0.2.35"
 }
