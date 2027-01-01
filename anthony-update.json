@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.27/anthony.apk",
- "notes": "0.1.27 \u2014 CATCH-UP BATCH: v195 template level (clean thread, Settings-only sign-in, one-name + three-dots header, red user bubble), persistent person picture, W1 watch-window fix set, Share whole thread + exports, carried C1/C3 fixes. Everything from 0.1.26 stands.",
- "sha256": "be87a8d6c1a20d15b72072139746aa63bac4afd4d89b72d057aa132e6234e464",
- "size": 14790675,
- "version_code": 37,
- "version_name": "0.1.27"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.28/anthony.apk",
+ "notes": "0.1.28 \u2014 FIX ROUND 3: honest brain refusals, one-message-one-count, local math in chat, watch-window feed repaired, clean Wikipedia/browse answers, one-yes build flow, duplicate-build guard, app-tab self-navigation, signed export links, working Share. Boom mic unchanged.",
+ "sha256": "f60fccf97632ad8279808928b1099b364d3500e477ca5ccb541747394735eeb9",
+ "size": 14643219,
+ "version_code": 38,
+ "version_name": "0.1.28"
 }
