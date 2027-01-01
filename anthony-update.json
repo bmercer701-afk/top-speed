@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.28/anthony.apk",
- "notes": "0.1.28 \u2014 FIX ROUND 3: honest brain refusals, one-message-one-count, local math in chat, watch-window feed repaired, clean Wikipedia/browse answers, one-yes build flow, duplicate-build guard, app-tab self-navigation, signed export links, working Share. Boom mic unchanged.",
- "sha256": "f60fccf97632ad8279808928b1099b364d3500e477ca5ccb541747394735eeb9",
- "size": 14643219,
- "version_code": 38,
- "version_name": "0.1.28"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.29/anthony.apk",
+ "notes": "0.1.29 \u2014 counting-rule patch on top of 0.1.28: messages relayed between your own AI-Connect-linked apps now bill the house, not your message caps. Everything else from 0.1.28 stands. Boom mic unchanged.",
+ "sha256": "79be5ee530af0a8b3264f81d343b9b1980e5ef54a631abc683a6e468d7b2d611",
+ "size": 14647315,
+ "version_code": 39,
+ "version_name": "0.1.29"
 }
