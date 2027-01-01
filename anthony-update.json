@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.26/anthony.apk",
- "notes": "0.1.26-full \u2014 v192 FOLLOW-UP ROUND. Build armor (run state survives process death; quoted speech never cancels), status truth from Top Speed's record + unprompted run/download-ready posts, starter download by intent (no name stealing), silent background runs, non-owner download-for-you flow, feature-ask routing with relay clarity, person editor on the chat head (one record), chat declutter, anchored watch window with status line + journal restore, and default digital assistant registration. Everything from 0.1.25 stands.",
- "sha256": "3ea781f04b3d332bb3905836dc1068479ea58f6de29fa6e0c81f4eb3acff9b15",
- "size": 14196755,
- "version_code": 36,
- "version_name": "0.1.26-full"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.27/anthony.apk",
+ "notes": "0.1.27 \u2014 CATCH-UP BATCH: v195 template level (clean thread, Settings-only sign-in, one-name + three-dots header, red user bubble), persistent person picture, W1 watch-window fix set, Share whole thread + exports, carried C1/C3 fixes. Everything from 0.1.26 stands.",
+ "sha256": "be87a8d6c1a20d15b72072139746aa63bac4afd4d89b72d057aa132e6234e464",
+ "size": 14790675,
+ "version_code": 37,
+ "version_name": "0.1.27"
 }
