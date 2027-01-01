@@ -1,8 +1,8 @@
 {
- "version_code": 1,
- "version_name": "0.1.0",
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/tom-v0.1.0/tom.apk",
- "sha256": "2d25cab2984da546822116f5a7ffcf4b7dcd1031bef081faa13446af4480e207",
- "size": 14503955,
- "notes": "0.1.0 \u2014 first release: shared-package level of Excalibur 0.2.36 (clean thread, T1-T13), hosted brain seat 'tom', carried fixes C1/C2/C3. TEMPORARY stand-in look (person picture, icon, slate-gray user bubble) \u2014 Bryan picks the real look later."
+ "version_code": 2,
+ "version_name": "0.1.1",
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/tom-v0.1.1/tom.apk",
+ "sha256": "0ccf91ee24a4a513f5b3fdd0bda74e0ba6a10223bb59c5b1c983103a8c056496",
+ "size": 14356499,
+ "notes": "0.1.1 \u2014 FIX ROUND 3: honest brain refusals, one-message-one-count, house-billed connected-app traffic, local math in chat, watch-window feed repaired, clean Wikipedia/browse answers, guest memory fixed, one-yes build flow, duplicate-build guard, app-tab self-navigation, signed export links, working Share. Boom mic unchanged."
 }
