@@ -1,8 +1,8 @@
 {
- "version_code": 4,
- "version_name": "0.1.3",
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/speakeasy-v0.1.3/speakeasy.apk",
- "sha256": "09867ca5922aa51f9f836d5a6350492abc248d5ce5dcb2f18b9ee51b6261067c",
- "size": 14319635,
- "notes": "0.1.3 \u2014 CATCH-UP BATCH: v195 template level (clean thread, Settings-only sign-in, one-name + three-dots header, purple user bubble), persistent person picture, W1 watch-window fix set, Share whole thread + exports, carried C1/C3 fixes. Approved crossed-arrows look unchanged. Everything from 0.1.2 stands."
+ "version_code": 5,
+ "version_name": "0.1.4",
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/speakeasy-v0.1.4/speakeasy.apk",
+ "sha256": "6357d94d33512232586727eff51a34c1e717df76592849720bcc9f3c30307991",
+ "size": 14196755,
+ "notes": "0.1.4 \u2014 FIX ROUND 3: honest brain refusals naming the real reason, one-message-one-count, connected-app traffic bills the house, local math in chat, watch-window feed repaired, clean Wikipedia/browse answers, guest memory fixed, one-yes build flow, duplicate-build guard, app-tab self-navigation, signed export links, working Share. Boom mic unchanged."
 }
