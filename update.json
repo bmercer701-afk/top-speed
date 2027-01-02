@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v197/bryans-ai-embedded.apk",
- "notes": "v197 \u2014 v197 FIX ROUND 3 \u2014 HONEST BRAIN REFUSALS: when the brain says no, the app now names the real reason in plain words (limit reached, needs your tap, connection error) \u2014 never a fake 'connection is down'. ONE MESSAGE, ONE COUNT: every turn carries a turn-id and is counted exactly once, however it is re-sent or replayed \u2014 duplicate replays and empty streams get the cached answer, not a second charge. CONNECTED APPS BILL THE HOUSE, NOT YOU: when one of your own linked apps hands Top Speed a turn (relay, build road, browse task), that brain spend is marked origin peer and counts in the separate house relay bucket \u2014 zero against your message caps. LOCAL MATH: everyday arithmetic is worked locally and exactly. WATCH-WINDOW FEED REPAIRED: the little watch window shows the live Termux screen again. CLEAN BROWSE ANSWERS: browse results come back tidy, without the raw page machinery showing. ONE-YES BUILD FLOW: one yes runs the build \u2014 no re-asking a spent confirmation; a duplicate-build guard stops the same build firing twice. APP-TAB SELF-NAVIGATION: Top Speed can move around its own tabs when you ask. SIGNED EXPORT LINKS and a WORKING SHARE: exports ride signed links, and Share whole thread works as labelled. Boom mic unchanged. Everything from v195 stands.",
- "sha256": "b0e2e0fab78803dda0beaaf76131d2f7bc90f2dc24b5c80bed7249dd267768a0",
- "size": 14794771,
- "version_code": 197,
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/v198/bryans-ai-embedded.apk",
+ "notes": "v198 \u2014 v198 FIX ROUND 5 \u2014 THE WATCH WINDOW SHOWS THE LIVE TERMINAL: the watch window now renders the real live terminal feed lines (feed lines only in the window body), the bridge keeps a standing terminal session the window can attach to, partial lines stream as they appear, and Take control can type AND send (Enter works). A build that fails its smoke test is named plainly and is never called built. Share log added. Voice input still never routes to Bluetooth. Everything from v197 stands.",
+ "sha256": "86a76a0021ba4a1c9917785251fe55074f8d2a6c144a07500a3314072925d59f",
+ "size": 14839827,
+ "version_code": 198,
  "version_name": "2.57.82-the-chain"
 }
