@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.30/anthony.apk",
- "notes": "0.1.30 \u2014 Fix Round 4: watch-window cross-scope rescue, Take-control run resolution + refusal naming, ungated post-build continuations, 8-second feed-down threshold, and voice input never routes to Bluetooth.",
- "sha256": "4423eb30deabcc3b07e7dbb0426598bde095181f583460d7b58dc7e80ddfe267",
- "size": 14680083,
- "version_code": 40,
- "version_name": "0.1.30"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.31/anthony.apk",
+ "notes": "0.1.31 \u2014 Fix Round 5: live terminal feed in the watch window, Take-control run resolution + refusal naming, ungated post-build continuations, 8-second feed-down threshold, and voice input never routes to Bluetooth.",
+ "sha256": "2eaca1d6c82a8bff40d7d15ee90067c868e52011a3fcdefc6b99a8e06152616c",
+ "size": 14716947,
+ "version_code": 41,
+ "version_name": "0.1.31"
 }
