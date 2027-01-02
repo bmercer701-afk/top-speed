@@ -1,8 +1,8 @@
 {
- "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.29/anthony.apk",
- "notes": "0.1.29 \u2014 counting-rule patch on top of 0.1.28: messages relayed between your own AI-Connect-linked apps now bill the house, not your message caps. Everything else from 0.1.28 stands. Boom mic unchanged.",
- "sha256": "79be5ee530af0a8b3264f81d343b9b1980e5ef54a631abc683a6e468d7b2d611",
- "size": 14647315,
- "version_code": 39,
- "version_name": "0.1.29"
+ "apk_url": "https://github.com/bmercer701-afk/top-speed/releases/download/anthony-v0.1.30/anthony.apk",
+ "notes": "0.1.30 \u2014 Fix Round 4: watch-window cross-scope rescue, Take-control run resolution + refusal naming, ungated post-build continuations, 8-second feed-down threshold, and voice input never routes to Bluetooth.",
+ "sha256": "4423eb30deabcc3b07e7dbb0426598bde095181f583460d7b58dc7e80ddfe267",
+ "size": 14680083,
+ "version_code": 40,
+ "version_name": "0.1.30"
 }
